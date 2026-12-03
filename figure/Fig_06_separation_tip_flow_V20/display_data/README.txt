@@ -9,7 +9,7 @@ The manuscript calculations and statistics use the original data.
 
 Velocity files in data/tecplot remain unchanged. All cases share these limits:
   (b) v_ch: -15 to 0 m/s; legend increment 5 m/s.
-  (c) v_r:  -5 to 5 m/s; legend increment 2.5 m/s.
+  (c) v_r: -10 to 5 m/s; legend increment 5 m/s.
 Colors outside these limits saturate at the endpoints; no cells or points
 are removed. The original negative-velocity boundary is retained in (b).
 Panel (c) retains original cell-centred radial-velocity scatter values.

@@ -37,7 +37,7 @@ def build(output_dir, passes=50, weight=0.5):
     frames = list(tp.frames())
     assert len(frames) == 26
     report = {"smooth_passes": passes, "smooth_weight": weight,
-              "boundary": "Fixed", "wall_cases": {}, "velocity_ranges": {"ch": [-15, 0], "r": [-5, 5]}}
+              "boundary": "Fixed", "wall_cases": {}, "velocity_ranges": {"ch": [-15, 0], "r": [-10, 5]}}
 
     for case, frame_index in enumerate((1, 2, 3), 1):
         frame = frames[frame_index]
@@ -82,7 +82,7 @@ def build(output_dir, passes=50, weight=0.5):
         if number in (13, 17, 21, 23):
             lo, hi, increment = -15, 0, 5
         elif number in (15, 19, 22, 25):
-            lo, hi, increment = -5, 5, 2.5
+            lo, hi, increment = -10, 5, 5
         else:
             continue
         pattern = r"(?ms)(\$!GlobalContour\s+1\b.*?)(?=\$!GlobalContour\s+2\b)"
