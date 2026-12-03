@@ -1,0 +1,148 @@
+{
+  "smooth_passes": 50,
+  "smooth_weight": 0.5,
+  "boundary": "Fixed",
+  "wall_cases": {
+    "C1": {
+      "original_variables_1_to_16_unchanged": true,
+      "file": "C1_walls_display_smooth_p50_w050.plt",
+      "zones": [
+        {
+          "zone": "hub",
+          "points": 22002,
+          "max_display_change": 21.147420640952987
+        },
+        {
+          "zone": "blade5",
+          "points": 5,
+          "max_display_change": 0.0
+        },
+        {
+          "zone": "blade1-contact_region-src",
+          "points": 48724,
+          "max_display_change": 140.80229573769626
+        },
+        {
+          "zone": "blade2-contact_region-src",
+          "points": 45821,
+          "max_display_change": 116.36377171323466
+        },
+        {
+          "zone": "blade3-contact_region-trg",
+          "points": 61648,
+          "max_display_change": 200.45584472643668
+        },
+        {
+          "zone": "blade4-contact_region-trg",
+          "points": 55320,
+          "max_display_change": 120.1482859770417
+        }
+      ]
+    },
+    "C2": {
+      "original_variables_1_to_16_unchanged": true,
+      "file": "C2_walls_display_smooth_p50_w050.plt",
+      "zones": [
+        {
+          "zone": "hub",
+          "points": 21929,
+          "max_display_change": 22.124458163004626
+        },
+        {
+          "zone": "blade1",
+          "points": 42600,
+          "max_display_change": 137.884313733458
+        },
+        {
+          "zone": "blade2",
+          "points": 45601,
+          "max_display_change": 160.69306247405152
+        },
+        {
+          "zone": "blade3",
+          "points": 66059,
+          "max_display_change": 157.8591627930784
+        },
+        {
+          "zone": "blade4",
+          "points": 61288,
+          "max_display_change": 176.37519772626723
+        },
+        {
+          "zone": "blade5",
+          "points": 6,
+          "max_display_change": 0.0
+        }
+      ]
+    },
+    "C3": {
+      "original_variables_1_to_16_unchanged": true,
+      "file": "C3_walls_display_smooth_p50_w050.plt",
+      "zones": [
+        {
+          "zone": "hub",
+          "points": 22066,
+          "max_display_change": 18.704608234201203
+        },
+        {
+          "zone": "blade1",
+          "points": 43730,
+          "max_display_change": 132.17764476121798
+        },
+        {
+          "zone": "blade2",
+          "points": 46405,
+          "max_display_change": 167.56419487748818
+        },
+        {
+          "zone": "blade3",
+          "points": 65884,
+          "max_display_change": 448.2605711628006
+        },
+        {
+          "zone": "blade4",
+          "points": 59700,
+          "max_display_change": 204.620506987191
+        },
+        {
+          "zone": "blade5",
+          "points": 7,
+          "max_display_change": 0.0
+        }
+      ]
+    }
+  },
+  "velocity_ranges": {
+    "ch": [
+      -15,
+      0
+    ],
+    "r": [
+      -5,
+      5
+    ]
+  },
+  "modified_contour_frames": [
+    13,
+    15,
+    17,
+    19,
+    21,
+    22,
+    23,
+    25
+  ],
+  "radial_scatter_values_unchanged": true,
+  "native_reverse_flow_boundary_unchanged": true,
+  "notes": "Velocity values outside displayed limits use endpoint colors; no cells or points are removed.",
+  "native_reload_verification": {
+    "raw_arrays_identical": 288,
+    "node_maps_identical": 18,
+    "all_three_cases_passed": true,
+    "raw_and_connectivity_sha256": {
+      "C1": "5ff943167e4063d7589fff424c3ecf1e519711fc15ed2a8756d5b0accd794e77",
+      "C2": "b9b30fe3c278ebdd01432ca144e4c85328ecf07fde7cad38833ce5b79ad5a061",
+      "C3": "ae14c6083220897fddb7fc46c5c9bdea11496fc2d44c4037d6fc829e8ae1380c"
+    }
+  }
+}

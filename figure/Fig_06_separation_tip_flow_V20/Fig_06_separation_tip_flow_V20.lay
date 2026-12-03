@@ -1,8 +1,8 @@
 #!MC 1410
 # Three physical-quantity group labels
-$!VarSet |LFDSFN1| = '"./display_data/C1_walls_display_smooth_w025.plt"'
-$!VarSet |LFDSFN2| = '"./display_data/C2_walls_display_smooth_w025.plt"'
-$!VarSet |LFDSFN3| = '"./display_data/C3_walls_display_smooth_w025.plt"'
+$!VarSet |LFDSFN1| = '"./display_data/C1_walls_display_smooth_p50_w050.plt"'
+$!VarSet |LFDSFN2| = '"./display_data/C2_walls_display_smooth_p50_w050.plt"'
+$!VarSet |LFDSFN3| = '"./display_data/C3_walls_display_smooth_p50_w050.plt"'
 $!VarSet |LFDSFN4| = '"../../data/tecplot/Fig_06_separation_tip_flow_V20_data4.plt"'
 $!VarSet |LFDSFN5| = '"../../data/tecplot/Fig_06_separation_tip_flow_V20_data5.plt"'
 $!VarSet |LFDSFN6| = '"../../data/tecplot/Fig_06_separation_tip_flow_V20_data6.plt"'
@@ -6597,7 +6597,7 @@ $!GlobalContour  1
     ColorMapDistribution = Continuous
     ContinuousColor
       {
-      CMin = -45
+      CMin = -15
       CMax = 0
       }
     }
@@ -6605,36 +6605,36 @@ $!ContourLevels New
   ContourGroup = 1
   RawData
 31
--45
--43.5
--42
--40.5
--39
--37.5
--36
--34.5
--33
--31.5
--30
--28.5
--27
--25.5
--24
--22.5
--21
--19.5
--18
--16.5
 -15
+-14.5
+-14
 -13.5
+-13
+-12.5
 -12
+-11.5
+-11
 -10.5
+-10
+-9.5
 -9
+-8.5
+-8
 -7.5
+-7
+-6.5
 -6
+-5.5
+-5
 -4.5
+-4
+-3.5
 -3
+-2.5
+-2
 -1.5
+-1
+-0.5
 0
 $!GlobalContour  2
   ColorMapName = 'Sequential - Viridis'
@@ -7419,45 +7419,45 @@ $!GlobalContour  1
     ColorMapDistribution = Continuous
     ContinuousColor
       {
-      CMin = -15
-      CMax = 15
+      CMin = -5
+      CMax = 5
       }
     }
 $!ContourLevels New
   ContourGroup = 1
   RawData
 31
--15
--14
--13
--12
--11
--10
--9
--8
--7
--6
 -5
+-4.66666666667
+-4.33333333333
 -4
+-3.66666666667
+-3.33333333333
 -3
+-2.66666666667
+-2.33333333333
 -2
+-1.66666666667
+-1.33333333333
 -1
+-0.666666666667
+-0.333333333333
 0
+0.333333333333
+0.666666666667
 1
+1.33333333333
+1.66666666667
 2
+2.33333333333
+2.66666666667
 3
+3.33333333333
+3.66666666667
 4
+4.33333333333
+4.66666666667
 5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
 $!GlobalContour  2
   ColorMapName = 'Sequential - Viridis'
   Legend
@@ -8254,7 +8254,7 @@ $!GlobalContour  1
     ColorMapDistribution = Continuous
     ContinuousColor
       {
-      CMin = -45
+      CMin = -15
       CMax = 0
       }
     }
@@ -8262,36 +8262,36 @@ $!ContourLevels New
   ContourGroup = 1
   RawData
 31
--45
--43.5
--42
--40.5
--39
--37.5
--36
--34.5
--33
--31.5
--30
--28.5
--27
--25.5
--24
--22.5
--21
--19.5
--18
--16.5
 -15
+-14.5
+-14
 -13.5
+-13
+-12.5
 -12
+-11.5
+-11
 -10.5
+-10
+-9.5
 -9
+-8.5
+-8
 -7.5
+-7
+-6.5
 -6
+-5.5
+-5
 -4.5
+-4
+-3.5
 -3
+-2.5
+-2
 -1.5
+-1
+-0.5
 0
 $!GlobalContour  2
   ColorMapName = 'Sequential - Viridis'
@@ -9076,45 +9076,45 @@ $!GlobalContour  1
     ColorMapDistribution = Continuous
     ContinuousColor
       {
-      CMin = -15
-      CMax = 15
+      CMin = -5
+      CMax = 5
       }
     }
 $!ContourLevels New
   ContourGroup = 1
   RawData
 31
--15
--14
--13
--12
--11
--10
--9
--8
--7
--6
 -5
+-4.66666666667
+-4.33333333333
 -4
+-3.66666666667
+-3.33333333333
 -3
+-2.66666666667
+-2.33333333333
 -2
+-1.66666666667
+-1.33333333333
 -1
+-0.666666666667
+-0.333333333333
 0
+0.333333333333
+0.666666666667
 1
+1.33333333333
+1.66666666667
 2
+2.33333333333
+2.66666666667
 3
+3.33333333333
+3.66666666667
 4
+4.33333333333
+4.66666666667
 5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
 $!GlobalContour  2
   ColorMapName = 'Sequential - Viridis'
   Legend
@@ -9916,7 +9916,7 @@ $!GlobalContour  1
       BoxType = None
       }
     LabelLocation = Increment
-    LabelIncrement = 15
+    LabelIncrement = 5
     }
   ColorCutoff
     {
@@ -9928,7 +9928,7 @@ $!GlobalContour  1
     ColorMapDistribution = Continuous
     ContinuousColor
       {
-      CMin = -45
+      CMin = -15
       CMax = 0
       }
     }
@@ -9936,36 +9936,36 @@ $!ContourLevels New
   ContourGroup = 1
   RawData
 31
--45
--43.5
--42
--40.5
--39
--37.5
--36
--34.5
--33
--31.5
--30
--28.5
--27
--25.5
--24
--22.5
--21
--19.5
--18
--16.5
 -15
+-14.5
+-14
 -13.5
+-13
+-12.5
 -12
+-11.5
+-11
 -10.5
+-10
+-9.5
 -9
+-8.5
+-8
 -7.5
+-7
+-6.5
 -6
+-5.5
+-5
 -4.5
+-4
+-3.5
 -3
+-2.5
+-2
 -1.5
+-1
+-0.5
 0
 $!GlobalContour  2
   ColorMapName = 'Sequential - Viridis'
@@ -10730,7 +10730,7 @@ $!GlobalContour  1
       BoxType = None
       }
     LabelLocation = Increment
-    LabelIncrement = 7.5
+    LabelIncrement = 2.5
     }
   ColorCutoff
     {
@@ -10742,45 +10742,45 @@ $!GlobalContour  1
     ColorMapDistribution = Continuous
     ContinuousColor
       {
-      CMin = -15
-      CMax = 15
+      CMin = -5
+      CMax = 5
       }
     }
 $!ContourLevels New
   ContourGroup = 1
   RawData
 31
--15
--14
--13
--12
--11
--10
--9
--8
--7
--6
 -5
+-4.66666666667
+-4.33333333333
 -4
+-3.66666666667
+-3.33333333333
 -3
+-2.66666666667
+-2.33333333333
 -2
+-1.66666666667
+-1.33333333333
 -1
+-0.666666666667
+-0.333333333333
 0
+0.333333333333
+0.666666666667
 1
+1.33333333333
+1.66666666667
 2
+2.33333333333
+2.66666666667
 3
+3.33333333333
+3.66666666667
 4
+4.33333333333
+4.66666666667
 5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
 $!GlobalContour  2
   ColorMapName = 'Sequential - Viridis'
   Legend
@@ -11498,7 +11498,7 @@ $!AttachText
     Height = 8.5
     }
   Anchor = MidCenter
-  Text = '<i>v</i><sub>rad</sub> (m/s)'
+  Text = '<i>v</i><sub>r</sub> (m/s)'
 ### Frame Number 23 ###
 $!CreateNewFrame 
 $!ReadDataSet  '|LFDSFN6|'
@@ -11550,7 +11550,7 @@ $!GlobalContour  1
     ColorMapDistribution = Continuous
     ContinuousColor
       {
-      CMin = -45
+      CMin = -15
       CMax = 0
       }
     }
@@ -11558,36 +11558,36 @@ $!ContourLevels New
   ContourGroup = 1
   RawData
 31
--45
--43.5
--42
--40.5
--39
--37.5
--36
--34.5
--33
--31.5
--30
--28.5
--27
--25.5
--24
--22.5
--21
--19.5
--18
--16.5
 -15
+-14.5
+-14
 -13.5
+-13
+-12.5
 -12
+-11.5
+-11
 -10.5
+-10
+-9.5
 -9
+-8.5
+-8
 -7.5
+-7
+-6.5
 -6
+-5.5
+-5
 -4.5
+-4
+-3.5
 -3
+-2.5
+-2
 -1.5
+-1
+-0.5
 0
 $!GlobalContour  2
   ColorMapName = 'Sequential - Viridis'
@@ -12372,45 +12372,45 @@ $!GlobalContour  1
     ColorMapDistribution = Continuous
     ContinuousColor
       {
-      CMin = -15
-      CMax = 15
+      CMin = -5
+      CMax = 5
       }
     }
 $!ContourLevels New
   ContourGroup = 1
   RawData
 31
--15
--14
--13
--12
--11
--10
--9
--8
--7
--6
 -5
+-4.66666666667
+-4.33333333333
 -4
+-3.66666666667
+-3.33333333333
 -3
+-2.66666666667
+-2.33333333333
 -2
+-1.66666666667
+-1.33333333333
 -1
+-0.666666666667
+-0.333333333333
 0
+0.333333333333
+0.666666666667
 1
+1.33333333333
+1.66666666667
 2
+2.33333333333
+2.66666666667
 3
+3.33333333333
+3.66666666667
 4
+4.33333333333
+4.66666666667
 5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
 $!GlobalContour  2
   ColorMapName = 'Sequential - Viridis'
   Legend

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="345.6pt" viewBox="0 0 468 345.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
- <title>Sequential propeller optimization workflow: C1, C2, C3</title>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="600pt" height="366pt" viewBox="0 0 600 366" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Sequential propeller optimization framework</title>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:title>Sequential propeller optimization workflow: C1, C2, C3</dc:title>
-    <dc:date>2026-12-03T12:16:03.947804</dc:date>
+    <dc:title>Sequential propeller optimization framework</dc:title>
+    <dc:date>2026-12-03T15:23:43.329727</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -23,415 +23,425 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 345.6 
-L 468 345.6 
-L 468 0 
+   <path d="M 0 366 
+L 600 366 
+L 600 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 16.2 41.76 
-L 192.6 41.76 
-L 192.6 8.64 
-L 16.2 8.64 
-L 16.2 41.76 
+    <path d="M 12 124 
+L 98 124 
+L 98 60 
+L 12 60 
 z
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 104.4 41.76 
-L 104.4 48.121475 
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
-    <path d="M 105.94 45.041475 
-L 104.4 48.121475 
-L 102.86 45.041475 
+    <path d="M 114 124 
+L 230 124 
+L 230 60 
+L 114 60 
 z
-" clip-path="url(#p4ec5727710)" style="stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
-    <path d="M 104.4 71.28 
-L 104.4 76.201475 
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
-    <path d="M 105.94 73.121475 
-L 104.4 76.201475 
-L 102.86 73.121475 
+    <path d="M 246 124 
+L 380 124 
+L 380 60 
+L 246 60 
 z
-" clip-path="url(#p4ec5727710)" style="stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
-    <path d="M 16.2 110.16 
-L 192.6 110.16 
-L 192.6 77.04 
-L 16.2 77.04 
-L 16.2 110.16 
+    <path d="M 396 92 
+L 432 68 
+L 468 92 
+L 432 116 
 z
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
-    <path d="M 16.2 151.92 
-L 192.6 151.92 
-L 192.6 121.68 
-L 16.2 121.68 
-L 16.2 151.92 
+    <path d="M 484 130 
+L 588 130 
+L 588 54 
+L 484 54 
 z
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
-    <path d="M 16.2 196.56 
-L 192.6 196.56 
-L 192.6 164.88 
-L 16.2 164.88 
-L 16.2 196.56 
+    <path d="M 98 92 
+Q 106 92 113.105573 92 
+" clip-path="url(#pa31281e306)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 109.505573 90.2 
+L 113.105573 92 
+L 109.505573 93.8 
 z
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="patch_8">
-    <path d="M 16.2 228.96 
-L 104.4 210.96 
-L 192.6 228.96 
-L 104.4 246.96 
-L 16.2 228.96 
+    <path d="M 230 92 
+Q 238 92 245.105573 92 
+" clip-path="url(#pa31281e306)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 241.505573 90.2 
+L 245.105573 92 
+L 241.505573 93.8 
 z
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="patch_9">
-    <path d="M 104.4 110.16 
-L 104.4 120.841475 
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
-    <path d="M 105.94 117.761475 
-L 104.4 120.841475 
-L 102.86 117.761475 
+    <path d="M 380 92 
+Q 388 92 395.105573 92 
+" clip-path="url(#pa31281e306)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 391.505573 90.2 
+L 395.105573 92 
+L 391.505573 93.8 
 z
-" clip-path="url(#p4ec5727710)" style="stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="patch_10">
-    <path d="M 104.4 151.92 
-L 104.4 164.041475 
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
-    <path d="M 105.94 160.961475 
-L 104.4 164.041475 
-L 102.86 160.961475 
+    <path d="M 468 92 
+Q 476 92 483.105573 92 
+" clip-path="url(#pa31281e306)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 479.505573 90.2 
+L 483.105573 92 
+L 479.505573 93.8 
 z
-" clip-path="url(#p4ec5727710)" style="stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="patch_11">
-    <path d="M 104.4 196.56 
-L 104.4 210.121475 
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
-    <path d="M 105.94 207.041475 
-L 104.4 210.121475 
-L 102.86 207.041475 
+    <path d="M 172 42 
+Q 172 51 172 59.105573 
+" clip-path="url(#pa31281e306)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 173.8 55.505573 
+L 172 59.105573 
+L 170.2 55.505573 
 z
-" clip-path="url(#p4ec5727710)" style="stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="patch_12">
-    <path d="M 192.6 228.96 
-L 204.48 228.96 
-L 204.48 136.8 
-L 193.438525 136.8 
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
-    <path d="M 196.518525 138.34 
-L 193.438525 136.8 
-L 196.518525 135.26 
+    <path d="M 4 258 
+Q 8 258 11.105573 258 
+" clip-path="url(#pa31281e306)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 7.505573 256.2 
+L 11.105573 258 
+L 7.505573 259.8 
 z
-" clip-path="url(#p4ec5727710)" style="stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="patch_13">
-    <path d="M 104.4 246.96 
-L 104.4 261.241475 
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
-    <path d="M 105.94 258.161475 
-L 104.4 261.241475 
-L 102.86 258.161475 
+    <path d="M 12 290 
+L 180 290 
+L 180 226 
+L 12 226 
 z
-" clip-path="url(#p4ec5727710)" style="stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
    </g>
    <g id="patch_14">
-    <path d="M 16.2 311.04 
-L 192.6 311.04 
-L 192.6 262.08 
-L 16.2 262.08 
-L 16.2 311.04 
+    <path d="M 204 300 
+L 380 300 
+L 380 216 
+L 204 216 
 z
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
    </g>
    <g id="patch_15">
-    <path d="M 192.6 286.56 
-L 231.84 286.56 
-L 231.84 28.8 
-L 250.441475 28.8 
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
-    <path d="M 247.361475 27.26 
-L 250.441475 28.8 
-L 247.361475 30.34 
+    <path d="M 396 258 
+L 432 234 
+L 468 258 
+L 432 282 
 z
-" clip-path="url(#p4ec5727710)" style="stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
    </g>
    <g id="patch_16">
-    <path d="M 334.8 40.32 
-L 334.8 69.001475 
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
-    <path d="M 336.34 65.921475 
-L 334.8 69.001475 
-L 333.26 65.921475 
+    <path d="M 484 290 
+L 588 290 
+L 588 226 
+L 484 226 
 z
-" clip-path="url(#p4ec5727710)" style="stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
    </g>
    <g id="patch_17">
-    <path d="M 244.8 110.16 
-L 424.8 110.16 
-L 424.8 69.84 
-L 244.8 69.84 
-L 244.8 110.16 
+    <path d="M 180 258 
+Q 192 258 203.105573 258 
+" clip-path="url(#pa31281e306)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 199.505573 256.2 
+L 203.105573 258 
+L 199.505573 259.8 
 z
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="patch_18">
-    <path d="M 334.8 110.16 
-L 334.8 125.161475 
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
-    <path d="M 336.34 122.081475 
-L 334.8 125.161475 
-L 333.26 122.081475 
+    <path d="M 380 258 
+Q 388 258 395.105573 258 
+" clip-path="url(#pa31281e306)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 391.505573 256.2 
+L 395.105573 258 
+L 391.505573 259.8 
 z
-" clip-path="url(#p4ec5727710)" style="stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="patch_19">
-    <path d="M 244.8 183.6 
-L 424.8 183.6 
-L 424.8 126 
-L 244.8 126 
-L 244.8 183.6 
+    <path d="M 468 258 
+Q 476 258 483.105573 258 
+" clip-path="url(#pa31281e306)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 479.505573 256.2 
+L 483.105573 258 
+L 479.505573 259.8 
 z
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="patch_20">
-    <path d="M 334.8 183.6 
-L 334.8 210.121475 
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
-    <path d="M 336.34 207.041475 
-L 334.8 210.121475 
-L 333.26 207.041475 
+    <path d="M 96 312 
+Q 96 301 96 290.894427 
+" clip-path="url(#pa31281e306)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 94.2 294.494427 
+L 96 290.894427 
+L 97.8 294.494427 
 z
-" clip-path="url(#p4ec5727710)" style="stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="patch_21">
-    <path d="M 244.8 228.96 
-L 334.8 210.96 
-L 424.8 228.96 
-L 334.8 246.96 
-L 244.8 228.96 
+    <path d="M 12 360 
+L 588 360 
+L 588 334 
+L 12 334 
 z
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
    </g>
    <g id="patch_22">
-    <path d="M 424.8 228.96 
-L 437.76 228.96 
-L 437.76 90 
-L 425.638525 90 
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
-    <path d="M 428.718525 91.54 
-L 425.638525 90 
-L 428.718525 88.46 
+    <path d="M 536 290 
+Q 536 312 536 333.105573 
+" clip-path="url(#pa31281e306)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 537.8 329.505573 
+L 536 333.105573 
+L 534.2 329.505573 
 z
-" clip-path="url(#p4ec5727710)" style="stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+" clip-path="url(#pa31281e306)" style="stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
-   <g id="patch_23">
-    <path d="M 334.8 246.96 
-L 334.8 261.241475 
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
-    <path d="M 336.34 258.161475 
-L 334.8 261.241475 
-L 333.26 258.161475 
-z
-" clip-path="url(#p4ec5727710)" style="stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+   <g id="line2d_1">
+    <path d="M 432 68 
+L 432 42 
+L 172 42 
+" clip-path="url(#pa31281e306)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_24">
-    <path d="M 244.8 311.04 
-L 424.8 311.04 
-L 424.8 262.08 
-L 244.8 262.08 
-L 244.8 311.04 
-z
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+   <g id="line2d_2">
+    <path d="M 536 130 
+L 536 154 
+L 4 154 
+L 4 258 
+" clip-path="url(#pa31281e306)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_25">
-    <path d="M 334.8 311.04 
-L 334.8 319.561475 
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
-    <path d="M 336.34 316.481475 
-L 334.8 319.561475 
-L 333.26 316.481475 
-z
-" clip-path="url(#p4ec5727710)" style="stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
-   </g>
-   <g id="patch_26">
-    <path d="M 68.4 344.88 
-L 399.6 344.88 
-L 399.6 320.4 
-L 68.4 320.4 
-L 68.4 344.88 
-z
-" clip-path="url(#p4ec5727710)" style="fill: none; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+   <g id="line2d_3">
+    <path d="M 432 282 
+L 432 312 
+L 96 312 
+" clip-path="url(#pa31281e306)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
-    <text style="font-weight: 700; font-size: 10.2px; font-family: 'Times New Roman'; text-anchor: middle" x="104.4" y="21.076359" transform="rotate(-0 104.4 21.076359)">C1: Baseline geometry</text>
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Times New Roman'; text-anchor: start" x="12" y="18.131367" transform="rotate(-0 12 18.131367)">Airfoil optimization</text>
    </g>
    <g id="text_2">
-    <!-- APC 22$\times$13 -->
-    <g transform="translate(81.855 33.697266)">
-     <text>
-      <tspan x="0" y="-0.90625" style="font-weight: 700; font-size: 9px; font-family: 'Times New Roman'">A</tspan>
-      <tspan x="6.499512" y="-0.90625" style="font-weight: 700; font-size: 9px; font-family: 'Times New Roman'">P</tspan>
-      <tspan x="11.99707" y="-0.90625" style="font-weight: 700; font-size: 9px; font-family: 'Times New Roman'">C</tspan>
-      <tspan x="18.496582" y="-0.90625" style="font-weight: 700; font-size: 9px; font-family: 'Times New Roman'"> </tspan>
-      <tspan x="20.746582" y="-0.90625" style="font-weight: 700; font-size: 9px; font-family: 'Times New Roman'">2</tspan>
-      <tspan x="25.246582" y="-0.90625" style="font-weight: 700; font-size: 9px; font-family: 'Times New Roman'">2</tspan>
-      <tspan x="36.064575" y="-0.90625" style="font-weight: 700; font-size: 9px; font-family: 'Times New Roman'">1</tspan>
-      <tspan x="40.564575" y="-0.90625" style="font-weight: 700; font-size: 9px; font-family: 'Times New Roman'">3</tspan>
-      <tspan x="29.746582" y="-0.90625" style="font-weight: 700; font-size: 9px; font-family: 'STIXGeneral'">×</tspan>
-     </text>
-    </g>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Times New Roman'; text-anchor: end" x="588" y="17.667461" transform="rotate(-0 588 17.667461)">10 independent spanwise stations</text>
    </g>
    <g id="text_3">
-    <text style="font-weight: 700; font-size: 9.4px; font-family: 'Times New Roman'" transform="translate(64.586594 57.430709)">Airfoil optimization</text>
-    <text style="font-weight: 700; font-size: 9.4px; font-family: 'Times New Roman'" transform="translate(37.933187 66.450009)">10 independent spanwise stations</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Times New Roman'; text-anchor: middle" x="55" y="83.689687" transform="rotate(-0 55 83.689687)">C1: Baseline</text>
    </g>
    <g id="text_4">
-    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Times New Roman'" transform="translate(71.692562 91.318831)">Evaluate at local</text>
-    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Times New Roman'" transform="translate(69.511875 99.988106)">Reynolds number</text>
+    <!-- APC 22$\times$13 -->
+    <g transform="translate(25.795 104.644859)">
+     <text>
+      <tspan x="0" y="-0.875" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'">A</tspan>
+      <tspan x="8.485474" y="-0.875" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'">P</tspan>
+      <tspan x="15.662842" y="-0.875" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'">C</tspan>
+      <tspan x="24.148315" y="-0.875" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'"> </tspan>
+      <tspan x="27.085815" y="-0.875" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'">2</tspan>
+      <tspan x="32.960815" y="-0.875" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'">2</tspan>
+      <tspan x="46.35582" y="-0.875" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'">1</tspan>
+      <tspan x="52.23082" y="-0.875" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'">3</tspan>
+      <tspan x="38.835815" y="-0.875" style="font-size: 11.8px; font-family: 'STIXGeneral'">×</tspan>
+     </text>
+    </g>
    </g>
    <g id="text_5">
-    <text style="font-weight: 700; font-size: 9.3px; font-family: 'Times New Roman'; text-anchor: middle" x="104.4" y="138.954258" transform="rotate(-0 104.4 138.954258)">PARSEC parameters</text>
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Times New Roman'; text-anchor: middle" x="172" y="83.801758" transform="rotate(-0 172 83.801758)">PARSEC</text>
    </g>
    <g id="text_6">
-    <!-- XFOIL: maximize $c_l/c_d$ -->
-    <g transform="translate(57.28 182.849336)">
-     <text>
-      <tspan x="0" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">X</tspan>
-      <tspan x="6.860596" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">F</tspan>
-      <tspan x="12.663574" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">O</tspan>
-      <tspan x="20.052979" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">I</tspan>
-      <tspan x="23.75" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">L</tspan>
-      <tspan x="30.086426" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">:</tspan>
-      <tspan x="33.25" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'"> </tspan>
-      <tspan x="35.625" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">m</tspan>
-      <tspan x="43.538574" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">a</tspan>
-      <tspan x="48.288574" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">x</tspan>
-      <tspan x="53.038574" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">i</tspan>
-      <tspan x="55.677979" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">m</tspan>
-      <tspan x="63.591553" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">i</tspan>
-      <tspan x="66.230957" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">z</tspan>
-      <tspan x="70.44751" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">e</tspan>
-      <tspan x="74.664062" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'"> </tspan>
-      <tspan x="77.039062" y="-0.09375" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'STIXGeneral'">c</tspan>
-      <tspan x="86.209235" y="-0.09375" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'STIXGeneral'">c</tspan>
-      <tspan x="81.25705" y="1.29375" style="font-style: italic; font-weight: 700; font-size: 6.65px; font-family: 'STIXGeneral'">l</tspan>
-      <tspan x="90.427222" y="1.29375" style="font-style: italic; font-weight: 700; font-size: 6.65px; font-family: 'STIXGeneral'">d</tspan>
-      <tspan x="83.568243" y="-0.09375" style="font-weight: 700; font-size: 9.5px; font-family: 'STIXGeneral'">/</tspan>
-     </text>
-    </g>
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Times New Roman'; text-anchor: middle" x="172" y="104.801758" transform="rotate(-0 172 104.801758)">parameters</text>
    </g>
    <g id="text_7">
-    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle" x="104.4" y="231.163555" transform="rotate(-0 104.4 231.163555)">GA stop?</text>
+    <!-- XFOIL: maximize $c_l/c_d$ -->
+    <g transform="translate(255.0265 83.622445)">
+     <text>
+      <tspan x="0" y="-0.859375" style="font-weight: 700; font-size: 11.7px; font-family: 'Times New Roman'">X</tspan>
+      <tspan x="8.485474" y="-0.859375" style="font-weight: 700; font-size: 11.7px; font-family: 'Times New Roman'">F</tspan>
+      <tspan x="15.662842" y="-0.859375" style="font-weight: 700; font-size: 11.7px; font-family: 'Times New Roman'">O</tspan>
+      <tspan x="24.802368" y="-0.859375" style="font-weight: 700; font-size: 11.7px; font-family: 'Times New Roman'">I</tspan>
+      <tspan x="29.375" y="-0.859375" style="font-weight: 700; font-size: 11.7px; font-family: 'Times New Roman'">L</tspan>
+      <tspan x="37.212158" y="-0.859375" style="font-weight: 700; font-size: 11.7px; font-family: 'Times New Roman'">:</tspan>
+      <tspan x="41.125" y="-0.859375" style="font-weight: 700; font-size: 11.7px; font-family: 'Times New Roman'"> </tspan>
+      <tspan x="44.0625" y="-0.859375" style="font-weight: 700; font-size: 11.7px; font-family: 'Times New Roman'">m</tspan>
+      <tspan x="53.850342" y="-0.859375" style="font-weight: 700; font-size: 11.7px; font-family: 'Times New Roman'">a</tspan>
+      <tspan x="59.725342" y="-0.859375" style="font-weight: 700; font-size: 11.7px; font-family: 'Times New Roman'">x</tspan>
+      <tspan x="65.600342" y="-0.859375" style="font-weight: 700; font-size: 11.7px; font-family: 'Times New Roman'">i</tspan>
+      <tspan x="68.864868" y="-0.859375" style="font-weight: 700; font-size: 11.7px; font-family: 'Times New Roman'">m</tspan>
+      <tspan x="78.65271" y="-0.859375" style="font-weight: 700; font-size: 11.7px; font-family: 'Times New Roman'">i</tspan>
+      <tspan x="81.917236" y="-0.859375" style="font-weight: 700; font-size: 11.7px; font-family: 'Times New Roman'">z</tspan>
+      <tspan x="87.132446" y="-0.859375" style="font-weight: 700; font-size: 11.7px; font-family: 'Times New Roman'">e</tspan>
+      <tspan x="92.347656" y="-0.859375" style="font-weight: 700; font-size: 11.7px; font-family: 'Times New Roman'"> </tspan>
+      <tspan x="95.285156" y="-0.859375" style="font-style: italic; font-size: 11.7px; font-family: 'STIXGeneral'">c</tspan>
+      <tspan x="106.58488" y="-0.859375" style="font-style: italic; font-size: 11.7px; font-family: 'STIXGeneral'">c</tspan>
+      <tspan x="100.502151" y="0.729688" style="font-style: italic; font-size: 8.19px; font-family: 'STIXGeneral'">l</tspan>
+      <tspan x="111.801875" y="0.729688" style="font-style: italic; font-size: 8.19px; font-family: 'STIXGeneral'">d</tspan>
+      <tspan x="103.318385" y="-0.859375" style="font-size: 11.7px; font-family: 'STIXGeneral'">/</tspan>
+     </text>
+    </g>
    </g>
    <g id="text_8">
-    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Times New Roman'" transform="translate(216.531602 200.440664) rotate(-90)">GA update</text>
+    <text style="font-weight: 700; font-size: 10.7px; font-family: 'Times New Roman'; text-anchor: middle" x="313" y="104.388273" transform="rotate(-0 313 104.388273)">at local Reynolds number</text>
    </g>
    <g id="text_9">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'Times New Roman'; text-anchor: middle; fill: #e00000" x="104.4" y="273.759531" transform="rotate(-0 104.4 273.759531)">C2: Optimized airfoils</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Times New Roman'; text-anchor: middle" x="432" y="94.667461" transform="rotate(-0 432 94.667461)">GA stop?</text>
    </g>
    <g id="text_10">
-    <text style="font-weight: 700; font-size: 8.7px; font-family: 'Times New Roman'; text-anchor: middle" x="104.4" y="290.009836" transform="rotate(-0 104.4 290.009836)">Baseline chord lengths and</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Times New Roman'; text-anchor: middle; fill: #c00000" x="536" y="69.783437" transform="rotate(-0 536 69.783437)">C2: Optimized</text>
    </g>
    <g id="text_11">
-    <text style="font-weight: 700; font-size: 8.7px; font-family: 'Times New Roman'; text-anchor: middle" x="104.4" y="302.249836" transform="rotate(-0 104.4 302.249836)">twist angles retained</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Times New Roman'; text-anchor: middle; fill: #c00000" x="536" y="84.689687" transform="rotate(-0 536 84.689687)">airfoils</text>
    </g>
    <g id="text_12">
-    <text style="font-weight: 700; font-size: 10.1px; font-family: 'Times New Roman'; text-anchor: middle" x="334.8" y="31.142727" transform="rotate(-0 334.8 31.142727)">Chord/twist optimization</text>
+    <text style="font-weight: 700; font-size: 10.8px; font-family: 'Times New Roman'; text-anchor: middle" x="536" y="104.420719" transform="rotate(-0 536 104.420719)">Baseline chord</text>
    </g>
    <g id="text_13">
-    <text style="font-weight: 700; font-size: 9.4px; font-family: 'Times New Roman'; text-anchor: middle" x="334.8" y="84.980359" transform="rotate(-0 334.8 84.980359)">20 independent variables</text>
+    <text style="font-weight: 700; font-size: 10.8px; font-family: 'Times New Roman'; text-anchor: middle" x="536" y="119.420719" transform="rotate(-0 536 119.420719)">and twist retained</text>
    </g>
    <g id="text_14">
-    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman'; text-anchor: middle" x="334.8" y="99.906734" transform="rotate(-0 334.8 99.906734)">10 chord lengths + 10 twist angles</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Times New Roman'; text-anchor: middle" x="476" y="84.241406" transform="rotate(-0 476 84.241406)">Yes</text>
    </g>
    <g id="text_15">
-    <!-- QPROP: maximize $\overline{\eta}$ -->
-    <g transform="translate(291.4895 140.627109)">
-     <text>
-      <tspan x="0" y="-0.97425" style="font-weight: 700; font-size: 9.7px; font-family: 'Times New Roman'">Q</tspan>
-      <tspan x="7.583862" y="-0.97425" style="font-weight: 700; font-size: 9.7px; font-family: 'Times New Roman'">P</tspan>
-      <tspan x="13.539551" y="-0.97425" style="font-weight: 700; font-size: 9.7px; font-family: 'Times New Roman'">R</tspan>
-      <tspan x="20.580688" y="-0.97425" style="font-weight: 700; font-size: 9.7px; font-family: 'Times New Roman'">O</tspan>
-      <tspan x="28.164551" y="-0.97425" style="font-weight: 700; font-size: 9.7px; font-family: 'Times New Roman'">P</tspan>
-      <tspan x="34.120239" y="-0.97425" style="font-weight: 700; font-size: 9.7px; font-family: 'Times New Roman'">:</tspan>
-      <tspan x="37.367065" y="-0.97425" style="font-weight: 700; font-size: 9.7px; font-family: 'Times New Roman'"> </tspan>
-      <tspan x="39.804565" y="-0.97425" style="font-weight: 700; font-size: 9.7px; font-family: 'Times New Roman'">m</tspan>
-      <tspan x="47.926392" y="-0.97425" style="font-weight: 700; font-size: 9.7px; font-family: 'Times New Roman'">a</tspan>
-      <tspan x="52.801392" y="-0.97425" style="font-weight: 700; font-size: 9.7px; font-family: 'Times New Roman'">x</tspan>
-      <tspan x="57.676392" y="-0.97425" style="font-weight: 700; font-size: 9.7px; font-family: 'Times New Roman'">i</tspan>
-      <tspan x="60.385254" y="-0.97425" style="font-weight: 700; font-size: 9.7px; font-family: 'Times New Roman'">m</tspan>
-      <tspan x="68.50708" y="-0.97425" style="font-weight: 700; font-size: 9.7px; font-family: 'Times New Roman'">i</tspan>
-      <tspan x="71.215942" y="-0.97425" style="font-weight: 700; font-size: 9.7px; font-family: 'Times New Roman'">z</tspan>
-      <tspan x="75.543457" y="-0.97425" style="font-weight: 700; font-size: 9.7px; font-family: 'Times New Roman'">e</tspan>
-      <tspan x="79.870972" y="-0.97425" style="font-weight: 700; font-size: 9.7px; font-family: 'Times New Roman'"> </tspan>
-      <tspan x="82.308472" y="-0.76875" style="font-style: italic; font-weight: 700; font-size: 9.7px; font-family: 'STIXGeneral'">η</tspan>
-     </text>
-     <rect x="82.308472" y="-7.7875" width="4.757996" height="0.60625"/>
-    </g>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Times New Roman'; text-anchor: middle" x="302" y="34.551484" transform="rotate(-0 302 34.551484)">GA update</text>
    </g>
    <g id="text_16">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'Times New Roman'; text-anchor: middle" x="334.8" y="157.604766" transform="rotate(-0 334.8 157.604766)">6000 rpm, 0-40 m/s</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Times New Roman'; text-anchor: start" x="443" y="58.241406" transform="rotate(-0 443 58.241406)">No</text>
    </g>
    <g id="text_17">
-    <!-- subject to $\overline{T}\geq\overline{T}_{\mathrm{ref}}$ -->
-    <g transform="translate(298.7475 176.125)">
-     <text>
-      <tspan x="0" y="-0.96125" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">s</tspan>
-      <tspan x="3.697021" y="-0.96125" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">u</tspan>
-      <tspan x="8.980469" y="-0.96125" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">b</tspan>
-      <tspan x="14.263916" y="-0.96125" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">j</tspan>
-      <tspan x="17.42749" y="-0.96125" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">e</tspan>
-      <tspan x="21.644043" y="-0.96125" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">c</tspan>
-      <tspan x="25.860596" y="-0.96125" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">t</tspan>
-      <tspan x="29.02417" y="-0.96125" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'"> </tspan>
-      <tspan x="31.39917" y="-0.96125" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">t</tspan>
-      <tspan x="34.562744" y="-0.96125" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'">o</tspan>
-      <tspan x="39.312744" y="-0.96125" style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'"> </tspan>
-      <tspan x="41.687744" y="-0.71875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'STIXGeneral'">T</tspan>
-      <tspan x="57.573615" y="-0.71875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'STIXGeneral'">T</tspan>
-      <tspan x="48.970432" y="-0.96125" style="font-weight: 700; font-size: 9.5px; font-family: 'STIXGeneral'">≥</tspan>
-      <tspan x="63.539979" y="0.42625" style="font-weight: 700; font-size: 6.65px; font-family: 'STIXGeneral'">r</tspan>
-      <tspan x="66.49257" y="0.42625" style="font-weight: 700; font-size: 6.65px; font-family: 'STIXGeneral'">e</tspan>
-      <tspan x="69.445161" y="0.42625" style="font-weight: 700; font-size: 6.65px; font-family: 'STIXGeneral'">f</tspan>
-     </text>
-     <rect x="41.687744" y="-9.8125" width="5.804489" height="0.59375"/>
-     <rect x="57.573615" y="-9.8125" width="5.804489" height="0.59375"/>
-    </g>
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Times New Roman'; text-anchor: start" x="12" y="191.131367" transform="rotate(-0 12 191.131367)">Chord/twist optimization</text>
    </g>
    <g id="text_18">
-    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle" x="334.8" y="231.163555" transform="rotate(-0 334.8 231.163555)">GA stop?</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Times New Roman'; text-anchor: middle" x="96" y="250.645" transform="rotate(-0 96 250.645)">10 chord lengths +</text>
    </g>
    <g id="text_19">
-    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Times New Roman'" transform="translate(450.531602 178.840664) rotate(-90)">GA update</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Times New Roman'; text-anchor: middle" x="96" y="270.65668" transform="rotate(-0 96 270.65668)">10 twist angles</text>
    </g>
    <g id="text_20">
-    <text style="font-weight: 700; font-size: 9.9px; font-family: 'Times New Roman'; text-anchor: middle; fill: #0000ff" x="334.8" y="280.927055" transform="rotate(-0 334.8 280.927055)">C3: Sequentially optimized</text>
+    <!-- QPROP: maximize $\overline{\eta}$ -->
+    <g transform="translate(237.142 238.903953)">
+     <text>
+      <tspan x="0" y="-0.658875" style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'">Q</tspan>
+      <tspan x="9.528442" y="-0.658875" style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'">P</tspan>
+      <tspan x="17.01123" y="-0.658875" style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'">R</tspan>
+      <tspan x="25.857788" y="-0.658875" style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'">O</tspan>
+      <tspan x="35.38623" y="-0.658875" style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'">P</tspan>
+      <tspan x="42.869019" y="-0.658875" style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'">:</tspan>
+      <tspan x="46.948364" y="-0.658875" style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'"> </tspan>
+      <tspan x="50.010864" y="-0.658875" style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'">m</tspan>
+      <tspan x="60.21521" y="-0.658875" style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'">a</tspan>
+      <tspan x="66.34021" y="-0.658875" style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'">x</tspan>
+      <tspan x="72.46521" y="-0.658875" style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'">i</tspan>
+      <tspan x="75.868652" y="-0.658875" style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'">m</tspan>
+      <tspan x="86.072998" y="-0.658875" style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'">i</tspan>
+      <tspan x="89.47644" y="-0.658875" style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'">z</tspan>
+      <tspan x="94.913574" y="-0.658875" style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'">e</tspan>
+      <tspan x="100.350708" y="-0.658875" style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'"> </tspan>
+      <tspan x="103.413208" y="-0.934375" style="font-style: italic; font-size: 12.3px; font-family: 'STIXGeneral'">η</tspan>
+     </text>
+     <rect x="103.413208" y="-8.4625" width="5.806503" height="0.76875"/>
+    </g>
    </g>
    <g id="text_21">
-    <text style="font-weight: 700; font-size: 9.9px; font-family: 'Times New Roman'; text-anchor: middle; fill: #0000ff" x="334.8" y="297.40043" transform="rotate(-0 334.8 297.40043)">geometry</text>
+    <!-- 6000 rpm, $V=0$–$40$ m/s -->
+    <g transform="translate(234.464 260.668)">
+     <text>
+      <tspan x="0" y="-0.875" style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'">6</tspan>
+      <tspan x="5.8125" y="-0.875" style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'">0</tspan>
+      <tspan x="11.625" y="-0.875" style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'">0</tspan>
+      <tspan x="17.4375" y="-0.875" style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'">0</tspan>
+      <tspan x="23.25" y="-0.875" style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'"> </tspan>
+      <tspan x="26.15625" y="-0.875" style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'">r</tspan>
+      <tspan x="31.315979" y="-0.875" style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'">p</tspan>
+      <tspan x="37.78125" y="-0.875" style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'">m</tspan>
+      <tspan x="47.464966" y="-0.875" style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'">,</tspan>
+      <tspan x="50.371216" y="-0.875" style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'"> </tspan>
+      <tspan x="77.513223" y="-0.875" style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'">–</tspan>
+      <tspan x="94.950693" y="-0.875" style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'"> </tspan>
+      <tspan x="97.856943" y="-0.875" style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'">m</tspan>
+      <tspan x="107.540659" y="-0.875" style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'">/</tspan>
+      <tspan x="110.770456" y="-0.875" style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'">s</tspan>
+      <tspan x="53.277466" y="-0.875" style="font-style: italic; font-size: 11.6px; font-family: 'STIXGeneral'">V</tspan>
+      <tspan x="62.058972" y="-0.875" style="font-size: 11.6px; font-family: 'STIXGeneral'">=</tspan>
+      <tspan x="71.700739" y="-0.875" style="font-size: 11.6px; font-family: 'STIXGeneral'">0</tspan>
+      <tspan x="83.325723" y="-0.875" style="font-size: 11.6px; font-family: 'STIXGeneral'">4</tspan>
+      <tspan x="89.138208" y="-0.875" style="font-size: 11.6px; font-family: 'STIXGeneral'">0</tspan>
+     </text>
+    </g>
    </g>
    <g id="text_22">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'Times New Roman'; text-anchor: middle" x="234" y="334.881406" transform="rotate(-0 234 334.881406)">CFD assessment: C1, C2, C3</text>
+    <!-- subject to $\overline{T}\geq\overline{T}_{\mathrm{ref}}$ -->
+    <g transform="translate(248.812 286.071)">
+     <text>
+      <tspan x="0" y="-0.23575" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'">s</tspan>
+      <tspan x="4.572632" y="-0.23575" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'">u</tspan>
+      <tspan x="11.107422" y="-0.23575" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'">b</tspan>
+      <tspan x="17.642212" y="-0.23575" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'">j</tspan>
+      <tspan x="21.555054" y="-0.23575" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'">e</tspan>
+      <tspan x="26.770264" y="-0.23575" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'">c</tspan>
+      <tspan x="31.985474" y="-0.23575" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'">t</tspan>
+      <tspan x="35.898315" y="-0.23575" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'"> </tspan>
+      <tspan x="38.835815" y="-0.23575" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'">t</tspan>
+      <tspan x="42.748657" y="-0.23575" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'">o</tspan>
+      <tspan x="48.623657" y="-0.23575" style="font-weight: 700; font-size: 11.8px; font-family: 'Times New Roman'"> </tspan>
+      <tspan x="51.561157" y="-0.41875" style="font-style: italic; font-size: 11.8px; font-family: 'STIXGeneral'">T</tspan>
+      <tspan x="69.536316" y="-0.41875" style="font-style: italic; font-size: 11.8px; font-family: 'STIXGeneral'">T</tspan>
+      <tspan x="59.790863" y="-0.23575" style="font-size: 11.8px; font-family: 'STIXGeneral'">≥</tspan>
+      <tspan x="76.254711" y="1.353313" style="font-size: 8.26px; font-family: 'STIXGeneral'">r</tspan>
+      <tspan x="78.993636" y="1.353313" style="font-size: 8.26px; font-family: 'STIXGeneral'">e</tspan>
+      <tspan x="82.645533" y="1.353313" style="font-size: 8.26px; font-family: 'STIXGeneral'">f</tspan>
+     </text>
+     <rect x="51.561157" y="-10.525" width="6.533005" height="0.7375"/>
+     <rect x="69.536316" y="-10.525" width="6.533005" height="0.7375"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Times New Roman'; text-anchor: middle" x="432" y="260.667461" transform="rotate(-0 432 260.667461)">GA stop?</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'; text-anchor: middle; fill: #0000c0" x="536" y="241.679781" transform="rotate(-0 536 241.679781)">C3: Sequentially</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'; text-anchor: middle; fill: #0000c0" x="536" y="258.690656" transform="rotate(-0 536 258.690656)">optimized</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 11.6px; font-family: 'Times New Roman'; text-anchor: middle; fill: #0000c0" x="536" y="275.578281" transform="rotate(-0 536 275.578281)">geometry</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Times New Roman'; text-anchor: middle" x="476" y="250.241406" transform="rotate(-0 476 250.241406)">Yes</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Times New Roman'; text-anchor: middle" x="264" y="326.551484" transform="rotate(-0 264 326.551484)">GA update</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Times New Roman'; text-anchor: start" x="443" y="299.241406" transform="rotate(-0 443 299.241406)">No</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 12.3px; font-family: 'Times New Roman'; text-anchor: middle" x="300" y="349.75693" transform="rotate(-0 300 349.75693)">CFD assessment</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p4ec5727710">
-   <rect x="0" y="0" width="468" height="345.6"/>
+  <clipPath id="pa31281e306">
+   <rect x="0" y="0" width="600" height="366"/>
   </clipPath>
  </defs>
 </svg>
