@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-18",
+  "primary_manuscript_evidence": {
+    "label": "C1_V20_blade_only",
+    "velocity_m_s": 20,
+    "nominal_rpm": 6000,
+    "yplus_value": 2.720868139577458,
+    "saved_iteration": 2834,
+    "statistic": "area-weighted surface mean at the final saved iteration",
+    "report_type": "surface-areaavg",
+    "field": "y-plus",
+    "surface_names": [
+      "blade1-contact_region-src",
+      "blade2-contact_region-src",
+      "blade3-contact_region-trg",
+      "blade4-contact_region-trg",
+      "blade5"
+    ],
+    "hub_included": false,
+    "is_maximum": false,
+    "is_all_wall_spatial_range": false,
+    "is_temporal_mean": false,
+    "monitor_matches_case_saved_state": true,
+    "saved_state_excerpt": "(\"y_plus\" (4. 0. 1. 2. 3.) (0. 2834. (2.720868139577458)))",
+    "report_definition_excerpt": "((name . \"y_plus\") (report-definition surface-areaavg (field . \"y-plus\") (old-props field \"y-plus\" per-surface? #f average-over 1 surface-ids (3 2 1 0 4) location-type (2 2 2 2 2) surface-names (blade1-contact_region-src blade2-contact_region-src blade3-contact_region-trg blade4-contact_region-trg blade5) cff-field? #f phase \"mixture\" header \"\" retain-instantaneous-values? #f name \"y_plus\" type \"surface-areaavg\")",
+    "input_files": [
+      {
+        "path": "D:\\KJJ_2026\\ansys_data_20260831\\c1_260703_basline_round_v_0_10_20_30_40\\v_20\\0702_baseline_round_v20.cas",
+        "bytes": 1222550192,
+        "mtime_ns": 1786442416000000000
+      },
+      {
+        "path": "D:\\KJJ_2026\\ansys_data_20260831\\c1_260703_basline_round_v_0_10_20_30_40\\v_20\\0702_baseline_round_v20.dat",
+        "bytes": 2784292169,
+        "mtime_ns": 1786442436000000000
+      },
+      {
+        "path": "D:\\KJJ_2026\\ansys_data_20260831\\c1_260703_basline_round_v_0_10_20_30_40\\v_20\\y_plus-rfile.out",
+        "bytes": 63819,
+        "mtime_ns": 1783198878000000000
+      }
+    ],
+    "copied_monitor": "source_data\\added_diagnostics\\yplus\\C1_V20_blade_only_y_plus-rfile.out",
+    "monitor_sha256": "ac0935952cbf15257357402efd1f7d149dfb3b1fc7a92bc01ffc28e13d08fbe2",
+    "source_files_unchanged": true,
+    "adopted_solution_association": {
+      "mapping_source": "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261029_V20_QPROP_CFD_3D_analysis\\C1_source_audit.json",
+      "mapping_sha256": "effad42a180936c1334103240d69409708af06bd61ce5bb9353bcdaf39449853",
+      "source_case_and_data_exactly_match_adopted_C1_audit": true,
+      "saved_thrust_report": "(\"thrust\" (11. 15. 14. 13. 12.) (0. 2834. (30.32049491876961)))",
+      "saved_torque_report": "(\"torque\" (11. 15. 14. 13. 12.) (0. 2834. (-1.433584621265151)))",
+      "periodic_sector_thrust_N": 30.32049491876961,
+      "periodic_sector_torque_N_m": -1.433584621265151,
+      "two_blade_thrust_N": 60.64098983753922,
+      "positive_two_blade_torque_N_m": 2.867169242530302,
+      "paper_C1_thrust_N": 60.64098983753923,
+      "paper_C1_torque_N_m": 2.8671692425303004,
+      "saved_loads_match_adopted_paper_C1_values": true
+    }
+  },
+  "secondary_scope_warning": {
+    "label": "historical_C4_displayed_C3_V20_hub_included",
+    "velocity_m_s": 20,
+    "nominal_rpm": 6000,
+    "yplus_value": 2.502453429732875,
+    "saved_iteration": 1617,
+    "statistic": "area-weighted surface mean at the final saved iteration",
+    "report_type": "surface-areaavg",
+    "field": "y-plus",
+    "surface_names": [
+      "blade1",
+      "blade2",
+      "blade3",
+      "blade4",
+      "blade5",
+      "hub"
+    ],
+    "hub_included": true,
+    "is_maximum": false,
+    "is_all_wall_spatial_range": false,
+    "is_temporal_mean": false,
+    "monitor_matches_case_saved_state": true,
+    "saved_state_excerpt": "(\"y_plus\" (5. 0. 1. 2. 3. 4.) (0. 1617. (2.502453429732875)))",
+    "report_definition_excerpt": "((name . \"y_plus\") (report-definition surface-areaavg (field . \"y-plus\") (old-props field \"y-plus\" per-surface? #f average-over 1 surface-ids (4 3 2 1 0 5) location-type (2 2 2 2 2 2) surface-names (blade1 blade2 blade3 blade4 blade5 hub) cff-field? #f phase \"mixture\" header \"\" retain-instantaneous-values? #f name \"y_plus\" type \"surface-areaavg\")",
+    "input_files": [
+      {
+        "path": "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.cas",
+        "bytes": 1234749221,
+        "mtime_ns": 1785393970000000000
+      },
+      {
+        "path": "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.dat",
+        "bytes": 2812761859,
+        "mtime_ns": 1785393990000000000
+      },
+      {
+        "path": "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\y_plus-rfile.out",
+        "bytes": 34562,
+        "mtime_ns": 1785393918000000000
+      }
+    ],
+    "copied_monitor": "source_data\\added_diagnostics\\yplus\\historical_C4_displayed_C3_V20_hub_included_y_plus-rfile.out",
+    "monitor_sha256": "15b5a028b5f195b39f7905180fdac56028a2b13db577234f519a4392d1c9d0d0",
+    "source_files_unchanged": true,
+    "direct_comparison_to_C1_blade_only_mean_valid": false,
+    "scope_warning": "Includes the hub; do not compare this number to the C1 blade-only mean as identical surface populations."
+  },
+  "grid_sensitivity_family_yplus_verified": false,
+  "grid_sensitivity_note": "The grid-dependence workbook contains no y-plus entry; the primary value belongs to the adopted C1 V20 solution, not each 10/15.3/16.5/18/25-million grid.",
+  "C2_V20_saved_yplus_monitor_identified": false,
+  "maximum_yplus_verified": false,
+  "no_new_solver_run": true,
+  "recommended_english_sentence": "For the adopted baseline solution at 20 m/s, the blade-area-weighted mean y+ is 2.721."
+}

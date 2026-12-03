@@ -1,0 +1,85 @@
+% !TeX root = main.tex
+\section*{Methodology}
+\label{sec:methods}
+\setcounter{subsection}{0}
+\renewcommand{\theHsubsection}{methods.\arabic{subsection}}
+
+\subsection{Aerodynamic Calculation Methods}
+Sectional lift and drag coefficients are calculated using the
+panel-method-based solver XFOIL. The aerodynamic performance of the
+complete propeller is calculated using BEMT by the open-source program QPROP. These computationally
+efficient models are used within the optimization process.
+
+For the two-bladed propeller ($B=2$), the blade-element thrust and torque are
+\begin{equation}
+ \begin{aligned}
+ \mathrm dT&=\tfrac12\rho W^2BC(c_l\cos\phi-c_d\sin\phi)\,\mathrm dr\\
+ \mathrm dQ&=\tfrac12\rho W^2BCr(c_l\sin\phi+c_d\cos\phi)\,\mathrm dr
+ \end{aligned}
+ \label{eq:bladeforces}
+\end{equation}
+Both sectional lift and drag contribute to thrust and torque, while chord
+lengths and twist angles affect local incidence and induced flow.
+
+\subsection{Propeller Configurations and Optimization}
+In this study, three propeller geometries (C1, C2, and C3) are analyzed
+and compared (Fig.~\ref{fig:framework}). C1 is the baseline APC 22$\times$13 propeller. C2 uses
+optimized airfoils while retaining the baseline chord lengths and twist
+angles. C3 is obtained by subsequently optimizing the chord lengths and
+twist angles of C2. For C2, a genetic algorithm independently
+optimizes the PARSEC parameters of the airfoil at each of ten spanwise
+stations ($r/R=0.10$--1.00) to maximize sectional $c_l/c_d$. The aerodynamic
+coefficients at each station are evaluated at its local Reynolds number.
+
+For C3, twenty independent design variables, including ten chord lengths
+and ten twist angles, are assembled into the design vector
+$\boldsymbol{d}=(C_1,\ldots,C_{10},\beta_1,\ldots,\beta_{10})$.
+Each variable is bounded between 0.50 and 1.50 times its corresponding
+baseline value. Performance is evaluated at
+6000 rpm over freestream velocities from 0 to 40 m/s. The objective is
+to maximize the mean propulsive efficiency over these velocities while
+maintaining a mean thrust no lower than reference
+$\overline T_{\mathrm{ref}}$:
+\begin{equation}
+ \max_{\boldsymbol{d}}\;\overline\eta(\boldsymbol{d}),\qquad
+ \overline T(\boldsymbol{d})\geq \overline T_{\mathrm{ref}},\qquad
+ (\overline\eta,\overline T)=\frac1{41}
+ \sum_{k=0}^{40}\bigl(\eta(V_k),T(V_k)\bigr)
+ \label{eq:objective}
+\end{equation}
+Designs below the thrust reference receive a
+quadratic thrust-deficit penalty, whereas designs satisfying the
+constraint are ranked solely by mean efficiency.
+The genetic algorithm uses a population of 1000, a maximum of 2000 generations,
+a stall-generation limit of 50, and a function tolerance of $10^{-3}$.
+
+\input{figure/Optimization_framework/placement.tex}
+\FloatBarrier
+
+\subsection{CFD Setup and Verification}
+The selected propeller designs are assessed using steady Reynolds-averaged
+Navier--Stokes calculations with the $k$--$\omega$ shear-stress transport
+(SST) model and a rotating reference frame. Figure~\ref{fig:domain} shows
+(a) the computational domain, boundary conditions, and local blade mesh
+and (b) the baseline mesh-sensitivity results. For the baseline case, $y^+<1$ is satisfied
+near the blade walls. Both calculation methods are validated
+against the performance data and show good agreement, with mean absolute
+errors below 1.00\%. Efficiency exhibits weak mesh sensitivity for meshes
+of 18 million cells or more (Fig.~\ref{fig:domain}b), with a 0.23\% difference
+between the 18- and 25-million-cell cases. Performance is evaluated at
+10, 20, 30, and 40 m/s.
+
+\input{figure/Fig_01_domain_mesh/placement.tex}
+
+\FloatBarrier
+\subsection{Performance Metrics and Flow Analysis}
+Performance is evaluated using shaft power and propulsive efficiency.
+The surfaces of both blades are divided into segments with a spanwise
+width of $0.10R$, and pressure and viscous forces are integrated to calculate
+total and segmentwise thrust and torque.
+Surface pressure is compared using a pressure coefficient that accounts
+for the local blade speed.
+In this research, reverse flow and radial flow over the blade suction
+surface are assessed using the chordwise and radial components of
+rotating-relative velocity, $v_{\mathrm{ch}}$ and $v_{\mathrm{rad}}$.
+

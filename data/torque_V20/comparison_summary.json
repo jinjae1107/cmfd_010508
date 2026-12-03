@@ -1,0 +1,217 @@
+{
+  "case_totals": [
+    {
+      "method": "BEMT",
+      "case": "C1",
+      "flow_reference": "QPROP local induced flow",
+      "basis": "sectional axial-tangential plane",
+      "a_m_s": 347.2,
+      "L_N": 69.48009577771403,
+      "D_N": 1.7988333754437276,
+      "Q_L_Nm": 2.7850446236689743,
+      "Q_D_Nm": 0.28538357488542687,
+      "Q_Nm": 3.070428198554401,
+      "T_L_N": 66.90390451612147,
+      "T_D_N": -0.5108356297854965,
+      "T_N": 66.39306888633597,
+      "native_reported_Q_Nm": 3.07,
+      "native_minus_reconstructed_Q_Nm": -0.0004281985544012379
+    },
+    {
+      "method": "BEMT",
+      "case": "C2",
+      "flow_reference": "QPROP local induced flow",
+      "basis": "sectional axial-tangential plane",
+      "a_m_s": 347.2,
+      "L_N": 75.93048910847915,
+      "D_N": 0.7289716207286563,
+      "Q_L_Nm": 3.0893626849105162,
+      "Q_D_Nm": 0.11353250681854765,
+      "Q_Nm": 3.202895191729064,
+      "T_L_N": 72.99124135368734,
+      "T_D_N": -0.22102163032045988,
+      "T_N": 72.77021972336689,
+      "native_reported_Q_Nm": 3.203,
+      "native_minus_reconstructed_Q_Nm": 0.00010480827093584111
+    },
+    {
+      "method": "CFD",
+      "case": "C1",
+      "flow_reference": "external upstream farther window; endpoint hold",
+      "basis": "sectional axial-tangential plane",
+      "a_m_s": "CFD saved state",
+      "L_N": 63.56140203737006,
+      "D_N": 6.030726067622577,
+      "Q_L_Nm": 1.8425068454292663,
+      "Q_D_Nm": 1.024662397101044,
+      "Q_Nm": 2.8671692425303017,
+      "T_L_N": 61.86093725223257,
+      "T_D_N": -1.219947414693514,
+      "T_N": 60.640989837539216,
+      "native_reported_Q_Nm": 2.8671692425303017,
+      "native_minus_reconstructed_Q_Nm": 0.0
+    },
+    {
+      "method": "CFD",
+      "case": "C2",
+      "flow_reference": "external upstream farther window; endpoint hold",
+      "basis": "sectional axial-tangential plane",
+      "a_m_s": "CFD saved state",
+      "L_N": 68.9537664255579,
+      "D_N": 6.555161829554188,
+      "Q_L_Nm": 1.993815957718241,
+      "Q_D_Nm": 1.135694343085891,
+      "Q_Nm": 3.129510300804132,
+      "T_L_N": 67.21853232208743,
+      "T_D_N": -1.2978688241406688,
+      "T_N": 65.92066349794676,
+      "native_reported_Q_Nm": 3.129510300804132,
+      "native_minus_reconstructed_Q_Nm": 0.0
+    }
+  ],
+  "C2_minus_C1": [
+    {
+      "method": "BEMT",
+      "comparison": "C2 minus C1",
+      "C1_L_N": 69.48009577771403,
+      "C2_L_N": 75.93048910847915,
+      "delta_L_N": 6.450393330765124,
+      "C1_D_N": 1.7988333754437276,
+      "C2_D_N": 0.7289716207286563,
+      "delta_D_N": -1.0698617547150713,
+      "C1_Q_L_Nm": 2.7850446236689743,
+      "C2_Q_L_Nm": 3.0893626849105162,
+      "delta_Q_L_Nm": 0.3043180612415419,
+      "C1_Q_D_Nm": 0.28538357488542687,
+      "C2_Q_D_Nm": 0.11353250681854765,
+      "delta_Q_D_Nm": -0.17185106806687922,
+      "C1_Q_Nm": 3.070428198554401,
+      "C2_Q_Nm": 3.202895191729064,
+      "delta_Q_Nm": 0.13246699317466293,
+      "C1_T_L_N": 66.90390451612147,
+      "C2_T_L_N": 72.99124135368734,
+      "delta_T_L_N": 6.087336837565871,
+      "C1_T_D_N": -0.5108356297854965,
+      "C2_T_D_N": -0.22102163032045988,
+      "delta_T_D_N": 0.2898139994650366,
+      "C1_T_N": 66.39306888633597,
+      "C2_T_N": 72.77021972336689,
+      "delta_T_N": 6.377150837030925,
+      "Q_L_increment_share_percent": 229.73123639961136,
+      "Q_D_increment_share_percent": -129.73123639961153,
+      "Q_increase_percent": 4.314284021916883,
+      "T_increase_percent": 9.60514545268049
+    },
+    {
+      "method": "CFD",
+      "comparison": "C2 minus C1",
+      "C1_L_N": 63.56140203737006,
+      "C2_L_N": 68.9537664255579,
+      "delta_L_N": 5.392364388187843,
+      "C1_D_N": 6.030726067622577,
+      "C2_D_N": 6.555161829554188,
+      "delta_D_N": 0.5244357619316107,
+      "C1_Q_L_Nm": 1.8425068454292663,
+      "C2_Q_L_Nm": 1.993815957718241,
+      "delta_Q_L_Nm": 0.1513091122889747,
+      "C1_Q_D_Nm": 1.024662397101044,
+      "C2_Q_D_Nm": 1.135694343085891,
+      "delta_Q_D_Nm": 0.111031945984847,
+      "C1_Q_Nm": 2.8671692425303017,
+      "C2_Q_Nm": 3.129510300804132,
+      "delta_Q_Nm": 0.26234105827383036,
+      "C1_T_L_N": 61.86093725223257,
+      "C2_T_L_N": 67.21853232208743,
+      "delta_T_L_N": 5.35759506985486,
+      "C1_T_D_N": -1.219947414693514,
+      "C2_T_D_N": -1.2978688241406688,
+      "delta_T_D_N": -0.07792140944715475,
+      "C1_T_N": 60.640989837539216,
+      "C2_T_N": 65.92066349794676,
+      "delta_T_N": 5.279673660407546,
+      "Q_L_increment_share_percent": 57.67648925584457,
+      "Q_D_increment_share_percent": 42.32351074415213,
+      "Q_increase_percent": 9.149828143465717,
+      "T_increase_percent": 8.706443734761097
+    }
+  ],
+  "CFD_minus_BEMT_increment_gap": {
+    "comparison": "CFD increment minus BEMT increment",
+    "L_N": -1.0580289425772804,
+    "D_N": 1.594297516646682,
+    "Q_L_Nm": -0.15300894895256723,
+    "Q_D_Nm": 0.2828830140517262,
+    "Q_Nm": 0.12987406509916744,
+    "T_L_N": -0.7297417677110118,
+    "T_D_N": -0.36773540891219136,
+    "T_N": -1.0974771766233786,
+    "Q_L_gap_share_percent": -117.81332080098885,
+    "Q_D_gap_share_percent": 217.81332080098235
+  },
+  "conditions": {
+    "V_m_s": 20,
+    "rpm": 6000,
+    "BEMT_common_a_m_s": 347.2,
+    "BEMT_common_rho_kg_m3": 1.1755
+  },
+  "definitions": {
+    "Q_L": "Lift-projection torque using each case local inflow direction",
+    "Q_D": "Drag-projection torque using each case local inflow direction",
+    "Q_total": "Unrounded Q_L+Q_D; never normalized to printed QPROP total"
+  },
+  "notes": [
+    "Lift/drag refers to the chosen local relative-flow direction, not pressure/viscous origin.",
+    "Primary CFD basis is the axial-tangential projection of independently sampled external CFD flow.",
+    "CFD endpoint reference velocity components use the documented hold policy.",
+    "Each Q_L/Q_D increment includes both force-magnitude and inflow-angle changes.",
+    "Negative increment share denotes an offset; shares may exceed 100 percent.",
+    "Archived baseline BEMT used a=340; its exact replay is retained as provenance only.",
+    "Primary C1 a347.2 Q=3.070428 differs slightly from archived printed3.078; no paper was changed.",
+    "Integrated L/D are sums of local sectional components, not fixed global-axis force vectors.",
+    "CFD local lift/drag separation depends on the chosen external-flow direction; total torque is invariant.",
+    "CFD drag-related torque increases for all eight tested reference variants; its increment share ranges from 42.32 to 74.36 percent, so global drag dominance is not established."
+  ],
+  "CFD_reference_sensitivity": {
+    "delta_Q_L_Nm": [
+      0.06726570157817613,
+      0.1513091122889747
+    ],
+    "delta_Q_D_Nm": [
+      0.111031945984847,
+      0.1950753566956418
+    ],
+    "Q_L_delta_share_of_component_Q_delta_percent": [
+      25.64055433060139,
+      57.67648925584457
+    ],
+    "Q_D_delta_share_of_component_Q_delta_percent": [
+      42.32351074415213,
+      74.35944566939388
+    ],
+    "change_L_N_percent": [
+      8.458381070067977,
+      8.483709004747064
+    ],
+    "change_D_N_percent": [
+      8.696063393546783,
+      9.734614403968568
+    ]
+  },
+  "CFD_source_validation": {
+    "all_inputs_unchanged": true,
+    "new_solver_runs": 0,
+    "new_native_CFD_loads": 0,
+    "variant_count": 8
+  },
+  "all_channel_torque_closures_pass": true,
+  "source_sha256": {
+    "BEMT\\common_condition_total_split.csv": "7e8bad3ad391036858cd93a9ebe712fb284556e6b803b8c4c84be2769511af25",
+    "BEMT\\common_condition_delta.csv": "150a6301063182a2821b3b09eb2baf2af14345c9872daab5faf9ea5924311044",
+    "BEMT\\validation.json": "5b4b8a5cab32f3f45cb0dca12c6c07231e05b1f7610020073e97c2799651f041",
+    "CFD\\case_totals.csv": "96c9fabe304992c648c5f6c73ae9c3c1ece1daa0745994fa129e5caf57643e34",
+    "CFD\\delta.csv": "3384ed2abda23f34fb27d90f59325c5d2448153d5cac7cc765a05543873e6d14",
+    "CFD\\validation.json": "6636ba5e065a6c2283557429970d0ae5611883e0990840e3195cf39aeba0f3a0",
+    "CFD\\sensitivity_delta.csv": "fd0ccc4c73d0a1cc836a5feccf09efdad4040ad51e26b2d582790ef051ea3e52"
+  },
+  "no_solver_called_by_joiner": true
+}

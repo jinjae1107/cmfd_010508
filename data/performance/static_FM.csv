@@ -1,0 +1,7 @@
+method,case,FM,available,source_sheet,FM_cell
+QPROP,C1,0.4624186293601498,True,prop 기존,V3
+QPROP,C2,0.5953683232425977,True,prop 기존,AQ3
+QPROP,C4,0.5902654747972168,True,prop 기존,CG3
+CFD,C1,0.5603,True,prop 기존,M89
+CFD,C2,0.578,True,prop 기존,AH89
+CFD,C4,0.59578,True,prop 기존,BX89

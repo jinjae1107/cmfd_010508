@@ -1,0 +1,168 @@
+{
+  "primary_conditions": {
+    "V_m_s": 20.0,
+    "rpm": 6000.0,
+    "rho_kg_m3": 1.1755,
+    "mu_Pa_s": 1.78e-05,
+    "a_m_s": 347.2
+  },
+  "cases": [
+    {
+      "case": "C1",
+      "run": "C1_archive_identity_a340",
+      "V_m_s": 20.0,
+      "rpm": 6000.0,
+      "rho_kg_m3": 1.1755,
+      "mu_Pa_s": 1.78e-05,
+      "a_m_s": 340.0,
+      "blades": 2,
+      "hub_m": 0.027,
+      "tip_m": 0.279,
+      "radial_point_count": 25,
+      "native_dr_m": 0.01008,
+      "T_reported_N": 66.54,
+      "Q_reported_Nm": 3.078,
+      "eta_reported": 0.6881,
+      "Q_L_Nm": 2.7923350588931,
+      "Q_D_Nm": 0.2855791286510771,
+      "Q_sum_Nm": 3.0779141875441773,
+      "T_L_N": 67.05131540858147,
+      "T_D_N": -0.5111303450495525,
+      "T_sum_N": 66.54018506353192,
+      "L_integrated_two_blades_N": 69.63170173234356,
+      "D_integrated_two_blades_N": 1.7997669137800743,
+      "Q_printed_minus_reconstructed_Nm": 8.581245582250929e-05,
+      "T_printed_minus_reconstructed_N": -0.00018506353191583003,
+      "paper_reference": {
+        "T_N": 66.54,
+        "Q_Nm": 3.078,
+        "eta": 0.6881
+      },
+      "paper_Q_difference_Nm": 0.0,
+      "paper_T_difference_N": 0.0,
+      "paper_eta_difference": 0.0
+    },
+    {
+      "case": "C1",
+      "run": "C1_common_a347p2",
+      "V_m_s": 20.0,
+      "rpm": 6000.0,
+      "rho_kg_m3": 1.1755,
+      "mu_Pa_s": 1.78e-05,
+      "a_m_s": 347.2,
+      "blades": 2,
+      "hub_m": 0.027,
+      "tip_m": 0.279,
+      "radial_point_count": 25,
+      "native_dr_m": 0.01008,
+      "T_reported_N": 66.39,
+      "Q_reported_Nm": 3.07,
+      "eta_reported": 0.6883,
+      "Q_L_Nm": 2.7850446236689743,
+      "Q_D_Nm": 0.28538357488542687,
+      "Q_sum_Nm": 3.070428198554401,
+      "T_L_N": 66.90390451612147,
+      "T_D_N": -0.5108356297854965,
+      "T_sum_N": 66.39306888633597,
+      "L_integrated_two_blades_N": 69.48009577771403,
+      "D_integrated_two_blades_N": 1.7988333754437276,
+      "Q_printed_minus_reconstructed_Nm": -0.0004281985544012379,
+      "T_printed_minus_reconstructed_N": -0.003068886335967136,
+      "paper_reference": {
+        "T_N": 66.54,
+        "Q_Nm": 3.078,
+        "eta": 0.6881
+      },
+      "paper_Q_difference_Nm": -0.008000000000000007,
+      "paper_T_difference_N": -0.15000000000000568,
+      "paper_eta_difference": 0.00019999999999997797
+    },
+    {
+      "case": "C2",
+      "run": "C2_common_a347p2",
+      "V_m_s": 20.0,
+      "rpm": 6000.0,
+      "rho_kg_m3": 1.1755,
+      "mu_Pa_s": 1.78e-05,
+      "a_m_s": 347.2,
+      "blades": 2,
+      "hub_m": 0.027,
+      "tip_m": 0.279,
+      "radial_point_count": 25,
+      "native_dr_m": 0.01008,
+      "T_reported_N": 72.77,
+      "Q_reported_Nm": 3.203,
+      "eta_reported": 0.7232,
+      "Q_L_Nm": 3.0893626849105162,
+      "Q_D_Nm": 0.11353250681854765,
+      "Q_sum_Nm": 3.202895191729064,
+      "T_L_N": 72.99124135368734,
+      "T_D_N": -0.22102163032045988,
+      "T_sum_N": 72.77021972336689,
+      "L_integrated_two_blades_N": 75.93048910847915,
+      "D_integrated_two_blades_N": 0.7289716207286563,
+      "Q_printed_minus_reconstructed_Nm": 0.00010480827093584111,
+      "T_printed_minus_reconstructed_N": -0.00021972336689657368,
+      "paper_reference": {
+        "T_N": 72.77,
+        "Q_Nm": 3.203,
+        "eta": 0.7232
+      },
+      "paper_Q_difference_Nm": 0.0,
+      "paper_T_difference_N": 0.0,
+      "paper_eta_difference": 0.0
+    }
+  ],
+  "common_condition_delta": {
+    "comparison": "C2 minus C1; common a347.2",
+    "Q_L_Nm": 0.3043180612415419,
+    "Q_D_Nm": -0.17185106806687922,
+    "Q_sum_Nm": 0.13246699317466293,
+    "Q_reported_Nm": 0.133,
+    "T_sum_N": 6.377150837030925,
+    "Q_L_share_percent": 229.73123639961136,
+    "Q_D_share_percent": -129.73123639961153
+  },
+  "source_sha256": {
+    "D:\\KJJ_2026\\260607_fitting다시\\QPROP돌리기\\qprop\\qprop.exe": "7df74721a1afc83204111e5158995c90ccf0f6a62a1801c5d8b6d92fc4468fc4",
+    "D:\\KJJ_2026\\260607_fitting다시\\QPROP돌리기\\motorfiles\\s400-6v-dd": "a40f5b4fdbc4aa11ec24fa2d8ac7d41a465fac98f0ce74dec0d3edf7aec4824d",
+    "D:\\KJJ_2026\\260607_fitting다시\\QPROP돌리기\\propgeom\\c1_new_baseline_260811_3.txt": "f902ee5ad361e7db1c6b238a8f10312e68aefada008a7bfc4911e76471f697db",
+    "D:\\KJJ_2026\\260607_fitting다시\\QPROP돌리기\\propgeom\\260917_kjj_OPT_AIRFOIL.txt": "43a87121f945c091ad1ef92a37fcd597fa12bdd161270319a7444f3e51afbbca",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\propeller_optimization_draft\\source_data\\optimization_provenance\\performance_series\\C1_dense_qprop_output.dat": "7190c895b15d20e3f9d94b1bdba5364cce3256d1feb932b0c1420c9b56afbc99",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\propeller_optimization_draft\\source_data\\optimization_provenance\\performance_series\\C2_dense_qprop_output.dat": "dbd2309070663fc3d93f196811888bd8a7874e45b4c776c5804ff490a4bf4ff7",
+    "D:\\KJJ_2026\\260607_fitting다시\\QPROP돌리기\\runfiles\\new_baseline_3.dat": "2e52010f4cf8387aa1b1a89391b6d30581c07e2b93922d14789ac45d73a05459",
+    "D:\\KJJ_2026\\260607_fitting다시\\QPROP돌리기\\runfiles\\new_baseline_4.dat": "7190c895b15d20e3f9d94b1bdba5364cce3256d1feb932b0c1420c9b56afbc99"
+  },
+  "original_sources_unchanged": true,
+  "case_geometry_arrays_identical": true,
+  "archived_C1_identity_reproduced": true,
+  "rejected_previous_C1_propeller": "new_baseline_260811_4.txt is not the accepted original input",
+  "no_parameter_fitting_or_optimization": true,
+  "integration": "Uniform 25-midpoint radial quadrature, hub0.027..tip0.279m; use original printed radial values; both blades",
+  "definitions": {
+    "Q_L": "sum B*r*0.5*rho*W*c*CL*Wa*dr",
+    "Q_D": "sum B*r*0.5*rho*W*c*CD*Wt*dr",
+    "Wt": "Omega*r - Wa*tan(Aswirl)",
+    "phi": "atan2(Wa,Wt)"
+  },
+  "limits": [
+    "Radial text output is rounded; closure residual is reported without normalization.",
+    "Q_L/Q_D is relative-flow lift/profile-drag split, not pressure/viscous split.",
+    "Primary common-a C1 differs slightly from archived paper-a340 C1; both are kept separately.",
+    "Spanwise bands are cylindrical radius r/R_nominal, whereas existing CFD strips use Cartesian X/R."
+  ],
+  "native_uniform_midpoint_radius_checks": [
+    {
+      "run": "C1_archive_identity_a340",
+      "max_printed_radius_vs_exact_midpoint_error_m": 4.000000000001225e-05
+    },
+    {
+      "run": "C1_common_a347p2",
+      "max_printed_radius_vs_exact_midpoint_error_m": 4.000000000001225e-05
+    },
+    {
+      "run": "C2_common_a347p2",
+      "max_printed_radius_vs_exact_midpoint_error_m": 4.000000000001225e-05
+    }
+  ]
+}

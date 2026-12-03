@@ -1,0 +1,21 @@
+# LaTeX build intermediates for the main manuscript.
+# Keep main.pdf and Fluent report files under data/ tracked.
+/main.aux
+/main.bbl
+/main.blg
+/main.fdb_latexmk
+/main.fls
+/main.log
+/main.out
+/main.synctex.gz
+
+# Multi-gigabyte Tecplot work files: retained locally, excluded from Git.
+/figure/Fig_test/C1_XR09_profile_work.plt
+/figure/Fig_test/C2_XR09_profile_work.plt
+/figure/Fig_test/C3_XR09_profile_work.plt
+
+# Local caches.
+__pycache__/
+*.py[cod]
+Thumbs.db
+.DS_Store

@@ -1,0 +1,101 @@
+{
+  "case": "C2",
+  "source_stats_before": {
+    "D:\\KJJ_2026\\ansys_data_20260831\\c2_260907_airfoil_opt_v_0_10_20_30_40\\v20\\airfoil_opt_v20.cas": [
+      1232088776,
+      1788957660000000000
+    ],
+    "D:\\KJJ_2026\\ansys_data_20260831\\c2_260907_airfoil_opt_v_0_10_20_30_40\\v20\\airfoil_opt_v20.dat": [
+      2942496366,
+      1788957694000000000
+    ]
+  },
+  "source_stats_after": {
+    "D:\\KJJ_2026\\ansys_data_20260831\\c2_260907_airfoil_opt_v_0_10_20_30_40\\v20\\airfoil_opt_v20.cas": [
+      1232088776,
+      1788957660000000000
+    ],
+    "D:\\KJJ_2026\\ansys_data_20260831\\c2_260907_airfoil_opt_v_0_10_20_30_40\\v20\\airfoil_opt_v20.dat": [
+      2942496366,
+      1788957694000000000
+    ]
+  },
+  "sources_unchanged": true,
+  "new_solver_run": false,
+  "value_location": "Original Fluent CellCentered; no node averaging",
+  "ROI": {
+    "X_R": [
+      0.82,
+      0.98
+    ],
+    "s_c": [
+      0.75,
+      0.98
+    ],
+    "d_c": [
+      0.0,
+      0.012
+    ]
+  },
+  "chord_projection": "Fixed native X/R=.9 leading-edge-to-trailing-edge axis",
+  "geometry_basis": "Native section profiles interpolated only within .8<=X/R<=.98",
+  "native_mesh_cells_preserved": true,
+  "boundary_construction": "Union boundary of actual negative native cells",
+  "cloud_is_not_interpolated_from_single_cut": true,
+  "candidate_cells_before_distance_filter": 52692,
+  "selected_cells": 29292,
+  "negative_cells": 5417,
+  "negative_union_boundary_faces": 6099,
+  "native_negative_volume_m3": 4.614174620359307e-09,
+  "selected_volume_m3": 4.873413156640732e-08,
+  "uc_fixed_range": [
+    -41.13830875814109,
+    162.92045496186827
+  ],
+  "negative_cell_X_R_extent": [
+    0.8200040082462617,
+    0.9796385803376113
+  ],
+  "local_vs_fixed_negative_cell_fraction_disagreement": 0.00010241704219582139,
+  "distance_K64_vs_K128_max_error_m": 0.0,
+  "payload_sha256": {
+    "nodes_xyz": "b3e9a449bc2bdb26a65a730c448dda3ef02191bd9f1419ae78b247c9e55aaad3",
+    "native_cell_connectivity": "49c8f5bc11360f0ce39959963bd861a7870f157a22de5904a81bfc9ebde0235e",
+    "source_node_id": "cea1a2f75bce870d45ab8ac60d40b1da1448b4cf1dcd365282ee215dd1fa9618",
+    "source_cell_id": "5550ca7f1522a2908efa3aa54df07adb9ea1b8ba4495d16f080e3f7e292e73be",
+    "cell_xyz": "b423ac58d5cc31adc439106a16e9ee360891e28c7451be2bc38a33b4ad01c515",
+    "cell_volume_m3": "b553f9ba1039001cb529f78778883648a00088f79d278d7ab4c1b801afcd9fef",
+    "velocity_absolute": "6312b3dda3e7113d6b7393c6853b5e679c53a8f2b0db37161b049e044c615b7c",
+    "velocity_relative": "8ac0d07af8bd387f3f0933eb6c5c0d877c607ac76aadd25cb66a557b6157ea25",
+    "uc_fixed": "f37318cd85fefd5e9635aeb2a27d1df6b81ed80c7e28926ff67f08b608ee9a5f",
+    "uc_local": "e6b2d7bb6bb0cbad970b95c9c394f35cad7ae1c50821fbca28d6de1e357d1e12",
+    "fixed_chord_axis": "52bfd0f078be3e4a69b396ea52d7b682490babb78ba3b88118539e6b838907c7",
+    "s_c": "de2c4af362049fd25e717031b1e2e26b11814833d9bcfd6197178540b595cd0c",
+    "d_c": "71f23274ecc2710f8fa1d161d70c106d16aeca3f8488e83313b0e6f5516eb64a",
+    "X_R": "68100a8ecda46daecbc71295cce153b936b022fa549edb351f5119a7fe878173",
+    "negative_fixed": "5939a07b79c9901b24b15b3a0c883904e245243f087cc840eab7acede23b8ba9",
+    "negative_boundary_faces": "a187177995de9d4fee436b0192f3cdf8e4caa8078a4cad4b235786a8cbeb4706",
+    "negative_boundary_uc_fixed": "1fed870f37af73ee149b1dee6ea9d755f30655f75d361f3a6f753a4fa31c3fdc",
+    "blade_wall_triangles_xyz": "b7894b8f8e53f72ed8a066865ec9a5004beb661f8ecae1c268d82a66a4e223cd",
+    "R_m": "661320a1dd7255802a1dc894f941ecc21a7b9269fd447c645d3a00f06c18f94c",
+    "Omega_rad_s": "d498d4d79a22c8499d890798b8e44e2aeaeee0f2640c178e6814d58aaa516b4a",
+    "cut_profile_yz": "883ece3ece24a2362df8e226eb769df3a5686c5b17932fd32d3abc61b9d05615",
+    "cut_upper_ids": "c48775aa8484ab2181d3163eed8f4c70a55919ec81af8ed894f9aa6ec11b03c0",
+    "cut_lower_ids": "0773596758b2e641a76d68745d800f7efa09c9fca0115f69037b328139b18c5e",
+    "cut_s_c": "49a33b924cc1cc6e27fa134422c36f95b65fa4f8ea4de9a237cf72d747ab78c0"
+  },
+  "data_file": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\reverse_volume\\C2_native_reverse_volume.npz",
+  "bytes": 30994667,
+  "existing_slice_cross_check": {
+    "common_original_cell_count": 189,
+    "cell_centroid_max_abs_error_m": 0.0,
+    "original_CC_absolute_velocity_max_abs_error_m_s": 0.0,
+    "fixed_chord_relative_velocity_max_abs_error_m_s": 5.684341886080802e-14,
+    "same_state_and_projection_as_existing_Fig6_slice": true
+  },
+  "boundary_face_scalar_owner_exact": true,
+  "negative_boundary_scalar_range_m_s": [
+    -41.13830875814109,
+    -0.000232726343949435
+  ]
+}

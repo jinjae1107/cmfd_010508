@@ -1,0 +1,55 @@
+% !TeX root = main.tex
+\section*{Nomenclature}
+\label{sec:nomenclature}
+\begingroup
+% Local compatibility fix for the installed 2025 longtable output routine.
+\makeatletter
+\patchcmd{\LT@output}{\copy\LT@foot\vss}{\copy\LT@foot\vfil}{}{}
+\patchcmd{\LT@output}{\copy\LT@foot\vss}{\copy\LT@foot\vfil}{}{}
+\makeatother
+\renewcommand{\arraystretch}{1.0}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{@{}p{0.14\linewidth}@{\hspace{1em}}>{\raggedright\arraybackslash}p{0.82\linewidth}@{}}
+\endfirsthead
+\multicolumn{2}{@{}l}{\textit{Nomenclature (continued)}}\\
+\endhead
+\multicolumn{2}{@{}l}{\textit{Roman symbols}}\\*
+$A$ & rotor disk area, $\pi R^2$ [m$^2$] \\
+$B$ & blade count \\
+$C$ & local chord length [m] \\
+$C_p$ & pressure coefficient, $p/\{\tfrac12\rho[V^2+\lVert\boldsymbol\Omega\times\boldsymbol r\rVert^2]\}$ \\
+$c$ & projected distance from the section leading edge along its chord [m] \\
+$c_l,c_d$ & sectional lift and drag coefficients \\
+$d$ & shortest cell-center-to-wall distance [m] \\
+$\boldsymbol d$ & design vector of chord lengths and twist angles [m, deg] \\
+$k$ & evaluation-speed index \\
+$N$ & rotational speed [rpm] \\
+$P$ & shaft power, $|Q|\Omega$ [W] \\
+$p$ & surface static pressure [Pa] \\
+$Q$ & rotor resisting torque [N-m] \\
+$R,r$ & blade tip radius and local spanwise station coordinate [m] \\
+$\boldsymbol r$ & position vector relative to the rotation axis [m] \\
+$T$ & rotor thrust [N] \\
+$u$ & absolute velocity [m/s] \\
+$v$ & relative velocity, $v=u-\boldsymbol\Omega\times\boldsymbol r$ [m/s] \\
+$V,V_k,W$ & freestream, evaluation, and local relative speeds [m/s] \\
+$y^+$ & dimensionless wall distance \\
+\addlinespace[0.5em]
+\multicolumn{2}{@{}l}{\textit{Greek symbols}}\\*
+$\beta$ & local twist angle [deg] \\
+$\Delta T$ & segment-integrated thrust [N] \\
+$\eta$ & propulsive efficiency, $TV/P$ \\
+$\rho$ & air density, 1.1755 [kg/m$^3$] \\
+$\tau$ & wall-shear projection opposing rotation [Pa] \\
+$\phi$ & inflow angle from the rotor plane [rad] \\
+$\Omega,\boldsymbol\Omega$ & angular speed ($2\pi N/60$) and rotor-axis angular-velocity vector [rad/s] \\
+\addlinespace[0.5em]
+\multicolumn{2}{@{}l}{\textit{Subscripts and modifiers}}\\*
+$\mathrm{ch}$ & subscript for the chordwise velocity component, positive toward the trailing edge \\
+$\mathrm{rad}$ & subscript for the radial velocity component, positive outward \\
+$\mathrm{ref}$ & reference value \\
+$\overline{(\cdot)}$ & mean over the optimization speed range \\
+\end{longtable}
+\addtocounter{table}{-1}
+\endgroup

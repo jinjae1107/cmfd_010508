@@ -1,0 +1,113 @@
+% !TeX root = main.tex
+\section*{Results and Discussion}
+\label{sec:results}
+\setcounter{subsection}{0}
+\renewcommand{\theHsubsection}{results.\arabic{subsection}}
+
+\subsection{BEMT-Based Stagewise Design Gains}
+Figure~\ref{fig:design} shows the results of stagewise optimization.
+The XFOIL-calculated sectional lift-to-drag ratio increases at all ten
+stations, with an 18.03\% increase in the mean value
+(Fig.~\ref{fig:design}a). In the subsequent chord--twist optimization,
+C3 exhibits increased chord lengths over $0.30\le r/R\le 0.50$ and a
+reduction near $r/R=0.80$. The increase in twist angle $\beta$ is most
+pronounced near the hub (Fig.~\ref{fig:design}b).
+
+\input{figure/Fig_02_design/placement.tex}
+
+Compared with C1, the mean propulsive efficiency increases by 7.11 percentage points
+for C2 and 7.35 percentage points for C3 (Table~\ref{tab:bemtmean}). The similar gains
+indicate that airfoil optimization accounts for most of the improvement
+in mean efficiency. The additional benefit of chord--twist optimization
+becomes more evident at high forward speeds, with C3 exceeding C2 in
+efficiency by 3.81 percentage points at 40 m/s (Fig.~\ref{fig:performance}).
+
+\input{figure/Fig_03_performance/placement.tex}
+
+\FloatBarrier
+
+\subsection{Consideration of Three-Dimensional Effects}
+To interpret the performance gains obtained through optimization, CFD is
+used to examine where and how the flow field and surface pressure change. Table~\ref{tab:operating}
+summarizes the CFD results at different forward speeds.
+
+\input{table/Table_02_cfd_performance.tex}
+
+The CFD results show that the efficiency gains of the BEMT-optimized
+propellers depend on operating condition. At 6000 rpm and 40 m/s, the
+efficiencies of C2 and C3 exceed that of C1 by 29.03 and 35.73 percentage points,
+whereas the changes at 10--30 m/s range from $-0.31$ to $+0.80$ percentage points.
+At 20 m/s, C2 increases thrust relative to C1 by 9.36\% in BEMT and
+8.71\% in CFD, while the corresponding torque increases are 4.06\%
+and 9.15\%. The larger torque increase in CFD therefore offsets the
+efficiency benefit of the additional thrust.
+
+\FloatBarrier
+
+\subsection{Pressure Loading and Thrust Redistribution}
+Sectional $C_p$ distributions and blade surface pressure maps are examined
+to identify where pressure loading changes.
+C2 and C3 exhibit higher lower-surface $C_p$ than C1 over the common
+interval $0.35\lesssim c/C\lesssim0.90$ at both sections
+(Fig.~\ref{fig:loading}a,b).
+The surface pressure maps also show expanded positive-pressure regions
+over the middle and outer portions of the lower surface (Fig.~\ref{fig:surface}).
+
+\input{figure/Fig_04_loading_V20/placement.tex}
+\input{figure/Fig_05_surface_pressure_V20/placement.tex}
+
+Relative to the C1 thrust of 60.64 N, the total thrust increases by
+8.71\% for C2 and 8.79\% for C3 at 20 m/s and 6000 rpm
+(Table~\ref{tab:redistribution}).
+The total thrust of C3 is only 0.07\% higher than that of C2, showing
+that the subsequent chord--twist optimization retains the thrust
+increase achieved through airfoil optimization.
+
+\input{table/Table_03_thrust_distribution.tex}
+
+Relative to C2, C3 increases the thrust proportion in the inner region
+by 1.61 percentage points and in the outermost region by 0.67 percentage
+points, while reducing the middle-region proportion by 2.28 percentage
+points.
+The chord--twist optimization therefore redistributes loading from the
+middle region toward the inner and outermost regions while maintaining
+nearly the same total thrust.
+
+\subsection{Tip-Flow Interpretation of the Torque Penalty}
+\input{figure/Fig_06_separation_tip_flow_V20/placement.tex}
+
+Flow near the wall in the tip region is examined at 20 m/s and 6000 rpm.
+From C1 to C2, the separation point moves aft from $c/C=0.84$ to 0.90
+at $r/R=0.70$, but forward from 0.93 to 0.88 at $r/R=0.90$
+(Fig.~\ref{fig:tipflow}a).
+At $r/R=0.90$, the mean $v_{\mathrm{ch}}$ within $c/C\geq0.90$ and
+$d<0.04$ mm changes from 2.38 m/s for C1 to $-6.70$ m/s
+for C2, indicating stronger local chordwise reverse flow in C2
+(Fig.~\ref{fig:tipflow}b).
+Within the same region, the mean $v_{\mathrm{rad}}$ is $-0.84$ m/s for C1 and
+$-0.80$ m/s for C2, indicating inward radial flow on average in both
+cases (Fig.~\ref{fig:tipflow}c).
+Near the tip, changes in local radial flow and stronger chordwise reverse
+flow in C2 are observed in regions where torque increases. This spatial association suggests that the local flow
+response and the accompanying changes in loading contribute to the torque
+increase.
+
+\par\medskip
+\subsection{Use of the Thrust Margin}
+Optimization using BEMT increases the mean propulsive efficiency of C2
+and C3 by 7.11 and 7.35 percentage points relative to C1. In the CFD
+results at 6000 rpm, however, the torque increase associated
+with the flow and loading changes discussed above limits the efficiency
+benefit. At 20 m/s, the 8.79\% thrust margin of C3 relative to C1
+(Table~\ref{tab:redistribution}) is used to reduce the rotational speed
+from 6000 to 5800 rpm, improving efficiency as shown in
+Table~\ref{tab:operating}.
+Compared with C1 at 6000 rpm, C3 at 5800 rpm produces only 0.35\% less
+thrust while requiring 1.55\% less shaft power and achieving an efficiency
+increase of 0.82 percentage points. In addition, operating at a lower
+rotational speed may reduce tonal noise, as reported by Park et
+al.~\cite{Park2025}.
+The benefits of thrust enhancement also extend to hovering performance.
+At 6000 rpm, the CFD figure of merit increases by 3.16\% for C2 and
+6.33\% for C3 compared with C1.
+

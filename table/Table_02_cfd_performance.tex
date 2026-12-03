@@ -1,0 +1,21 @@
+% !TeX root = ../main.tex
+\begin{table}[htbp]
+\centering
+\caption{CFD performance across operating conditions.}
+\label{tab:operating}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}>{\centering\arraybackslash}p{0.07\linewidth}>{\centering\arraybackslash}p{0.09\linewidth}*{6}{>{\centering\arraybackslash}X}@{}}
+\hline\hline
+& C1 & \multicolumn{2}{c}{C2} & \multicolumn{2}{c}{C3} & \multicolumn{2}{c}{C3, 5800 rpm} \\
+\cmidrule(lr){2-2}\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+$V$ (m/s) & $\eta$ & $\eta$ & Gain (\%point) & $\eta$ & Gain (\%point) & $\eta$ & Gain (\%point) \\
+\midrule
+10 & 0.42 & 0.42 & +0.17 & 0.42 & -0.18 & 0.43 & +0.88 \\
+20 & 0.67 & 0.67 & -0.27 & 0.67 & -0.31 & 0.68 & +0.82 \\
+30 & 0.77 & 0.77 & +0.62 & 0.77 & +0.80 & 0.78 & +1.15 \\
+40 & 0.17 & 0.46 & +29.03 & 0.53 & +35.73 & 0.28 & +10.71 \\
+\hline\hline
+\end{tabularx}
+\par\smallskip
+Gains are efficiency differences from C1 at 6000 rpm under the same operating condition.
+\end{table}

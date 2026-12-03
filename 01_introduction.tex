@@ -1,0 +1,42 @@
+% !TeX root = main.tex
+\section*{Introduction}
+\label{sec:introduction}
+
+Propeller aerodynamic performance depends on the interaction between sectional
+airfoil characteristics and the chord lengths and twist angles under operating
+conditions that vary along the blade radius. Della Vecchia et al. propose an
+airfoil design method coupling PARSEC parameterization with a genetic algorithm
+based on Nash equilibria \cite{DellaVecchia2014}. Traub shows that,
+in the inverse design of propellers using a single airfoil, applying local
+Reynolds-number-dependent conditions for maximum lift-to-drag ratio can
+substantially alter chord lengths along the blade while producing relatively small
+differences in overall efficiency \cite{Traub2021}.
+
+Coupled design methods address the operating requirements of the
+complete propeller. Schm\"ahl and Hornung combine blade-element aerodynamic
+calculations and noise analysis in a design program subject to thrust and
+performance constraints at multiple operating points \cite{Schmahl2026}.
+Yang et al. use three-dimensional computational fluid dynamics (CFD)
+information to optimize airfoils, twist angles, and chord lengths in successive stages, and
+examine how spanwise flow and loading affect the optimal geometry
+\cite{Yang2023}. Shalu et al. combine neural-network airfoil calculations
+with blade-element momentum theory (BEMT) to compare sequential and
+simultaneous optimization. They show that the performance trade-off
+depends on the target range used for sectional design and the actual rotor
+operating conditions \cite{Shalu2025}.
+
+Three-dimensional flow and operating conditions also affect design gains.
+Yang et al. show that root and tip flow can shift optimal local operating
+conditions from those obtained in two-dimensional analysis \cite{Yang2023}.
+Park et al. find that surface roughness can suppress separation yet reduce
+efficiency through increased wall shear and aerodynamic losses
+\cite{Park2025}. They also use the thrust margin provided by pressure-side
+roughness to reduce rotational speed and tonal noise. These results show why
+changes in separation and loading should be assessed through both thrust
+and torque under the relevant operating conditions.
+
+This Note examines the roles of sectionwise airfoil optimization and subsequent
+chord--twist optimization in thrust enhancement and spanwise load redistribution.
+Three-dimensional flow and loading changes associated with these optimization
+stages are analyzed, and reduced rpm operation is evaluated as a means of
+exploiting the retained thrust margin.

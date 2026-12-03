@@ -1,0 +1,81 @@
+{
+  "case_order": [
+    "C1",
+    "C2",
+    "C4"
+  ],
+  "C4_identity": "existing manuscript C4_combined, not October 2026 reruns",
+  "sources": [
+    {
+      "original": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\propeller_optimization_draft\\source_data\\airfoil_section_values.csv",
+      "original_sha256": "99d37a159d379a5f01f053e281b87b8c1d07af6b7287cbf0efa7ee089cc2d37e",
+      "copy": "source_data\\airfoil_section_values.csv",
+      "copy_sha256": "867f4494a484b5cbfb7bed6ef8560c1b98a770e77c34ab8941f018cf491a907f",
+      "rows": 20
+    },
+    {
+      "original": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\propeller_optimization_draft\\source_data\\C4_chord_twist_values.csv",
+      "original_sha256": "72efa72619deeb324fdb3ed35c4edbbd3f17a329e74f5edfa77e1288bac6157e",
+      "copy": "source_data\\C4_chord_twist_values.csv",
+      "copy_sha256": "23b4ffe92814c0efe485dad9275619a95fccfd20f6e8e2ab3b53c8cb23fee663",
+      "rows": 10
+    },
+    {
+      "original": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\propeller_optimization_draft\\source_data\\qprop_efficiency.csv",
+      "original_sha256": "417222f995889a1ce4131c76d218a8982b75186fd008ebf64e419fdf4fbbfc89",
+      "copy": "source_data\\qprop_efficiency.csv",
+      "copy_sha256": "9fe79959e512b193beba5b4117fd95a662dfaca97b642e610e0a7d7cb4e5b2bd",
+      "rows": 123
+    },
+    {
+      "original": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\propeller_optimization_draft\\source_data\\cfd_efficiency.csv",
+      "original_sha256": "eee693e51b06739ee08f8e1abafa34ad64a60e2a3d76909e316f1899c5dd257d",
+      "copy": "source_data\\cfd_efficiency.csv",
+      "copy_sha256": "1d9357463db2a0e1e4b35d27ccf4b30c3766cf49b7aa0d3f13e12e6ded4aa069",
+      "rows": 12
+    },
+    {
+      "original": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\propeller_optimization_draft\\source_data\\static_FM.csv",
+      "original_sha256": "9a229b7bf521b30a159e6f2c13c9dc784a1261a5e799f95a436a348e8041612d",
+      "copy": "source_data\\static_FM.csv",
+      "copy_sha256": "36166420f8cda488acac40da15b1a64637b2a87ab348eca83533d8d48652fba6",
+      "rows": 6
+    },
+    {
+      "original": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\propeller_optimization_draft\\source_data\\table3_qprop_V20_source.csv",
+      "original_sha256": "1e3c6f4feff985e762345f627845bcedf4ae3fc8d83294d2014eb7e9f23c690c",
+      "copy": "source_data\\table3_qprop_V20_source.csv",
+      "copy_sha256": "e7d77672847c6a89fba6686d076ac072ef0c4d544eb972e970a59485de163054",
+      "rows": 3
+    },
+    {
+      "original": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\propeller_optimization_draft\\source_data\\performance_values_5800_source.csv",
+      "original_sha256": "db36006a05f6d8fcca708a3038adfbe9e8be8515a7dd8f7109b830a52cf63dc0",
+      "copy": "source_data\\performance_values_5800_source.csv",
+      "copy_sha256": "2b361c8b52abb3f2c1245f7c0e90022d9c864051b691b6201505b3fe6eed4cad",
+      "rows": 20
+    },
+    {
+      "original": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\propeller_optimization_draft\\source_data\\all_radial_force_torque.csv",
+      "original_sha256": "1caaf896c243d73ad654ea2ed3f772885e7ed6dfce2271b801650c170cb28bf6",
+      "copy": "source_data\\radial_force_torque_V20.csv",
+      "copy_sha256": "8dc7900015fc86474e3f7bf90176e1c9fec384efd0c5fd037e336f93e5a2a011",
+      "rows": 40
+    },
+    {
+      "original": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\propeller_optimization_draft\\source_data\\grid_dependence.csv",
+      "original_sha256": "e90e71223116895f0a0e3a7294a19b494beba26ab917152b76540d29e3b6d821",
+      "copy": "source_data\\grid_dependence.csv",
+      "copy_sha256": "81d0a63731eecaa8f6e9c4b19af9d95bc3227dd5e102ad95d5515bcab3498ddd",
+      "rows": 5
+    },
+    {
+      "original": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\propeller_optimization_draft\\source_data\\reference_efficiency.csv",
+      "original_sha256": "5488d2e8f234efe52b52beb4a40d4a7cf910e9179ac6445be6ffd6cf3b622766",
+      "copy": "source_data\\reference_efficiency.csv",
+      "copy_sha256": "2cfef9282097b3dbef3e37c56c9d05a47a8533fa4ec017d5788f5ca864d81ccf",
+      "rows": 12
+    }
+  ],
+  "new_solver_runs": false
+}

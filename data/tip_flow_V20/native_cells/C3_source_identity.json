@@ -1,0 +1,62 @@
+{
+  "display_case": "C3",
+  "historical_case": "C4_combined",
+  "original_source_paths": [
+    "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.cas",
+    "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.dat"
+  ],
+  "V_m_s": 20,
+  "rpm": 6000.002571454078,
+  "Omega_rad_s": [
+    0.0,
+    0.0,
+    628.3188
+  ],
+  "inlet_velocity_m_s": [
+    0.0,
+    0.0,
+    -20.0
+  ],
+  "R_m": 0.2794,
+  "original_saved_reports": {
+    "thrust": {
+      "iteration": 1617.0,
+      "one_sector_value": 32.98420076485988
+    },
+    "torque": {
+      "iteration": 1617.0,
+      "one_sector_value": -1.566817216624597
+    }
+  },
+  "audited_full_rotor_T_Q": {
+    "pressure_T_N": 66.13934323386718,
+    "viscous_T_N": -0.1709417041474715,
+    "T_N": 65.96840152971971,
+    "pressure_Q_Nm": 2.957461433762897,
+    "viscous_Q_Nm": 0.17617299948629214,
+    "Q_Nm": 3.133634433249189,
+    "eta_nominal_rpm": 0.6700971293859239,
+    "eta_actual_omega": 0.6700968421987143,
+    "source_report_T_error_N": -4.263256414560601e-14,
+    "source_report_Q_error_Nm": -4.884981308350689e-15
+  },
+  "source_stats": {
+    "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.cas": [
+      1234749221,
+      1785393970000000000
+    ],
+    "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.dat": [
+      2812761859,
+      1785393990000000000
+    ]
+  },
+  "source_sha256": {
+    "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.cas": "c45303309757cca0b49ba1cbf42abad294b9482374fb8f346084038aba1cd9fe",
+    "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.dat": "fe05d1a75bc2d59f070d91c4625982ddee1d8d23145a2477fe80094b853177b7",
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\paper_sections_01_to_09_20260919\\data\\C4_airfoil_then_chord_twist\\V20\\extracted.plt": "b2fdb6ff5cc881d8a6604a4f62d63e1682d3e2936b1c755c61fb4391f8ca24d2",
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261029_V20_QPROP_CFD_3D_analysis\\C4_source_audit.json": "74a3377ba15311f3ddc4d7afcad6e4b8d418141a39791f19c149180ce85affb5"
+  },
+  "case_header_sha256": "bc4af68a99a1240399097cc7f20b3c5ef5c95def4bd966d52240dede329d6bfc",
+  "source_case_is_not_5800_or_new_rerun": true,
+  "not_historical_C3_twist_only": true
+}

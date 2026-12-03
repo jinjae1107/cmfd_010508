@@ -1,0 +1,223 @@
+{
+  "case": "C3",
+  "historical_case": "C4_combined",
+  "source_identity": {
+    "display_case": "C3",
+    "historical_case": "C4_combined",
+    "original_source_paths": [
+      "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.cas",
+      "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.dat"
+    ],
+    "V_m_s": 20,
+    "rpm": 6000.002571454078,
+    "Omega_rad_s": [
+      0.0,
+      0.0,
+      628.3188
+    ],
+    "inlet_velocity_m_s": [
+      0.0,
+      0.0,
+      -20.0
+    ],
+    "R_m": 0.2794,
+    "original_saved_reports": {
+      "thrust": {
+        "iteration": 1617.0,
+        "one_sector_value": 32.98420076485988
+      },
+      "torque": {
+        "iteration": 1617.0,
+        "one_sector_value": -1.566817216624597
+      }
+    },
+    "audited_full_rotor_T_Q": {
+      "pressure_T_N": 66.13934323386718,
+      "viscous_T_N": -0.1709417041474715,
+      "T_N": 65.96840152971971,
+      "pressure_Q_Nm": 2.957461433762897,
+      "viscous_Q_Nm": 0.17617299948629214,
+      "Q_Nm": 3.133634433249189,
+      "eta_nominal_rpm": 0.6700971293859239,
+      "eta_actual_omega": 0.6700968421987143,
+      "source_report_T_error_N": -4.263256414560601e-14,
+      "source_report_Q_error_Nm": -4.884981308350689e-15
+    },
+    "source_stats": {
+      "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.cas": [
+        1234749221,
+        1785393970000000000
+      ],
+      "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.dat": [
+        2812761859,
+        1785393990000000000
+      ]
+    },
+    "source_sha256": {
+      "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.cas": "c45303309757cca0b49ba1cbf42abad294b9482374fb8f346084038aba1cd9fe",
+      "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.dat": "fe05d1a75bc2d59f070d91c4625982ddee1d8d23145a2477fe80094b853177b7",
+      "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\paper_sections_01_to_09_20260919\\data\\C4_airfoil_then_chord_twist\\V20\\extracted.plt": "b2fdb6ff5cc881d8a6604a4f62d63e1682d3e2936b1c755c61fb4391f8ca24d2",
+      "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261029_V20_QPROP_CFD_3D_analysis\\C4_source_audit.json": "74a3377ba15311f3ddc4d7afcad6e4b8d418141a39791f19c149180ce85affb5"
+    },
+    "case_header_sha256": "bc4af68a99a1240399097cc7f20b3c5ef5c95def4bd966d52240dede329d6bfc",
+    "source_case_is_not_5800_or_new_rerun": true,
+    "not_historical_C3_twist_only": true
+  },
+  "source_stats_before": {
+    "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.cas": [
+      1234749221,
+      1785393970000000000
+    ],
+    "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.dat": [
+      2812761859,
+      1785393990000000000
+    ]
+  },
+  "source_stats_after": {
+    "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.cas": [
+      1234749221,
+      1785393970000000000
+    ],
+    "D:\\KJJ_2026\\ansys_data_20260831\\c4_260706_opt_round_v_0_10_20_30_40\\v_20\\0702_opt_round_v20.dat": [
+      2812761859,
+      1785393990000000000
+    ]
+  },
+  "sources_unchanged": true,
+  "C1_C2_cache_byte_unchanged": true,
+  "new_solver_run": false,
+  "original_native_volume_import_count": 1,
+  "value_location": "Original Fluent CellCentered; no node averaging",
+  "ROI": {
+    "X_R": [
+      0.82,
+      0.98
+    ],
+    "s_c": [
+      0.75,
+      0.98
+    ],
+    "d_c": [
+      0.0,
+      0.012
+    ]
+  },
+  "chord_projection": "Fixed native X/R=.9 leading-edge-to-trailing-edge axis",
+  "native_mesh_cells_preserved": true,
+  "boundary_construction": "Union boundary of actual negative native cells",
+  "cloud_is_not_interpolated_from_single_cut": true,
+  "profiles": [
+    {
+      "X_R": 0.8,
+      "file": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C3_native_profile_XR0.800.npz",
+      "sha256": "92a9c69ad256a25e58d6b91e1ab33615a2bf5436de7a2ff36d1ef7ad1334a4db",
+      "chord_m": 0.022210749917472395
+    },
+    {
+      "X_R": 0.85,
+      "file": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C3_native_profile_XR0.850.npz",
+      "sha256": "38eaeb25d102ce9ece93105338f705f96bc0e2a7b9ce6685638b709dbd0d561d",
+      "chord_m": 0.020173718485021544
+    },
+    {
+      "X_R": 0.9,
+      "file": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C3_native_profile_XR0.900.npz",
+      "sha256": "222826fe699346bde8b4a891d2c39725aad19e696185669ffc3468ea49c07864",
+      "chord_m": 0.018838078649737612
+    },
+    {
+      "X_R": 0.92,
+      "file": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C3_native_profile_XR0.920.npz",
+      "sha256": "c01692e7bf154b44c40f084760b1219b3b2f6f47652cd2ec866b58cddfa6be31",
+      "chord_m": 0.01806108941301161
+    },
+    {
+      "X_R": 0.94,
+      "file": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C3_native_profile_XR0.940.npz",
+      "sha256": "5c30a0b23d7f403d59eb319bd838540945295f2b55116054bba0548f089197d2",
+      "chord_m": 0.016838229354210615
+    },
+    {
+      "X_R": 0.95,
+      "file": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C3_native_profile_XR0.950.npz",
+      "sha256": "09c4d1a2308bc3238813a23f148ea309bdfec8296d5f9aa04ed8a9056cf02f94",
+      "chord_m": 0.015946022265408387
+    },
+    {
+      "X_R": 0.96,
+      "file": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C3_native_profile_XR0.960.npz",
+      "sha256": "0bfe4ef5c72f439e3d38d23981c33f44dcdde742415aac4cefc2c7af60169169",
+      "chord_m": 0.014770208636390347
+    },
+    {
+      "X_R": 0.98,
+      "file": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C3_native_profile_XR0.980.npz",
+      "sha256": "eb075a7124d39d893e7449c2dd9e8f94c9fad025ffb4a712b0f82c51d01cd518",
+      "chord_m": 0.010967336419153925
+    }
+  ],
+  "selected_cells": 25949,
+  "negative_cells": 3515,
+  "negative_union_boundary_faces": 4811,
+  "native_negative_volume_m3": 2.6600300920617106e-09,
+  "uc_fixed_range": [
+    -33.731131350148516,
+    157.2613690953967
+  ],
+  "negative_boundary_scalar_range_m_s": [
+    -33.731131350148516,
+    -0.009088132098665196
+  ],
+  "radial_band_mm": [
+    0.01,
+    0.04
+  ],
+  "radial_map_original_cell_count": 4865,
+  "radial_velocity_band_range_m_s": [
+    -10.700336473743635,
+    12.826366191274396
+  ],
+  "all_original_cell_radial_velocity_range_m_s": [
+    -10.700336473743635,
+    12.826366191274396
+  ],
+  "distance_K64_vs_K128_max_error_m": 0.0,
+  "payload_sha256": {
+    "nodes_xyz": "52265569c30e41cedfe73e3b791737672c50aaf335d82bf38aed1d2b3ac6e806",
+    "native_cell_connectivity": "cbe5018082c6847c9b62dbdace0db43f47e620900fdfa33518a7209484342e97",
+    "source_node_id": "1846dc4741bf67d8dfdf1c9003deeda77122f082295e258cf7f131462cc6f4bc",
+    "source_cell_id": "61d761d12659ef5f407cb296b74b0164a9bc8c688c62a252b309c9b22a9d7016",
+    "cell_xyz": "51c20b23876e6aa44abde0ecb6dd67429172dab4a998c91aab6503dca5887366",
+    "cell_volume_m3": "3ce4265497633c58beebb0ede9c06b333f1d56b7c2e75051a37afc3cfc4ca518",
+    "velocity_absolute": "4d89d90c9826b30c3718495f48ab6d0e26f7caf0d116775aa87a59c94ff27bf8",
+    "velocity_relative": "11797cc028e6a46d4e6ea7a2cce5ab73925beb6b7b1c9c4c146028f5f62a5e0f",
+    "uc_fixed": "1935ee7f8974d4e10d89dd6bd01091cd8bee8324e6456bde1f142f702f63fe97",
+    "uc_local": "1669f03b9fa58972d00654c6b712f47feaee7bbc70ede6843e53b1cd5e67b31a",
+    "fixed_chord_axis": "1012f21ff0b58565c0805148374f5a560e626105ab33c1cb1c07d60aeb22cb12",
+    "s_c": "91735088e481ba7fd32b96be39ae5952d19b603bdcb000773d0cf437e055c843",
+    "d_c": "2f61c918478a3f8e650e479bad4513bef63f5f1827109a3f89d80bec86d4f45a",
+    "X_R": "876dc4541c399ac6802d1d20b1d364367ea2a6956fc197c2da058a1f43f95f47",
+    "negative_fixed": "47983c70366f9621cb24834f80b96221aad0ba7b00ed8e85116df34a4bc9612c",
+    "negative_boundary_faces": "49e63032fdcaac0b90cf905f5c506cd6ae1e43cce0329cbe226e71b39cc375ff",
+    "negative_boundary_uc_fixed": "c6d2f46e8ce8dc63282d19b219a623ad580b3b1337ca8d982df16743e46710a9",
+    "blade_wall_triangles_xyz": "5215547dda2ae117dfe8d2be7e91752244fc031101d3c8e674a67217a1deba63",
+    "R_m": "661320a1dd7255802a1dc894f941ecc21a7b9269fd447c645d3a00f06c18f94c",
+    "Omega_rad_s": "ba9a2ca505af3bf8110c8acfa2ec4cff5bbffb3b9ae1cfa3c9ab5735dda10779",
+    "cut_profile_yz": "e674a99b9879a798e5c9e5111a457c58284981ee7f3d97f598a1dd50eb6034c3",
+    "cut_upper_ids": "e88e5d58615428a024733152523f359fd16235d1898ffc06ba5eff4a160f4e03",
+    "cut_lower_ids": "2108a6c831738f08d358518519abd71c29f95429fa6cba5d414c4b44159cf95c",
+    "cut_s_c": "ab279d454da38737124641035fe0b0ebeccd3d6f6ba1baa8a50e55b8ecd71718",
+    "u_r": "5451da7ca8aaedbdacdfac65b663bebee02f488a72a1f557e12b8cc0593f6a08",
+    "radial_mask": "703a560088aafee61d10466d248eb095c3eb31e172a3692801dc8add6f5da451",
+    "wall_distance_mm": "0c5baf94b7d5a808a31ab24f25f112f340d99c5586735daeb68fe25dd098786e"
+  },
+  "data_file": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\reverse_volume\\C3_native_reverse_volume.npz",
+  "bytes": 30949802,
+  "profile_to_original_native_wall_cross_check": {
+    "native_profile_points": 1998,
+    "max_profile_point_to_original_wall_distance_m": 6.100740893476624e-09,
+    "median_distance_m": 2.398232530483262e-09,
+    "coordinate_rounding_tolerance_m": 1e-07,
+    "native_original_wall_geometry_match": true
+  }
+}

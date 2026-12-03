@@ -1,0 +1,4 @@
+velocity_m_s,rpm,T_N,Q_Nm,shaft_power_W,eta,case,method,source_sheet,source_workbook,source_sha256,power_basis,velocity_m_s_cell,rpm_cell,T_N_cell,Q_Nm_cell,shaft_power_W_cell,eta_cell
+20,6000,66.54,3.078,1934,0.6881,C1,BEMT (QPROP),prop 기존,figures/source_projects/Fig_11_QPROP_efficiency/source_workbooks/261012_PROP.xlsx,0fc305f05f028e5296d598e76e451b0cc423902d9d5578cf159323916d6baec5,reported rounded QPROP output,D39,E39,G39,H39,I39,M39
+20,6000,72.77,3.203,2012,0.7232,C2,BEMT (QPROP),prop 기존,figures/source_projects/Fig_11_QPROP_efficiency/source_workbooks/261012_PROP.xlsx,0fc305f05f028e5296d598e76e451b0cc423902d9d5578cf159323916d6baec5,reported rounded QPROP output,Y39,Z39,AB39,AC39,AD39,AH39
+20,6000,72.92,3.215,2020,0.7219,C4,BEMT (QPROP),prop 기존,figures/source_projects/Fig_11_QPROP_efficiency/source_workbooks/261012_PROP.xlsx,0fc305f05f028e5296d598e76e451b0cc423902d9d5578cf159323916d6baec5,reported rounded QPROP output,BO39,BP39,BR39,BS39,BT39,BX39

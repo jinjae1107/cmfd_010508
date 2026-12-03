@@ -1,0 +1,4 @@
+Additional force-projection diagnostic; originals are preserved.
+Complete calculation, raw-force arrays, and Python builders: D:\KJJ_2026\ansys_data_20260831\outputs\261118_V20_CFD_BEMT_lift_drag_torque
+The common-a347.2 BEMT check is separate from the archived performance series.
+CFD force projections depend on the stated external-flow reference and are not unique vortex-loss measurements.

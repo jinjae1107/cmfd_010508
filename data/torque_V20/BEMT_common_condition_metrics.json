@@ -1,0 +1,44 @@
+{
+  "scope": "Results B and D force-decomposition comparison only, V20 and 6000rpm",
+  "conditions": {
+    "velocity_m_s": 20,
+    "rpm": 6000,
+    "rho_kg_m3": 1.1755,
+    "mu_Pa_s": 1.78e-05,
+    "sound_speed_m_s": 347.2
+  },
+  "C1": {
+    "T_N": 66.39306888633597,
+    "Q_Nm": 3.070428198554401
+  },
+  "C2": {
+    "T_N": 72.77021972336689,
+    "Q_Nm": 3.202895191729064
+  },
+  "thrust_gain_percent": 9.605145452680496,
+  "torque_gain_percent": 4.314284021916892,
+  "delta_Q_L_Nm": 0.3043180612415419,
+  "delta_Q_D_Nm": -0.17185106806687922,
+  "delta_Q_Nm": 0.1324669931746627,
+  "manuscript_display": {
+    "thrust_gain_percent": "9.61",
+    "torque_gain_percent": "4.31",
+    "delta_Q_L_Nm": "0.304",
+    "delta_Q_D_Nm": "-0.172",
+    "delta_Q_Nm": "0.132"
+  },
+  "formulas": {
+    "gain_percent": "100*(C2/C1 - 1)",
+    "Q_total": "sum of reconstructed sectional lift- and drag-direction torque contributions",
+    "delta_Q": "delta_Q_L + delta_Q_D"
+  },
+  "precision_note": "Reconstructed from the preserved rounded native radial text output; not solver internal full precision; no normalization to rounded printed total.",
+  "original_source_files": {
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261118_V20_CFD_BEMT_lift_drag_torque\\BEMT\\common_condition_total_split.csv": "7e8bad3ad391036858cd93a9ebe712fb284556e6b803b8c4c84be2769511af25",
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261118_V20_CFD_BEMT_lift_drag_torque\\BEMT\\common_condition_delta.csv": "150a6301063182a2821b3b09eb2baf2af14345c9872daab5faf9ea5924311044",
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261118_V20_CFD_BEMT_lift_drag_torque\\BEMT\\validation.json": "5b4b8a5cab32f3f45cb0dca12c6c07231e05b1f7610020073e97c2799651f041"
+  },
+  "existing_41point_curves_and_static_FM_recomputed": false,
+  "new_solver_runs": 0,
+  "existing_original_files_modified": false
+}

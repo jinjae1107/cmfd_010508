@@ -1,0 +1,6211 @@
+#!MC 1410
+$!VarSet |LFDSFN1| = '"../../data/tecplot/C1_baseline_V20_walls.plt"'
+$!VarSet |LFDSVL1| = '"X" "Y" "Z" "Pressure" "Wall shear-1" "Wall shear-2" "Wall shear-3" "X Grid K Unit Normal" "Y Grid K Unit Normal" "Z Grid K Unit Normal" "Rotating unit X" "Rotating unit Y" "Rotating unit Z" "Rotating Shear" "Rotating shear (Pa)" "Pressure (kPa)"'
+$!VarSet |LFDSFN2| = '"../../data/tecplot/C2_airfoil_only_V20_walls.plt"'
+$!VarSet |LFDSVL2| = '"X" "Y" "Z" "Pressure" "Wall shear-1" "Wall shear-2" "Wall shear-3" "X Grid K Unit Normal" "Y Grid K Unit Normal" "Z Grid K Unit Normal" "Rotating unit X" "Rotating unit Y" "Rotating unit Z" "Rotating Shear" "Rotating shear (Pa)" "Pressure (kPa)"'
+$!VarSet |LFDSFN3| = '"../../data/tecplot/C4_combined_V20_walls.plt"'
+$!VarSet |LFDSVL3| = '"X" "Y" "Z" "Pressure" "Wall shear-1" "Wall shear-2" "Wall shear-3" "X Grid K Unit Normal" "Y Grid K Unit Normal" "Z Grid K Unit Normal" "Rotating unit X" "Rotating unit Y" "Rotating unit Z" "Rotating Shear" "Rotating shear (Pa)" "Pressure (kPa)"'
+$!SetStyleBase Factory
+$!CreateColorMap 
+  Name = 'Sequential - Viridis'
+  NumControlPoints = 11
+  ControlPoint 1
+    {
+    ColorMapFraction = 0
+    LeadRGB
+      {
+      R = 68
+      G = 1
+      B = 84
+      }
+    TrailRGB
+      {
+      R = 68
+      G = 1
+      B = 84
+      }
+    }
+  ControlPoint 2
+    {
+    ColorMapFraction = 0.08163
+    LeadRGB
+      {
+      R = 72
+      G = 31
+      B = 112
+      }
+    TrailRGB
+      {
+      R = 72
+      G = 31
+      B = 112
+      }
+    }
+  ControlPoint 3
+    {
+    ColorMapFraction = 0.1837
+    LeadRGB
+      {
+      R = 67
+      G = 63
+      B = 133
+      }
+    TrailRGB
+      {
+      R = 67
+      G = 63
+      B = 133
+      }
+    }
+  ControlPoint 4
+    {
+    ColorMapFraction = 0.2857
+    LeadRGB
+      {
+      R = 54
+      G = 92
+      B = 141
+      }
+    TrailRGB
+      {
+      R = 54
+      G = 92
+      B = 141
+      }
+    }
+  ControlPoint 5
+    {
+    ColorMapFraction = 0.3878
+    LeadRGB
+      {
+      R = 43
+      G = 117
+      B = 142
+      }
+    TrailRGB
+      {
+      R = 43
+      G = 117
+      B = 142
+      }
+    }
+  ControlPoint 6
+    {
+    ColorMapFraction = 0.4898
+    LeadRGB
+      {
+      R = 33
+      G = 142
+      B = 141
+      }
+    TrailRGB
+      {
+      R = 33
+      G = 142
+      B = 141
+      }
+    }
+  ControlPoint 7
+    {
+    ColorMapFraction = 0.5918
+    LeadRGB
+      {
+      R = 33
+      G = 166
+      B = 133
+      }
+    TrailRGB
+      {
+      R = 33
+      G = 166
+      B = 133
+      }
+    }
+  ControlPoint 8
+    {
+    ColorMapFraction = 0.6939
+    LeadRGB
+      {
+      R = 64
+      G = 189
+      B = 114
+      }
+    TrailRGB
+      {
+      R = 64
+      G = 189
+      B = 114
+      }
+    }
+  ControlPoint 9
+    {
+    ColorMapFraction = 0.7959
+    LeadRGB
+      {
+      R = 119
+      G = 209
+      B = 83
+      }
+    TrailRGB
+      {
+      R = 119
+      G = 209
+      B = 83
+      }
+    }
+  ControlPoint 10
+    {
+    ColorMapFraction = 0.898
+    LeadRGB
+      {
+      R = 186
+      G = 222
+      B = 40
+      }
+    TrailRGB
+      {
+      R = 186
+      G = 222
+      B = 40
+      }
+    }
+  ControlPoint 11
+    {
+    ColorMapFraction = 1
+    LeadRGB
+      {
+      R = 253
+      G = 231
+      B = 37
+      }
+    TrailRGB
+      {
+      R = 253
+      G = 231
+      B = 37
+      }
+    }
+$!CreateColorMap 
+  Name = 'Paper Rainbow'
+  NumControlPoints = 5
+  ControlPoint 1
+    {
+    ColorMapFraction = 0
+    LeadRGB
+      {
+      R = 0
+      G = 0
+      B = 255
+      }
+    TrailRGB
+      {
+      R = 0
+      G = 0
+      B = 255
+      }
+    }
+  ControlPoint 2
+    {
+    ColorMapFraction = 0.25
+    LeadRGB
+      {
+      R = 0
+      G = 255
+      B = 255
+      }
+    TrailRGB
+      {
+      R = 0
+      G = 255
+      B = 255
+      }
+    }
+  ControlPoint 3
+    {
+    ColorMapFraction = 0.5
+    LeadRGB
+      {
+      R = 0
+      G = 220
+      B = 0
+      }
+    TrailRGB
+      {
+      R = 0
+      G = 220
+      B = 0
+      }
+    }
+  ControlPoint 4
+    {
+    ColorMapFraction = 0.75
+    LeadRGB
+      {
+      R = 255
+      G = 255
+      B = 0
+      }
+    TrailRGB
+      {
+      R = 255
+      G = 255
+      B = 0
+      }
+    }
+  ControlPoint 5
+    {
+    ColorMapFraction = 1
+    LeadRGB
+      {
+      R = 255
+      G = 0
+      B = 0
+      }
+    TrailRGB
+      {
+      R = 255
+      G = 0
+      B = 0
+      }
+    }
+$!GlobalPaper 
+  PaperSizeInfo
+    {
+    Letter
+      {
+      Width = 8.5
+      Height = 11
+      LeftHardClipOffset = 0.125
+      RightHardClipOffset = 0.125
+      TopHardClipOffset = 0.125
+      BottomHardClipOffset = 0.125
+      }
+    }
+$!Page 
+  Name = ''
+  PaperAttributes
+    {
+    BackgroundColor = White
+    IsTransparent = Yes
+    OrientPortrait = No
+    ShowGrid = Yes
+    ShowRuler = No
+    ShowPaper = No
+    PaperSize = Letter
+    RulerSpacing = OneInch
+    PaperGridSpacing = HalfInch
+    RegionInWorkArea
+      {
+      X1 = 1
+      Y1 = 0.25
+      X2 = 10
+      Y2 = 8.25
+      }
+    }
+### Frame Number 1 ###
+$!FrameLayout 
+  ShowBorder = No
+  ShowHeader = No
+  HeaderColor = Red
+  XYPos
+    {
+    X = 0
+    Y = 0
+    }
+  Width = 25.699
+  Height = 5.55
+$!ThreeDAxis 
+  AspectRatioLimit = 25
+  BoxAspectRatioLimit = 25
+$!FrameName  = 'WHITE PAGE BACKGROUND'
+$!GlobalTime 
+  SolutionTime = 0
+$!SketchAxis 
+  DepXToYRatio = 1
+$!SketchAxis 
+  XDetail
+    {
+    RangeMin = 0
+    RangeMax = 4.234657657657657559
+    GRSpacing = 0.5
+    }
+$!SketchAxis 
+  YDetail
+    {
+    RangeMin = 0
+    RangeMax = 0.91451113716295406864
+    GRSpacing = 0.2
+    }
+### Frame Number 2 ###
+$!CreateNewFrame 
+$!ReadDataSet  '|LFDSFN1|'
+  InitialPlotType = Cartesian3D
+  IncludeText = No
+  IncludeGeom = No
+  AssignStrandIDs = Yes
+  VarLoadMode = ByName
+  VarNameList = '|LFDSVL1|'
+$!RemoveVar |LFDSVL1|
+$!RemoveVar |LFDSFN1|
+$!FrameLayout 
+  ShowBorder = No
+  ShowHeader = No
+  IsTransparent = Yes
+  HeaderColor = Green
+  XYPos
+    {
+    X = 2.2994
+    Y = 0.25
+    }
+  Width = 6.5
+  Height = 2.5
+$!ThreeDAxis 
+  AspectRatioLimit = 25
+  BoxAspectRatioLimit = 25
+$!PlotType  = Cartesian3D
+$!FrameName  = '(a) - C1_baseline V20 6000rpm suction_side'
+$!GlobalTime 
+  SolutionTime = 0
+$!ActiveFieldMaps  =  [1-6]
+$!GlobalRGB 
+  RangeMin = 0
+  RangeMax = 1
+$!GlobalContour  1
+  Var = 16
+  ColorMapName = 'Paper Rainbow'
+  DefNumLevels = 17
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorCutoff
+    {
+    RangeMin = -7.78109677029
+    RangeMax = 6.74223471645
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = -15.0427625137
+      CMax = 14.0039004598
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 1
+  RawData
+17
+-12
+-11
+-10
+-9
+-8
+-7
+-6
+-5
+-4
+-3
+-2
+-1
+0
+1
+2
+3
+4
+$!GlobalContour  2
+  Var = 4
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 2
+  RawData
+15
+-14338.6241143
+-12356.7290635
+-10374.8340126
+-8392.9389617
+-6411.04391082
+-4429.14885995
+-2447.25380907
+-465.358758193
+1516.53629268
+3498.43134356
+5480.32639444
+7462.22144531
+9444.11649619
+11426.0115471
+13407.9065979
+$!GlobalContour  3
+  Var = 11
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 3
+  RawData
+15
+-0.874999124406
+-0.749999249491
+-0.624999374575
+-0.49999949966
+-0.374999624745
+-0.24999974983
+-0.124999874915
+0
+0.124999874915
+0.24999974983
+0.374999624745
+0.49999949966
+0.624999374575
+0.749999249491
+0.874999124406
+$!GlobalContour  4
+  Var = 12
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 4
+  RawData
+15
+-0.937499061873
+-0.874999124415
+-0.812499186957
+-0.749999249499
+-0.687499312041
+-0.624999374582
+-0.562499437124
+-0.499999499666
+-0.437499562208
+-0.374999624749
+-0.312499687291
+-0.249999749833
+-0.187499812375
+-0.124999874916
+-0.0624999374582
+$!GlobalContour  5
+  Var = 13
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 5
+  RawData
+15
+-0.874999989273
+-0.749999990002
+-0.624999990731
+-0.49999999146
+-0.374999992189
+-0.249999992918
+-0.124999993647
+0
+0.125000004895
+0.250000004166
+0.375000003437
+0.500000002708
+0.625000001979
+0.75000000125
+0.875000000521
+$!GlobalContour  6
+  Var = 14
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 6
+  RawData
+15
+-88.1620829438
+-51.1365768914
+-14.111070839
+22.9144352134
+59.9399412658
+96.9654473182
+133.990953371
+171.016459423
+208.041965475
+245.067471528
+282.09297758
+319.118483632
+356.143989685
+393.169495737
+430.19500179
+$!GlobalContour  7
+  Var = 15
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 7
+  RawData
+15
+-88.1620829438
+-51.1365768914
+-14.111070839
+22.9144352134
+59.9399412658
+96.9654473182
+133.990953371
+171.016459423
+208.041965475
+245.067471528
+282.09297758
+319.118483632
+356.143989685
+393.169495737
+430.19500179
+$!GlobalContour  8
+  Var = 16
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 8
+  RawData
+15
+-13.2273460778
+-11.411929642
+-9.59651320613
+-7.78109677029
+-5.96568033444
+-4.1502638986
+-2.33484746276
+-0.519431026918
+1.29598540892
+3.11140184477
+4.92681828061
+6.74223471645
+8.55765115229
+10.3730675881
+12.188484024
+$!GlobalScatter 
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  RefScatSymbol
+    {
+    Color = Red
+    FillColor = Red
+    }
+$!FieldMap  [1-6]
+  Mesh
+    {
+    Show = No
+    Color = Black
+    }
+  Contour
+    {
+    ContourType = Flood
+    Color = Black
+    }
+  Vector
+    {
+    Color = Black
+    }
+  Scatter
+    {
+    Color = Black
+    }
+  Shade
+    {
+    Color = Custom2
+    }
+  EdgeLayer
+    {
+    Show = No
+    Color = Black
+    LineThickness = 0.1
+    }
+  Points
+    {
+    PointsToPlot = SurfaceNodes
+    }
+  Surfaces
+    {
+    SurfacesToPlot = KPlanes
+    IRange
+      {
+      Max = 1
+      }
+    }
+  VolumeMode
+    {
+    VolumeObjectsToPlot
+      {
+      ShowIsosurfaces = No
+      ShowSlices = No
+      ShowStreamtraces = No
+      }
+    }
+  Effects
+    {
+    LightingEffect = Gouraud
+    UseTranslucency = No
+    }
+$!ThreeDAxis 
+  XDetail
+    {
+    VarNum = 1
+    }
+  YDetail
+    {
+    VarNum = 2
+    }
+  ZDetail
+    {
+    VarNum = 3
+    }
+$!View Fit
+$!ThreeDAxis 
+  AxisMode = XYZDependent
+  XYDepXToYRatio = 1
+  DepXToYRatio = 1
+  DepXToZRatio = 1
+  FrameAxis
+    {
+    Show = No
+    Size = 15.43
+    LineThickness = 0.35
+    XYPos
+      {
+      X = 91
+      Y = 80
+      }
+    }
+$!ThreeDAxis 
+  XDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.013970000000009695149
+    RangeMax = 0.29337000000020357904
+    GRSpacing = 0.1
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 1
+      }
+    }
+$!ThreeDAxis 
+  YDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.02490195746440052732
+    RangeMax = 0.021068908912471148026
+    GRSpacing = 0.02
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 1
+      }
+    }
+$!ThreeDAxis 
+  ZDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.008307974055606924535
+    RangeMax = 0.019738415006461076939
+    GRSpacing = 0.01
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 2
+      }
+    }
+$!IsoSurfaceAttributes  1
+  IsoSurfaceSelection = OneSpecificValue
+  Isovalue1 = -7.78109677029
+  Isovalue2 = -0.519431026918
+  Isovalue3 = 6.74223471645
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  2
+  DefinitionContourGroup = 2
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 2
+    FloodColoring = Group2
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  3
+  DefinitionContourGroup = 3
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 3
+    FloodColoring = Group3
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  4
+  DefinitionContourGroup = 4
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 4
+    FloodColoring = Group4
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  5
+  DefinitionContourGroup = 5
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 5
+    FloodColoring = Group5
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  6
+  DefinitionContourGroup = 6
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 6
+    FloodColoring = Group6
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  7
+  DefinitionContourGroup = 7
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 7
+    FloodColoring = Group7
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  8
+  DefinitionContourGroup = 8
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 8
+    FloodColoring = Group8
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!SliceAttributes  1
+  PrimaryPosition
+    {
+    X = 0
+    Y = 0
+    Z = 0
+    I = 1
+    J = 1
+    K = 1
+    }
+  StartPosition
+    {
+    X = 0.01397
+    Y = -0.0207227877938
+    Z = -0.00575830232269
+    }
+  EndPosition
+    {
+    X = 0.26543
+    Y = 0.0168897392418
+    Z = 0.0171887432735
+    }
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+  SliceConstraint
+    {
+    Include = No
+    Origin
+      {
+      X = 0
+      Y = 0
+      Z = 0
+      }
+    BoxDimension
+      {
+      X = 0
+      Y = 0
+      Z = 0
+      }
+    }
+$!SliceAttributes  2
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  3
+  SliceSurface = ZPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  4
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  5
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  6
+  SliceSurface = ZPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  7
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  8
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!StreamAttributes 
+  StreamTiming
+    {
+    MarkSize = 1
+    MarkSymbol
+      {
+      GeomShape = Sphere
+      }
+    }
+  RodRibbon
+    {
+    Effects
+      {
+      LightingEffect = Gouraud
+      }
+    }
+  MaxSteps = 10000
+$!GlobalThreeD 
+  AxisScaleFact
+    {
+    X = 1
+    Y = 1
+    Z = 1
+    }
+  RotateOrigin
+    {
+    X = 0.1397000000000969
+    Y = -0.00191652427596469
+    Z = 0.005715220475427076
+    }
+  LightSource
+    {
+    XYZDirection
+      {
+      X = -0.2
+      Y = -0.2
+      Z = 0.9591663046625438
+      }
+    Intensity = 0
+    BackgroundLight = 100
+    IncludeSpecular = Yes
+    SpecularIntensity = 40
+    SpecularShininess = 60
+    }
+  LineLiftFraction = 0
+  SymbolLiftFraction = 0
+  VectorLiftFraction = 0
+  NearPlaneFraction = 0.1
+$!ThreeDView 
+  PSIAngle = 0
+  ThetaAngle = 0
+  ViewerPosition
+    {
+    X = 0.142
+    Y = 0
+    Z = 3
+    }
+  ViewWidth = 0.325
+$!FieldLayers 
+  ShowMesh = No
+  ShowContour = Yes
+  ShowEdge = No
+$!StreamtraceLayers 
+  Show = No
+### Frame Number 3 ###
+$!CreateNewFrame 
+$!FrameLayout 
+  ShowBorder = No
+  ShowHeader = No
+  IsTransparent = Yes
+  HeaderColor = Green
+  XYPos
+    {
+    X = 2.2994
+    Y = 2.05
+    }
+  Width = 6.5
+  Height = 2.5
+$!ThreeDAxis 
+  AspectRatioLimit = 25
+  BoxAspectRatioLimit = 25
+$!PlotType  = Cartesian3D
+$!FrameName  = '(a) - C1_baseline V20 6000rpm pressure_side'
+$!GlobalTime 
+  SolutionTime = 0
+$!ActiveFieldMaps  =  [1-6]
+$!GlobalRGB 
+  RangeMin = 0
+  RangeMax = 1
+$!GlobalContour  1
+  Var = 16
+  ColorMapName = 'Paper Rainbow'
+  DefNumLevels = 17
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorCutoff
+    {
+    RangeMin = -7.78109677029
+    RangeMax = 6.74223471645
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = -15.0427625137
+      CMax = 14.0039004598
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 1
+  RawData
+17
+-12
+-11
+-10
+-9
+-8
+-7
+-6
+-5
+-4
+-3
+-2
+-1
+0
+1
+2
+3
+4
+$!GlobalContour  2
+  Var = 4
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 2
+  RawData
+15
+-14338.6241143
+-12356.7290635
+-10374.8340126
+-8392.9389617
+-6411.04391082
+-4429.14885995
+-2447.25380907
+-465.358758193
+1516.53629268
+3498.43134356
+5480.32639444
+7462.22144531
+9444.11649619
+11426.0115471
+13407.9065979
+$!GlobalContour  3
+  Var = 11
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 3
+  RawData
+15
+-0.874999124406
+-0.749999249491
+-0.624999374575
+-0.49999949966
+-0.374999624745
+-0.24999974983
+-0.124999874915
+0
+0.124999874915
+0.24999974983
+0.374999624745
+0.49999949966
+0.624999374575
+0.749999249491
+0.874999124406
+$!GlobalContour  4
+  Var = 12
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 4
+  RawData
+15
+-0.937499061873
+-0.874999124415
+-0.812499186957
+-0.749999249499
+-0.687499312041
+-0.624999374582
+-0.562499437124
+-0.499999499666
+-0.437499562208
+-0.374999624749
+-0.312499687291
+-0.249999749833
+-0.187499812375
+-0.124999874916
+-0.0624999374582
+$!GlobalContour  5
+  Var = 13
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 5
+  RawData
+15
+-0.874999989273
+-0.749999990002
+-0.624999990731
+-0.49999999146
+-0.374999992189
+-0.249999992918
+-0.124999993647
+0
+0.125000004895
+0.250000004166
+0.375000003437
+0.500000002708
+0.625000001979
+0.75000000125
+0.875000000521
+$!GlobalContour  6
+  Var = 14
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 6
+  RawData
+15
+-88.1620829438
+-51.1365768914
+-14.111070839
+22.9144352134
+59.9399412658
+96.9654473182
+133.990953371
+171.016459423
+208.041965475
+245.067471528
+282.09297758
+319.118483632
+356.143989685
+393.169495737
+430.19500179
+$!GlobalContour  7
+  Var = 15
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 7
+  RawData
+15
+-88.1620829438
+-51.1365768914
+-14.111070839
+22.9144352134
+59.9399412658
+96.9654473182
+133.990953371
+171.016459423
+208.041965475
+245.067471528
+282.09297758
+319.118483632
+356.143989685
+393.169495737
+430.19500179
+$!GlobalContour  8
+  Var = 16
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 8
+  RawData
+15
+-13.2273460778
+-11.411929642
+-9.59651320613
+-7.78109677029
+-5.96568033444
+-4.1502638986
+-2.33484746276
+-0.519431026918
+1.29598540892
+3.11140184477
+4.92681828061
+6.74223471645
+8.55765115229
+10.3730675881
+12.188484024
+$!GlobalScatter 
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  RefScatSymbol
+    {
+    Color = Red
+    FillColor = Red
+    }
+$!FieldMap  [1-6]
+  Mesh
+    {
+    Show = No
+    Color = Black
+    }
+  Contour
+    {
+    ContourType = Flood
+    Color = Black
+    }
+  Vector
+    {
+    Color = Black
+    }
+  Scatter
+    {
+    Color = Black
+    }
+  Shade
+    {
+    Color = Custom2
+    }
+  EdgeLayer
+    {
+    Show = No
+    Color = Black
+    LineThickness = 0.1
+    }
+  Points
+    {
+    PointsToPlot = SurfaceNodes
+    }
+  Surfaces
+    {
+    SurfacesToPlot = KPlanes
+    IRange
+      {
+      Max = 1
+      }
+    }
+  VolumeMode
+    {
+    VolumeObjectsToPlot
+      {
+      ShowIsosurfaces = No
+      ShowSlices = No
+      ShowStreamtraces = No
+      }
+    }
+  Effects
+    {
+    LightingEffect = Gouraud
+    UseTranslucency = No
+    }
+$!ThreeDAxis 
+  XDetail
+    {
+    VarNum = 1
+    }
+  YDetail
+    {
+    VarNum = 2
+    }
+  ZDetail
+    {
+    VarNum = 3
+    }
+$!View Fit
+$!ThreeDAxis 
+  AxisMode = XYZDependent
+  XYDepXToYRatio = 1
+  DepXToYRatio = 1
+  DepXToZRatio = 1
+  FrameAxis
+    {
+    Show = No
+    Size = 15.43
+    LineThickness = 0.35
+    XYPos
+      {
+      X = 91
+      Y = 80
+      }
+    }
+$!ThreeDAxis 
+  XDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.013970000000009695149
+    RangeMax = 0.29337000000020357904
+    GRSpacing = 0.05
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 2
+      }
+    }
+$!ThreeDAxis 
+  YDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.02490195746440052732
+    RangeMax = 0.021068908912471148026
+    GRSpacing = 0.02
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 3
+      }
+    }
+$!ThreeDAxis 
+  ZDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.008307974055606924535
+    RangeMax = 0.019738415006461076939
+    GRSpacing = 0.01
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 3
+      }
+    }
+$!IsoSurfaceAttributes  1
+  IsoSurfaceSelection = OneSpecificValue
+  Isovalue1 = -7.78109677029
+  Isovalue2 = -0.519431026918
+  Isovalue3 = 6.74223471645
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  2
+  DefinitionContourGroup = 2
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 2
+    FloodColoring = Group2
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  3
+  DefinitionContourGroup = 3
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 3
+    FloodColoring = Group3
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  4
+  DefinitionContourGroup = 4
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 4
+    FloodColoring = Group4
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  5
+  DefinitionContourGroup = 5
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 5
+    FloodColoring = Group5
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  6
+  DefinitionContourGroup = 6
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 6
+    FloodColoring = Group6
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  7
+  DefinitionContourGroup = 7
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 7
+    FloodColoring = Group7
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  8
+  DefinitionContourGroup = 8
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 8
+    FloodColoring = Group8
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!SliceAttributes  1
+  PrimaryPosition
+    {
+    X = 0
+    Y = 0
+    Z = 0
+    I = 1
+    J = 1
+    K = 1
+    }
+  StartPosition
+    {
+    X = 0.01397
+    Y = -0.0207227877938
+    Z = -0.00575830232269
+    }
+  EndPosition
+    {
+    X = 0.26543
+    Y = 0.0168897392418
+    Z = 0.0171887432735
+    }
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+  SliceConstraint
+    {
+    Include = No
+    Origin
+      {
+      X = 0
+      Y = 0
+      Z = 0
+      }
+    BoxDimension
+      {
+      X = 0
+      Y = 0
+      Z = 0
+      }
+    }
+$!SliceAttributes  2
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  3
+  SliceSurface = ZPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  4
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  5
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  6
+  SliceSurface = ZPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  7
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  8
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!StreamAttributes 
+  StreamTiming
+    {
+    MarkSize = 1
+    MarkSymbol
+      {
+      GeomShape = Sphere
+      }
+    }
+  RodRibbon
+    {
+    Effects
+      {
+      LightingEffect = Gouraud
+      }
+    }
+  MaxSteps = 10000
+$!GlobalThreeD 
+  AxisScaleFact
+    {
+    X = 1
+    Y = 1
+    Z = 1
+    }
+  RotateOrigin
+    {
+    X = 0.1397000000000969
+    Y = -0.00191652427596469
+    Z = 0.005715220475427076
+    }
+  LightSource
+    {
+    XYZDirection
+      {
+      X = -0.2
+      Y = -0.2
+      Z = 0.9591663046625438
+      }
+    Intensity = 0
+    BackgroundLight = 100
+    IncludeSpecular = Yes
+    SpecularIntensity = 40
+    SpecularShininess = 60
+    }
+  LineLiftFraction = 0
+  SymbolLiftFraction = 0
+  VectorLiftFraction = 0
+  NearPlaneFraction = 0.1
+$!ThreeDView 
+  PSIAngle = 180
+  ThetaAngle = 0
+  ViewerPosition
+    {
+    X = 0.142
+    Y = 0
+    Z = -3
+    }
+  ViewWidth = 0.325
+$!FieldLayers 
+  ShowMesh = No
+  ShowContour = Yes
+  ShowEdge = No
+$!StreamtraceLayers 
+  Show = No
+### Frame Number 4 ###
+$!CreateNewFrame 
+$!FrameLayout 
+  ShowBorder = No
+  ShowHeader = No
+  IsTransparent = Yes
+  HeaderColor = Blue
+  XYPos
+    {
+    X = 2.2994
+    Y = 4.65
+    }
+  Width = 6.5
+  Height = 0.65
+$!ThreeDAxis 
+  AspectRatioLimit = 25
+  BoxAspectRatioLimit = 25
+$!FrameName  = 'PANEL (a)'
+$!GlobalTime 
+  SolutionTime = 0
+$!SketchAxis 
+  DepXToYRatio = 1
+$!SketchAxis 
+  XDetail
+    {
+    RangeMin = 0
+    RangeMax = 10.000999999999994117
+    GRSpacing = 2
+    }
+$!SketchAxis 
+  YDetail
+    {
+    RangeMin = 0
+    RangeMax = 1.000099999999999989
+    GRSpacing = 0.2
+    }
+$!AttachText 
+  AnchorPos
+    {
+    X = 50
+    Y = 50
+    }
+  TextShape
+    {
+    FontFamily = 'Times New Roman'
+    Height = 38
+    }
+  Box
+    {
+    Margin = 0
+    LineThickness = 0.001
+    }
+  Anchor = MidCenter
+  Text = '(a)'
+### Frame Number 5 ###
+$!CreateNewFrame 
+$!ReadDataSet  '|LFDSFN2|'
+  InitialPlotType = Cartesian3D
+  IncludeText = No
+  IncludeGeom = No
+  AssignStrandIDs = Yes
+  VarLoadMode = ByName
+  VarNameList = '|LFDSVL2|'
+$!RemoveVar |LFDSVL2|
+$!RemoveVar |LFDSFN2|
+$!FrameLayout 
+  ShowBorder = No
+  ShowHeader = No
+  IsTransparent = Yes
+  HeaderColor = Cyan
+  XYPos
+    {
+    X = 8.9494
+    Y = 0.25
+    }
+  Width = 6.5
+  Height = 2.5
+$!ThreeDAxis 
+  AspectRatioLimit = 25
+  BoxAspectRatioLimit = 25
+$!PlotType  = Cartesian3D
+$!FrameName  = '(b) - C2_airfoil_only V20 6000rpm suction_side'
+$!GlobalTime 
+  SolutionTime = 0
+$!ActiveFieldMaps  =  [1-6]
+$!GlobalRGB 
+  RangeMin = 0
+  RangeMax = 1
+$!GlobalContour  1
+  Var = 16
+  ColorMapName = 'Paper Rainbow'
+  DefNumLevels = 17
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorCutoff
+    {
+    RangeMin = -12.6968302894
+    RangeMax = 5.67923152895
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = -21.8848611986
+      CMax = 14.8672624381
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 1
+  RawData
+17
+-12
+-11
+-10
+-9
+-8
+-7
+-6
+-5
+-4
+-3
+-2
+-1
+0
+1
+2
+3
+4
+$!GlobalContour  2
+  Var = 4
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 2
+  RawData
+15
+-20807.2506228
+-18375.2318056
+-15943.2129885
+-13511.1941714
+-11079.1753542
+-8647.15653711
+-6215.13771998
+-3783.11890285
+-1351.10008572
+1080.91873141
+3512.93754854
+5944.95636567
+8376.9751828
+10808.9939999
+13241.0128171
+$!GlobalContour  3
+  Var = 11
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 3
+  RawData
+15
+-0.874999124406
+-0.749999249491
+-0.624999374575
+-0.49999949966
+-0.374999624745
+-0.24999974983
+-0.124999874915
+0
+0.124999874915
+0.24999974983
+0.374999624745
+0.49999949966
+0.624999374575
+0.749999249491
+0.874999124406
+$!GlobalContour  4
+  Var = 12
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 4
+  RawData
+15
+-0.937499061873
+-0.874999124415
+-0.812499186957
+-0.749999249498
+-0.68749931204
+-0.624999374582
+-0.562499437124
+-0.499999499666
+-0.437499562207
+-0.374999624749
+-0.312499687291
+-0.249999749833
+-0.187499812375
+-0.124999874916
+-0.0624999374582
+$!GlobalContour  5
+  Var = 13
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 5
+  RawData
+15
+-0.874999998289
+-0.749999998446
+-0.624999998602
+-0.499999998758
+-0.374999998914
+-0.249999999071
+-0.124999999227
+0
+0.125000000461
+0.250000000304
+0.375000000148
+0.499999999992
+0.624999999835
+0.749999999679
+0.874999999523
+$!GlobalContour  6
+  Var = 14
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 6
+  RawData
+15
+-55.6183615572
+-23.1386854384
+9.34099068046
+41.8206667993
+74.3003429181
+106.780019037
+139.259695156
+171.739371275
+204.219047394
+236.698723512
+269.178399631
+301.65807575
+334.137751869
+366.617427988
+399.097104107
+$!GlobalContour  7
+  Var = 15
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 7
+  RawData
+15
+-55.6183615572
+-23.1386854384
+9.34099068046
+41.8206667993
+74.3003429181
+106.780019037
+139.259695156
+171.739371275
+204.219047394
+236.698723512
+269.178399631
+301.65807575
+334.137751869
+366.617427988
+399.097104107
+$!GlobalContour  8
+  Var = 16
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 8
+  RawData
+15
+-19.5878534713
+-17.290845744
+-14.9938380167
+-12.6968302894
+-10.3998225621
+-8.1028148348
+-5.80580710751
+-3.50879938022
+-1.21179165292
+1.08521607437
+3.38222380166
+5.67923152895
+7.97623925625
+10.2732469835
+12.5702547108
+$!GlobalScatter 
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  RefScatSymbol
+    {
+    Color = Red
+    FillColor = Red
+    }
+$!FieldMap  [1-6]
+  Mesh
+    {
+    Show = No
+    Color = Black
+    }
+  Contour
+    {
+    ContourType = Flood
+    Color = Black
+    }
+  Vector
+    {
+    Color = Black
+    }
+  Scatter
+    {
+    Color = Black
+    }
+  Shade
+    {
+    Color = Custom2
+    }
+  EdgeLayer
+    {
+    Show = No
+    Color = Black
+    LineThickness = 0.1
+    }
+  Points
+    {
+    PointsToPlot = SurfaceNodes
+    }
+  Surfaces
+    {
+    SurfacesToPlot = KPlanes
+    IRange
+      {
+      Max = 1
+      }
+    }
+  VolumeMode
+    {
+    VolumeObjectsToPlot
+      {
+      ShowIsosurfaces = No
+      ShowSlices = No
+      ShowStreamtraces = No
+      }
+    }
+  Effects
+    {
+    LightingEffect = Gouraud
+    UseTranslucency = No
+    }
+$!ThreeDAxis 
+  XDetail
+    {
+    VarNum = 1
+    }
+  YDetail
+    {
+    VarNum = 2
+    }
+  ZDetail
+    {
+    VarNum = 3
+    }
+$!View Fit
+$!ThreeDAxis 
+  AxisMode = XYZDependent
+  XYDepXToYRatio = 1
+  DepXToYRatio = 1
+  DepXToZRatio = 1
+  FrameAxis
+    {
+    Show = No
+    Size = 15.43
+    LineThickness = 0.35
+    XYPos
+      {
+      X = 91
+      Y = 80
+      }
+    }
+$!ThreeDAxis 
+  XDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.013969999999999999779
+    RangeMax = 0.29336999999999996414
+    GRSpacing = 0.1
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 1
+      }
+    }
+$!ThreeDAxis 
+  YDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.026345982916075236929
+    RangeMax = 0.019676430769990500141
+    GRSpacing = 0.02
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 1
+      }
+    }
+$!ThreeDAxis 
+  ZDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.0091569000095038498993
+    RangeMax = 0.020066033869013531754
+    GRSpacing = 0.01
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 2
+      }
+    }
+$!IsoSurfaceAttributes  1
+  IsoSurfaceSelection = OneSpecificValue
+  Isovalue1 = -12.6968302894
+  Isovalue2 = -3.50879938022
+  Isovalue3 = 5.67923152895
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  2
+  DefinitionContourGroup = 2
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 2
+    FloodColoring = Group2
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  3
+  DefinitionContourGroup = 3
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 3
+    FloodColoring = Group3
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  4
+  DefinitionContourGroup = 4
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 4
+    FloodColoring = Group4
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  5
+  DefinitionContourGroup = 5
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 5
+    FloodColoring = Group5
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  6
+  DefinitionContourGroup = 6
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 6
+    FloodColoring = Group6
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  7
+  DefinitionContourGroup = 7
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 7
+    FloodColoring = Group7
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  8
+  DefinitionContourGroup = 8
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 8
+    FloodColoring = Group8
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!SliceAttributes  1
+  PrimaryPosition
+    {
+    X = 0
+    Y = 0
+    Z = 0
+    I = 1
+    J = 1
+    K = 1
+    }
+  StartPosition
+    {
+    X = 0.01397
+    Y = -0.0221621271264
+    Z = -0.00650026965691
+    }
+  EndPosition
+    {
+    X = 0.26543
+    Y = 0.0154925749803
+    Z = 0.0174094035164
+    }
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+  SliceConstraint
+    {
+    Include = No
+    Origin
+      {
+      X = 0
+      Y = 0
+      Z = 0
+      }
+    BoxDimension
+      {
+      X = 0
+      Y = 0
+      Z = 0
+      }
+    }
+$!SliceAttributes  2
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  3
+  SliceSurface = ZPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  4
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  5
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  6
+  SliceSurface = ZPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  7
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  8
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!StreamAttributes 
+  StreamTiming
+    {
+    MarkSize = 1
+    MarkSymbol
+      {
+      GeomShape = Sphere
+      }
+    }
+  RodRibbon
+    {
+    Effects
+      {
+      LightingEffect = Gouraud
+      }
+    }
+  MaxSteps = 10000
+$!GlobalThreeD 
+  AxisScaleFact
+    {
+    X = 1
+    Y = 1
+    Z = 1
+    }
+  RotateOrigin
+    {
+    X = 0.1397
+    Y = -0.003334776073042368
+    Z = 0.005454566929754841
+    }
+  LightSource
+    {
+    XYZDirection
+      {
+      X = -0.2
+      Y = -0.2
+      Z = 0.9591663046625438
+      }
+    Intensity = 0
+    BackgroundLight = 100
+    IncludeSpecular = Yes
+    SpecularIntensity = 40
+    SpecularShininess = 60
+    }
+  LineLiftFraction = 0
+  SymbolLiftFraction = 0
+  VectorLiftFraction = 0
+  NearPlaneFraction = 0.1
+$!ThreeDView 
+  PSIAngle = 0
+  ThetaAngle = 0
+  ViewerPosition
+    {
+    X = 0.142
+    Y = 0
+    Z = 3
+    }
+  ViewWidth = 0.325
+$!FieldLayers 
+  ShowMesh = No
+  ShowContour = Yes
+  ShowEdge = No
+$!StreamtraceLayers 
+  Show = No
+### Frame Number 6 ###
+$!CreateNewFrame 
+$!FrameLayout 
+  ShowBorder = No
+  ShowHeader = No
+  IsTransparent = Yes
+  HeaderColor = Cyan
+  XYPos
+    {
+    X = 8.9494
+    Y = 2.05
+    }
+  Width = 6.5
+  Height = 2.5
+$!ThreeDAxis 
+  AspectRatioLimit = 25
+  BoxAspectRatioLimit = 25
+$!PlotType  = Cartesian3D
+$!FrameName  = '(b) - C2_airfoil_only V20 6000rpm pressure_side'
+$!GlobalTime 
+  SolutionTime = 0
+$!ActiveFieldMaps  =  [1-6]
+$!GlobalRGB 
+  RangeMin = 0
+  RangeMax = 1
+$!GlobalContour  1
+  Var = 16
+  ColorMapName = 'Paper Rainbow'
+  DefNumLevels = 17
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorCutoff
+    {
+    RangeMin = -12.6968302894
+    RangeMax = 5.67923152895
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = -21.8848611986
+      CMax = 14.8672624381
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 1
+  RawData
+17
+-12
+-11
+-10
+-9
+-8
+-7
+-6
+-5
+-4
+-3
+-2
+-1
+0
+1
+2
+3
+4
+$!GlobalContour  2
+  Var = 4
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 2
+  RawData
+15
+-20807.2506228
+-18375.2318056
+-15943.2129885
+-13511.1941714
+-11079.1753542
+-8647.15653711
+-6215.13771998
+-3783.11890285
+-1351.10008572
+1080.91873141
+3512.93754854
+5944.95636567
+8376.9751828
+10808.9939999
+13241.0128171
+$!GlobalContour  3
+  Var = 11
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 3
+  RawData
+15
+-0.874999124406
+-0.749999249491
+-0.624999374575
+-0.49999949966
+-0.374999624745
+-0.24999974983
+-0.124999874915
+0
+0.124999874915
+0.24999974983
+0.374999624745
+0.49999949966
+0.624999374575
+0.749999249491
+0.874999124406
+$!GlobalContour  4
+  Var = 12
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 4
+  RawData
+15
+-0.937499061873
+-0.874999124415
+-0.812499186957
+-0.749999249498
+-0.68749931204
+-0.624999374582
+-0.562499437124
+-0.499999499666
+-0.437499562207
+-0.374999624749
+-0.312499687291
+-0.249999749833
+-0.187499812375
+-0.124999874916
+-0.0624999374582
+$!GlobalContour  5
+  Var = 13
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 5
+  RawData
+15
+-0.874999998289
+-0.749999998446
+-0.624999998602
+-0.499999998758
+-0.374999998914
+-0.249999999071
+-0.124999999227
+0
+0.125000000461
+0.250000000304
+0.375000000148
+0.499999999992
+0.624999999835
+0.749999999679
+0.874999999523
+$!GlobalContour  6
+  Var = 14
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 6
+  RawData
+15
+-55.6183615572
+-23.1386854384
+9.34099068046
+41.8206667993
+74.3003429181
+106.780019037
+139.259695156
+171.739371275
+204.219047394
+236.698723512
+269.178399631
+301.65807575
+334.137751869
+366.617427988
+399.097104107
+$!GlobalContour  7
+  Var = 15
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 7
+  RawData
+15
+-55.6183615572
+-23.1386854384
+9.34099068046
+41.8206667993
+74.3003429181
+106.780019037
+139.259695156
+171.739371275
+204.219047394
+236.698723512
+269.178399631
+301.65807575
+334.137751869
+366.617427988
+399.097104107
+$!GlobalContour  8
+  Var = 16
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 8
+  RawData
+15
+-19.5878534713
+-17.290845744
+-14.9938380167
+-12.6968302894
+-10.3998225621
+-8.1028148348
+-5.80580710751
+-3.50879938022
+-1.21179165292
+1.08521607437
+3.38222380166
+5.67923152895
+7.97623925625
+10.2732469835
+12.5702547108
+$!GlobalScatter 
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  RefScatSymbol
+    {
+    Color = Red
+    FillColor = Red
+    }
+$!FieldMap  [1-6]
+  Mesh
+    {
+    Show = No
+    Color = Black
+    }
+  Contour
+    {
+    ContourType = Flood
+    Color = Black
+    }
+  Vector
+    {
+    Color = Black
+    }
+  Scatter
+    {
+    Color = Black
+    }
+  Shade
+    {
+    Color = Custom2
+    }
+  EdgeLayer
+    {
+    Show = No
+    Color = Black
+    LineThickness = 0.1
+    }
+  Points
+    {
+    PointsToPlot = SurfaceNodes
+    }
+  Surfaces
+    {
+    SurfacesToPlot = KPlanes
+    IRange
+      {
+      Max = 1
+      }
+    }
+  VolumeMode
+    {
+    VolumeObjectsToPlot
+      {
+      ShowIsosurfaces = No
+      ShowSlices = No
+      ShowStreamtraces = No
+      }
+    }
+  Effects
+    {
+    LightingEffect = Gouraud
+    UseTranslucency = No
+    }
+$!ThreeDAxis 
+  XDetail
+    {
+    VarNum = 1
+    }
+  YDetail
+    {
+    VarNum = 2
+    }
+  ZDetail
+    {
+    VarNum = 3
+    }
+$!View Fit
+$!ThreeDAxis 
+  AxisMode = XYZDependent
+  XYDepXToYRatio = 1
+  DepXToYRatio = 1
+  DepXToZRatio = 1
+  FrameAxis
+    {
+    Show = No
+    Size = 15.43
+    LineThickness = 0.35
+    XYPos
+      {
+      X = 91
+      Y = 80
+      }
+    }
+$!ThreeDAxis 
+  XDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.013969999999999999779
+    RangeMax = 0.29336999999999996414
+    GRSpacing = 0.05
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 2
+      }
+    }
+$!ThreeDAxis 
+  YDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.026345982916075236929
+    RangeMax = 0.019676430769990500141
+    GRSpacing = 0.02
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 3
+      }
+    }
+$!ThreeDAxis 
+  ZDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.0091569000095038498993
+    RangeMax = 0.020066033869013531754
+    GRSpacing = 0.01
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 3
+      }
+    }
+$!IsoSurfaceAttributes  1
+  IsoSurfaceSelection = OneSpecificValue
+  Isovalue1 = -12.6968302894
+  Isovalue2 = -3.50879938022
+  Isovalue3 = 5.67923152895
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  2
+  DefinitionContourGroup = 2
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 2
+    FloodColoring = Group2
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  3
+  DefinitionContourGroup = 3
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 3
+    FloodColoring = Group3
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  4
+  DefinitionContourGroup = 4
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 4
+    FloodColoring = Group4
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  5
+  DefinitionContourGroup = 5
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 5
+    FloodColoring = Group5
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  6
+  DefinitionContourGroup = 6
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 6
+    FloodColoring = Group6
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  7
+  DefinitionContourGroup = 7
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 7
+    FloodColoring = Group7
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  8
+  DefinitionContourGroup = 8
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 8
+    FloodColoring = Group8
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!SliceAttributes  1
+  PrimaryPosition
+    {
+    X = 0
+    Y = 0
+    Z = 0
+    I = 1
+    J = 1
+    K = 1
+    }
+  StartPosition
+    {
+    X = 0.01397
+    Y = -0.0221621271264
+    Z = -0.00650026965691
+    }
+  EndPosition
+    {
+    X = 0.26543
+    Y = 0.0154925749803
+    Z = 0.0174094035164
+    }
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+  SliceConstraint
+    {
+    Include = No
+    Origin
+      {
+      X = 0
+      Y = 0
+      Z = 0
+      }
+    BoxDimension
+      {
+      X = 0
+      Y = 0
+      Z = 0
+      }
+    }
+$!SliceAttributes  2
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  3
+  SliceSurface = ZPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  4
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  5
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  6
+  SliceSurface = ZPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  7
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  8
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!StreamAttributes 
+  StreamTiming
+    {
+    MarkSize = 1
+    MarkSymbol
+      {
+      GeomShape = Sphere
+      }
+    }
+  RodRibbon
+    {
+    Effects
+      {
+      LightingEffect = Gouraud
+      }
+    }
+  MaxSteps = 10000
+$!GlobalThreeD 
+  AxisScaleFact
+    {
+    X = 1
+    Y = 1
+    Z = 1
+    }
+  RotateOrigin
+    {
+    X = 0.1397
+    Y = -0.003334776073042368
+    Z = 0.005454566929754841
+    }
+  LightSource
+    {
+    XYZDirection
+      {
+      X = -0.2
+      Y = -0.2
+      Z = 0.9591663046625438
+      }
+    Intensity = 0
+    BackgroundLight = 100
+    IncludeSpecular = Yes
+    SpecularIntensity = 40
+    SpecularShininess = 60
+    }
+  LineLiftFraction = 0
+  SymbolLiftFraction = 0
+  VectorLiftFraction = 0
+  NearPlaneFraction = 0.1
+$!ThreeDView 
+  PSIAngle = 180
+  ThetaAngle = 0
+  ViewerPosition
+    {
+    X = 0.142
+    Y = 0
+    Z = -3
+    }
+  ViewWidth = 0.325
+$!FieldLayers 
+  ShowMesh = No
+  ShowContour = Yes
+  ShowEdge = No
+$!StreamtraceLayers 
+  Show = No
+### Frame Number 7 ###
+$!CreateNewFrame 
+$!FrameLayout 
+  ShowBorder = No
+  ShowHeader = No
+  IsTransparent = Yes
+  HeaderColor = Yellow
+  XYPos
+    {
+    X = 8.9494
+    Y = 4.65
+    }
+  Width = 6.5
+  Height = 0.65
+$!ThreeDAxis 
+  AspectRatioLimit = 25
+  BoxAspectRatioLimit = 25
+$!FrameName  = 'PANEL (b)'
+$!GlobalTime 
+  SolutionTime = 0
+$!SketchAxis 
+  DepXToYRatio = 1
+$!SketchAxis 
+  XDetail
+    {
+    RangeMin = 0
+    RangeMax = 10.000999999999994117
+    GRSpacing = 2
+    }
+$!SketchAxis 
+  YDetail
+    {
+    RangeMin = 0
+    RangeMax = 1.000099999999999989
+    GRSpacing = 0.2
+    }
+$!AttachText 
+  AnchorPos
+    {
+    X = 50
+    Y = 50
+    }
+  TextShape
+    {
+    FontFamily = 'Times New Roman'
+    Height = 38
+    }
+  Box
+    {
+    Margin = 0
+    LineThickness = 0.001
+    }
+  Anchor = MidCenter
+  Text = '(b)'
+### Frame Number 8 ###
+$!CreateNewFrame 
+$!ReadDataSet  '|LFDSFN3|'
+  InitialPlotType = Cartesian3D
+  IncludeText = No
+  IncludeGeom = No
+  AssignStrandIDs = Yes
+  VarLoadMode = ByName
+  VarNameList = '|LFDSVL3|'
+$!RemoveVar |LFDSVL3|
+$!RemoveVar |LFDSFN3|
+$!FrameLayout 
+  ShowBorder = No
+  ShowHeader = No
+  IsTransparent = Yes
+  HeaderColor = Purple
+  XYPos
+    {
+    X = 15.599
+    Y = 0.25
+    }
+  Width = 6.5
+  Height = 2.5
+$!ThreeDAxis 
+  AspectRatioLimit = 25
+  BoxAspectRatioLimit = 25
+$!PlotType  = Cartesian3D
+$!FrameName  = '(d) - C4_combined V20 6000rpm suction_side'
+$!GlobalTime 
+  SolutionTime = 0
+$!ActiveFieldMaps  =  [1-6]
+$!GlobalRGB 
+  RangeMin = 0
+  RangeMax = 1
+$!GlobalContour  1
+  Var = 16
+  ColorMapName = 'Paper Rainbow'
+  DefNumLevels = 17
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorCutoff
+    {
+    RangeMin = -17.1017880945
+    RangeMax = 3.98809976991
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = -27.6467320268
+      CMax = 14.5330437021
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 1
+  RawData
+17
+-12
+-11
+-10
+-9
+-8
+-7
+-6
+-5
+-4
+-3
+-2
+-1
+0
+1
+2
+3
+4
+$!GlobalContour  2
+  Var = 4
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 2
+  RawData
+15
+-26626.2247738
+-23804.4486246
+-20982.6724755
+-18160.8963264
+-15339.1201772
+-12517.3440281
+-9695.56787897
+-6873.79172984
+-4052.01558071
+-1230.23943158
+1591.53671755
+4413.31286668
+7235.08901581
+10056.8651649
+12878.6413141
+$!GlobalContour  3
+  Var = 11
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 3
+  RawData
+15
+-0.874999124406
+-0.749999249491
+-0.624999374575
+-0.49999949966
+-0.374999624745
+-0.24999974983
+-0.124999874915
+0
+0.124999874915
+0.24999974983
+0.374999624745
+0.49999949966
+0.624999374575
+0.749999249491
+0.874999124406
+$!GlobalContour  4
+  Var = 12
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 4
+  RawData
+15
+-0.937499061863
+-0.874999124406
+-0.812499186948
+-0.749999249491
+-0.687499312033
+-0.624999374575
+-0.562499437118
+-0.49999949966
+-0.437499562203
+-0.374999624745
+-0.312499687288
+-0.24999974983
+-0.187499812373
+-0.124999874915
+-0.0624999374575
+$!GlobalContour  5
+  Var = 13
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 5
+  RawData
+15
+-0.874999993015
+-0.749999993485
+-0.624999993955
+-0.499999994425
+-0.374999994895
+-0.249999995365
+-0.124999995835
+0
+0.125000003224
+0.250000002754
+0.375000002284
+0.500000001814
+0.625000001344
+0.750000000874
+0.875000000404
+$!GlobalContour  6
+  Var = 14
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 6
+  RawData
+15
+-184.806610488
+-126.893789078
+-68.9809676666
+-11.0681462557
+46.8446751551
+104.757496566
+162.670317977
+220.583139388
+278.495960799
+336.40878221
+394.321603621
+452.234425031
+510.147246442
+568.060067853
+625.972889264
+$!GlobalContour  7
+  Var = 15
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 7
+  RawData
+15
+-184.806610488
+-126.893789078
+-68.9809676666
+-11.0681462557
+46.8446751551
+104.757496566
+162.670317977
+220.583139388
+278.495960799
+336.40878221
+394.321603621
+452.234425031
+510.147246442
+568.060067853
+625.972889264
+$!GlobalContour  8
+  Var = 16
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 8
+  RawData
+15
+-25.0104960437
+-22.3742600607
+-19.7380240776
+-17.1017880945
+-14.4655521115
+-11.8293161284
+-9.19308014538
+-6.55684416232
+-3.92060817926
+-1.2843721962
+1.35186378685
+3.98809976991
+6.62433575297
+9.26057173603
+11.8968077191
+$!GlobalScatter 
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  RefScatSymbol
+    {
+    Color = Red
+    FillColor = Red
+    }
+$!FieldMap  [1-6]
+  Mesh
+    {
+    Show = No
+    Color = Black
+    }
+  Contour
+    {
+    ContourType = Flood
+    Color = Black
+    }
+  Vector
+    {
+    Color = Black
+    }
+  Scatter
+    {
+    Color = Black
+    }
+  Shade
+    {
+    Color = Custom2
+    }
+  EdgeLayer
+    {
+    Show = No
+    Color = Black
+    LineThickness = 0.1
+    }
+  Points
+    {
+    PointsToPlot = SurfaceNodes
+    }
+  Surfaces
+    {
+    SurfacesToPlot = KPlanes
+    IRange
+      {
+      Max = 1
+      }
+    }
+  VolumeMode
+    {
+    VolumeObjectsToPlot
+      {
+      ShowIsosurfaces = No
+      ShowSlices = No
+      ShowStreamtraces = No
+      }
+    }
+  Effects
+    {
+    LightingEffect = Gouraud
+    UseTranslucency = No
+    }
+$!ThreeDAxis 
+  XDetail
+    {
+    VarNum = 1
+    }
+  YDetail
+    {
+    VarNum = 2
+    }
+  ZDetail
+    {
+    VarNum = 3
+    }
+$!View Fit
+$!ThreeDAxis 
+  AxisMode = XYZDependent
+  XYDepXToYRatio = 1
+  DepXToYRatio = 1
+  DepXToZRatio = 1
+  FrameAxis
+    {
+    Show = No
+    Size = 15.43
+    LineThickness = 0.35
+    XYPos
+      {
+      X = 91
+      Y = 80
+      }
+    }
+$!ThreeDAxis 
+  XDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.013970000000000660709
+    RangeMax = 0.29337000000001384192
+    GRSpacing = 0.1
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 1
+      }
+    }
+$!ThreeDAxis 
+  YDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.029986983322718298306
+    RangeMax = 0.022315816398048457514
+    GRSpacing = 0.02
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 4
+      }
+    }
+$!ThreeDAxis 
+  ZDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.010276943559406309658
+    RangeMax = 0.019877009898357899526
+    GRSpacing = 0.01
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 2
+      }
+    }
+$!IsoSurfaceAttributes  1
+  IsoSurfaceSelection = OneSpecificValue
+  Isovalue1 = -17.1017880945
+  Isovalue2 = -6.55684416232
+  Isovalue3 = 3.98809976991
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  2
+  DefinitionContourGroup = 2
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 2
+    FloodColoring = Group2
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  3
+  DefinitionContourGroup = 3
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 3
+    FloodColoring = Group3
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  4
+  DefinitionContourGroup = 4
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 4
+    FloodColoring = Group4
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  5
+  DefinitionContourGroup = 5
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 5
+    FloodColoring = Group5
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  6
+  DefinitionContourGroup = 6
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 6
+    FloodColoring = Group6
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  7
+  DefinitionContourGroup = 7
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 7
+    FloodColoring = Group7
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  8
+  DefinitionContourGroup = 8
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 8
+    FloodColoring = Group8
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!SliceAttributes  1
+  PrimaryPosition
+    {
+    X = 0
+    Y = 0
+    Z = 0
+    I = 1
+    J = 1
+    K = 1
+    }
+  StartPosition
+    {
+    X = 0.01397
+    Y = -0.0252321833481
+    Z = -0.00753567506325
+    }
+  EndPosition
+    {
+    X = 0.26543
+    Y = 0.0175610164234
+    Z = 0.0171357414022
+    }
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+  SliceConstraint
+    {
+    Include = No
+    Origin
+      {
+      X = 0
+      Y = 0
+      Z = 0
+      }
+    BoxDimension
+      {
+      X = 0
+      Y = 0
+      Z = 0
+      }
+    }
+$!SliceAttributes  2
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  3
+  SliceSurface = ZPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  4
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  5
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  6
+  SliceSurface = ZPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  7
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  8
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!StreamAttributes 
+  StreamTiming
+    {
+    MarkSize = 1
+    MarkSymbol
+      {
+      GeomShape = Sphere
+      }
+    }
+  RodRibbon
+    {
+    Effects
+      {
+      LightingEffect = Gouraud
+      }
+    }
+  MaxSteps = 10000
+$!GlobalThreeD 
+  AxisScaleFact
+    {
+    X = 1
+    Y = 1
+    Z = 1
+    }
+  RotateOrigin
+    {
+    X = 0.1397000000000066
+    Y = -0.00383558346233492
+    Z = 0.004800033169475795
+    }
+  LightSource
+    {
+    XYZDirection
+      {
+      X = -0.2
+      Y = -0.2
+      Z = 0.9591663046625438
+      }
+    Intensity = 0
+    BackgroundLight = 100
+    IncludeSpecular = Yes
+    SpecularIntensity = 40
+    SpecularShininess = 60
+    }
+  LineLiftFraction = 0
+  SymbolLiftFraction = 0
+  VectorLiftFraction = 0
+  NearPlaneFraction = 0.1
+$!ThreeDView 
+  PSIAngle = 0
+  ThetaAngle = 0
+  ViewerPosition
+    {
+    X = 0.142
+    Y = 0
+    Z = 3
+    }
+  ViewWidth = 0.325
+$!FieldLayers 
+  ShowMesh = No
+  ShowContour = Yes
+  ShowEdge = No
+$!StreamtraceLayers 
+  Show = No
+### Frame Number 9 ###
+$!CreateNewFrame 
+$!FrameLayout 
+  ShowBorder = No
+  ShowHeader = No
+  IsTransparent = Yes
+  HeaderColor = Purple
+  XYPos
+    {
+    X = 15.599
+    Y = 2.05
+    }
+  Width = 6.5
+  Height = 2.5
+$!ThreeDAxis 
+  AspectRatioLimit = 25
+  BoxAspectRatioLimit = 25
+$!PlotType  = Cartesian3D
+$!FrameName  = '(d) - C4_combined V20 6000rpm pressure_side'
+$!GlobalTime 
+  SolutionTime = 0
+$!ActiveFieldMaps  =  [1-6]
+$!GlobalRGB 
+  RangeMin = 0
+  RangeMax = 1
+$!GlobalContour  1
+  Var = 16
+  ColorMapName = 'Paper Rainbow'
+  DefNumLevels = 17
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorCutoff
+    {
+    RangeMin = -17.1017880945
+    RangeMax = 3.98809976991
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = -27.6467320268
+      CMax = 14.5330437021
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 1
+  RawData
+17
+-12
+-11
+-10
+-9
+-8
+-7
+-6
+-5
+-4
+-3
+-2
+-1
+0
+1
+2
+3
+4
+$!GlobalContour  2
+  Var = 4
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 2
+  RawData
+15
+-26626.2247738
+-23804.4486246
+-20982.6724755
+-18160.8963264
+-15339.1201772
+-12517.3440281
+-9695.56787897
+-6873.79172984
+-4052.01558071
+-1230.23943158
+1591.53671755
+4413.31286668
+7235.08901581
+10056.8651649
+12878.6413141
+$!GlobalContour  3
+  Var = 11
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 3
+  RawData
+15
+-0.874999124406
+-0.749999249491
+-0.624999374575
+-0.49999949966
+-0.374999624745
+-0.24999974983
+-0.124999874915
+0
+0.124999874915
+0.24999974983
+0.374999624745
+0.49999949966
+0.624999374575
+0.749999249491
+0.874999124406
+$!GlobalContour  4
+  Var = 12
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 4
+  RawData
+15
+-0.937499061863
+-0.874999124406
+-0.812499186948
+-0.749999249491
+-0.687499312033
+-0.624999374575
+-0.562499437118
+-0.49999949966
+-0.437499562203
+-0.374999624745
+-0.312499687288
+-0.24999974983
+-0.187499812373
+-0.124999874915
+-0.0624999374575
+$!GlobalContour  5
+  Var = 13
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 5
+  RawData
+15
+-0.874999993015
+-0.749999993485
+-0.624999993955
+-0.499999994425
+-0.374999994895
+-0.249999995365
+-0.124999995835
+0
+0.125000003224
+0.250000002754
+0.375000002284
+0.500000001814
+0.625000001344
+0.750000000874
+0.875000000404
+$!GlobalContour  6
+  Var = 14
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 6
+  RawData
+15
+-184.806610488
+-126.893789078
+-68.9809676666
+-11.0681462557
+46.8446751551
+104.757496566
+162.670317977
+220.583139388
+278.495960799
+336.40878221
+394.321603621
+452.234425031
+510.147246442
+568.060067853
+625.972889264
+$!GlobalContour  7
+  Var = 15
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 7
+  RawData
+15
+-184.806610488
+-126.893789078
+-68.9809676666
+-11.0681462557
+46.8446751551
+104.757496566
+162.670317977
+220.583139388
+278.495960799
+336.40878221
+394.321603621
+452.234425031
+510.147246442
+568.060067853
+625.972889264
+$!GlobalContour  8
+  Var = 16
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 8
+  RawData
+15
+-25.0104960437
+-22.3742600607
+-19.7380240776
+-17.1017880945
+-14.4655521115
+-11.8293161284
+-9.19308014538
+-6.55684416232
+-3.92060817926
+-1.2843721962
+1.35186378685
+3.98809976991
+6.62433575297
+9.26057173603
+11.8968077191
+$!GlobalScatter 
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  RefScatSymbol
+    {
+    Color = Red
+    FillColor = Red
+    }
+$!FieldMap  [1-6]
+  Mesh
+    {
+    Show = No
+    Color = Black
+    }
+  Contour
+    {
+    ContourType = Flood
+    Color = Black
+    }
+  Vector
+    {
+    Color = Black
+    }
+  Scatter
+    {
+    Color = Black
+    }
+  Shade
+    {
+    Color = Custom2
+    }
+  EdgeLayer
+    {
+    Show = No
+    Color = Black
+    LineThickness = 0.1
+    }
+  Points
+    {
+    PointsToPlot = SurfaceNodes
+    }
+  Surfaces
+    {
+    SurfacesToPlot = KPlanes
+    IRange
+      {
+      Max = 1
+      }
+    }
+  VolumeMode
+    {
+    VolumeObjectsToPlot
+      {
+      ShowIsosurfaces = No
+      ShowSlices = No
+      ShowStreamtraces = No
+      }
+    }
+  Effects
+    {
+    LightingEffect = Gouraud
+    UseTranslucency = No
+    }
+$!ThreeDAxis 
+  XDetail
+    {
+    VarNum = 1
+    }
+  YDetail
+    {
+    VarNum = 2
+    }
+  ZDetail
+    {
+    VarNum = 3
+    }
+$!View Fit
+$!ThreeDAxis 
+  AxisMode = XYZDependent
+  XYDepXToYRatio = 1
+  DepXToYRatio = 1
+  DepXToZRatio = 1
+  FrameAxis
+    {
+    Show = No
+    Size = 15.43
+    LineThickness = 0.35
+    XYPos
+      {
+      X = 91
+      Y = 80
+      }
+    }
+$!ThreeDAxis 
+  XDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.013970000000000660709
+    RangeMax = 0.29337000000001384192
+    GRSpacing = 0.05
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 2
+      }
+    }
+$!ThreeDAxis 
+  YDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.029986983322718298306
+    RangeMax = 0.022315816398048457514
+    GRSpacing = 0.02
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 3
+      }
+    }
+$!ThreeDAxis 
+  ZDetail
+    {
+    ShowAxis = No
+    RangeMin = -0.010276943559406309658
+    RangeMax = 0.019877009898357899526
+    GRSpacing = 0.01
+    TickLabel
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        IsBold = Yes
+        SizeUnits = Point
+        Height = 22
+        }
+      }
+    Title
+      {
+      TextShape
+        {
+        FontFamily = 'Times New Roman'
+        SizeUnits = Point
+        Height = 28
+        }
+      }
+    AxisLine
+      {
+      Edge = 3
+      }
+    }
+$!IsoSurfaceAttributes  1
+  IsoSurfaceSelection = OneSpecificValue
+  Isovalue1 = -17.1017880945
+  Isovalue2 = -6.55684416232
+  Isovalue3 = 3.98809976991
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  2
+  DefinitionContourGroup = 2
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 2
+    FloodColoring = Group2
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  3
+  DefinitionContourGroup = 3
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 3
+    FloodColoring = Group3
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  4
+  DefinitionContourGroup = 4
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 4
+    FloodColoring = Group4
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  5
+  DefinitionContourGroup = 5
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 5
+    FloodColoring = Group5
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  6
+  DefinitionContourGroup = 6
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 6
+    FloodColoring = Group6
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  7
+  DefinitionContourGroup = 7
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 7
+    FloodColoring = Group7
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  8
+  DefinitionContourGroup = 8
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 8
+    FloodColoring = Group8
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!SliceAttributes  1
+  PrimaryPosition
+    {
+    X = 0
+    Y = 0
+    Z = 0
+    I = 1
+    J = 1
+    K = 1
+    }
+  StartPosition
+    {
+    X = 0.01397
+    Y = -0.0252321833481
+    Z = -0.00753567506325
+    }
+  EndPosition
+    {
+    X = 0.26543
+    Y = 0.0175610164234
+    Z = 0.0171357414022
+    }
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+  SliceConstraint
+    {
+    Include = No
+    Origin
+      {
+      X = 0
+      Y = 0
+      Z = 0
+      }
+    BoxDimension
+      {
+      X = 0
+      Y = 0
+      Z = 0
+      }
+    }
+$!SliceAttributes  2
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  3
+  SliceSurface = ZPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  4
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  5
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  6
+  SliceSurface = ZPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  7
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  8
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!StreamAttributes 
+  StreamTiming
+    {
+    MarkSize = 1
+    MarkSymbol
+      {
+      GeomShape = Sphere
+      }
+    }
+  RodRibbon
+    {
+    Effects
+      {
+      LightingEffect = Gouraud
+      }
+    }
+  MaxSteps = 10000
+$!GlobalThreeD 
+  AxisScaleFact
+    {
+    X = 1
+    Y = 1
+    Z = 1
+    }
+  RotateOrigin
+    {
+    X = 0.1397000000000066
+    Y = -0.00383558346233492
+    Z = 0.004800033169475795
+    }
+  LightSource
+    {
+    XYZDirection
+      {
+      X = -0.2
+      Y = -0.2
+      Z = 0.9591663046625438
+      }
+    Intensity = 0
+    BackgroundLight = 100
+    IncludeSpecular = Yes
+    SpecularIntensity = 40
+    SpecularShininess = 60
+    }
+  LineLiftFraction = 0
+  SymbolLiftFraction = 0
+  VectorLiftFraction = 0
+  NearPlaneFraction = 0.1
+$!ThreeDView 
+  PSIAngle = 180
+  ThetaAngle = 0
+  ViewerPosition
+    {
+    X = 0.142
+    Y = 0
+    Z = -3
+    }
+  ViewWidth = 0.325
+$!FieldLayers 
+  ShowMesh = No
+  ShowContour = Yes
+  ShowEdge = No
+$!StreamtraceLayers 
+  Show = No
+### Frame Number 10 ###
+$!CreateNewFrame 
+$!FrameLayout 
+  ShowBorder = No
+  ShowHeader = No
+  IsTransparent = Yes
+  HeaderColor = White
+  XYPos
+    {
+    X = 15.599
+    Y = 4.65
+    }
+  Width = 6.5
+  Height = 0.65
+$!ThreeDAxis 
+  AspectRatioLimit = 25
+  BoxAspectRatioLimit = 25
+$!FrameName  = 'PANEL (c)'
+$!GlobalTime 
+  SolutionTime = 0
+$!SketchAxis 
+  DepXToYRatio = 1
+$!SketchAxis 
+  XDetail
+    {
+    RangeMin = 0
+    RangeMax = 10.00099999999999234
+    GRSpacing = 2
+    }
+$!SketchAxis 
+  YDetail
+    {
+    RangeMin = 0
+    RangeMax = 1.0001000000000004331
+    GRSpacing = 0.2
+    }
+$!AttachText 
+  AnchorPos
+    {
+    X = 50
+    Y = 50
+    }
+  TextShape
+    {
+    FontFamily = 'Times New Roman'
+    Height = 38
+    }
+  Box
+    {
+    Margin = 0
+    LineThickness = 0.001
+    }
+  Anchor = MidCenter
+  Text = '(c)'
+### Frame Number 11 ###
+$!CreateNewFrame 
+$!AttachDataSet 
+  Frame = 3
+$!FrameLayout 
+  ShowBorder = No
+  ShowHeader = No
+  IsTransparent = Yes
+  HeaderColor = Green
+  XYPos
+    {
+    X = 22.399
+    Y = 0.1
+    }
+  Width = 3.2
+  Height = 4.9
+$!ThreeDAxis 
+  AspectRatioLimit = 25
+  BoxAspectRatioLimit = 25
+$!PlotType  = Cartesian2D
+$!FrameName  = 'COMMON PRESSURE COLORBAR - kPa'
+$!GlobalTime 
+  SolutionTime = 0
+$!ActiveFieldMaps  =  [1]
+$!GlobalRGB 
+  RangeMin = 0
+  RangeMax = 1
+$!GlobalContour  1
+  Var = 16
+  ColorMapName = 'Paper Rainbow'
+  DefNumLevels = 17
+  Labels
+    {
+    AutoLevelSkip = 4
+    }
+  Legend
+    {
+    Show = Yes
+    RowSpacing = 1.65
+    XYPos
+      {
+      X = 36
+      Y = 49
+      }
+    AnchorAlignment = MiddleCenter
+    OverlayBarGrid = No
+    Header
+      {
+      Show = No
+      }
+    NumberTextShape
+      {
+      FontFamily = 'Times New Roman'
+      IsBold = Yes
+      SizeUnits = Point
+      Height = 38
+      }
+    Box
+      {
+      BoxType = None
+      }
+    LabelIncrement = 135.9
+    }
+  ColorCutoff
+    {
+    RangeMin = -794.321485521
+    RangeMax = -114.800793514
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = -1134.08183152
+      CMax = 224.959552489
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 1
+  RawData
+17
+-12
+-11
+-10
+-9
+-8
+-7
+-6
+-5
+-4
+-3
+-2
+-1
+0
+1
+2
+3
+4
+$!GlobalContour  2
+  Var = 4
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    Show = Yes
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 2
+  RawData
+15
+-1049.14174502
+-964.201658522
+-879.261572022
+-794.321485521
+-709.38139902
+-624.441312519
+-539.501226018
+-454.561139517
+-369.621053017
+-284.680966516
+-199.740880015
+-114.800793514
+-29.8607070133
+55.0793794875
+140.019465988
+$!GlobalContour  3
+  Var = 11
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    Show = Yes
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 3
+  RawData
+15
+-0.874999124406
+-0.749999249491
+-0.624999374575
+-0.49999949966
+-0.374999624745
+-0.24999974983
+-0.124999874915
+0
+0.124999874915
+0.24999974983
+0.374999624745
+0.49999949966
+0.624999374575
+0.749999249491
+0.874999124406
+$!GlobalContour  4
+  Var = 12
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    Show = Yes
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 4
+  RawData
+15
+-0.937499061873
+-0.874999124415
+-0.812499186957
+-0.749999249499
+-0.687499312041
+-0.624999374582
+-0.562499437124
+-0.499999499666
+-0.437499562208
+-0.374999624749
+-0.312499687291
+-0.249999749833
+-0.187499812375
+-0.124999874916
+-0.0624999374582
+$!GlobalContour  5
+  Var = 13
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    Show = Yes
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 5
+  RawData
+15
+-0.874999989414
+-0.749999990283
+-0.624999991152
+-0.499999992022
+-0.374999992891
+-0.24999999376
+-0.12499999463
+0
+0.125000003632
+0.250000002762
+0.375000001893
+0.500000001023
+0.625000000154
+0.749999999285
+0.874999998415
+$!GlobalContour  6
+  Var = 14
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    Show = Yes
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 6
+  RawData
+15
+-15.0171586785
+-12.3867619947
+-9.75636531079
+-7.12596862691
+-4.49557194303
+-1.86517525916
+0.765221424722
+3.3956181086
+6.02601479248
+8.65641147636
+11.2868081602
+13.9172048441
+16.547601528
+19.1779982119
+21.8083948957
+$!GlobalContour  7
+  Var = 15
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    Show = Yes
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 7
+  RawData
+15
+-15.0171586785
+-12.3867619947
+-9.75636531079
+-7.12596862691
+-4.49557194303
+-1.86517525916
+0.765221424722
+3.3956181086
+6.02601479248
+8.65641147636
+11.2868081602
+13.9172048441
+16.547601528
+19.1779982119
+21.8083948957
+$!GlobalContour  8
+  Var = 16
+  ColorMapName = 'Sequential - Viridis'
+  Legend
+    {
+    Show = Yes
+    XYPos
+      {
+      X = 95
+      }
+    }
+  ColorMapFilter
+    {
+    ContinuousColor
+      {
+      CMin = 0
+      CMax = 1
+      }
+    }
+$!ContourLevels New
+  ContourGroup = 8
+  RawData
+15
+-0.831522257675
+-0.761092683927
+-0.690663110179
+-0.620233536431
+-0.549803962683
+-0.479374388934
+-0.408944815186
+-0.338515241438
+-0.26808566769
+-0.197656093942
+-0.127226520194
+-0.0567969464461
+0.013632627302
+0.0840622010501
+0.154491774798
+$!GlobalScatter 
+  Legend
+    {
+    XYPos
+      {
+      X = 95
+      }
+    }
+  RefScatSymbol
+    {
+    Color = Red
+    FillColor = Red
+    }
+$!FieldMap  [1-6]
+  Mesh
+    {
+    Color = Black
+    }
+  Contour
+    {
+    ContourType = Flood
+    Color = Black
+    UseLightingEffect = Yes
+    }
+  Vector
+    {
+    Color = Black
+    }
+  Scatter
+    {
+    Color = Black
+    }
+  Shade
+    {
+    Color = Custom2
+    }
+  EdgeLayer
+    {
+    Show = Yes
+    Color = Black
+    LineThickness = 0.1
+    }
+  Points
+    {
+    PointsToPlot = SurfaceNodes
+    }
+  Surfaces
+    {
+    SurfacesToPlot = KPlanes
+    IRange
+      {
+      Max = 1
+      }
+    }
+  VolumeMode
+    {
+    VolumeObjectsToPlot
+      {
+      ShowIsosurfaces = No
+      ShowSlices = No
+      ShowStreamtraces = No
+      }
+    }
+  Effects
+    {
+    LightingEffect = Gouraud
+    }
+$!TwoDAxis 
+  XDetail
+    {
+    VarNum = 1
+    }
+  YDetail
+    {
+    VarNum = 3
+    }
+$!View Fit
+$!TwoDAxis 
+  AxisMode = Independent
+  DepXToYRatio = 1
+$!TwoDAxis 
+  XDetail
+    {
+    ShowAxis = No
+    CoordScale = Linear
+    RangeMin = 0
+    RangeMax = 0.015001500000010001626
+    GRSpacing = 0.005
+    }
+$!TwoDAxis 
+  YDetail
+    {
+    ShowAxis = No
+    CoordScale = Linear
+    RangeMin = 1000000
+    RangeMax = 1000001
+    GRSpacing = 0.2
+    }
+$!IsoSurfaceAttributes  1
+  IsoSurfaceSelection = OneSpecificValue
+  Isovalue1 = -794.321485521
+  Isovalue2 = -454.561139517
+  Isovalue3 = -114.800793514
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  2
+  DefinitionContourGroup = 2
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 2
+    FloodColoring = Group2
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  3
+  DefinitionContourGroup = 3
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 3
+    FloodColoring = Group3
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  4
+  DefinitionContourGroup = 4
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 4
+    FloodColoring = Group4
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  5
+  DefinitionContourGroup = 5
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 5
+    FloodColoring = Group5
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  6
+  DefinitionContourGroup = 6
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 6
+    FloodColoring = Group6
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  7
+  DefinitionContourGroup = 7
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 7
+    FloodColoring = Group7
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!IsoSurfaceAttributes  8
+  DefinitionContourGroup = 8
+  IsoSurfaceSelection = OneSpecificValue
+  Contour
+    {
+    LineContourGroup = 8
+    FloodColoring = Group8
+    }
+  Effects
+    {
+    LightingEffect = Smooth
+    }
+$!SliceAttributes  1
+  PrimaryPosition
+    {
+    X = 0
+    Y = 0
+    Z = 0
+    I = 1
+    J = 1
+    K = 1
+    }
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+  SliceConstraint
+    {
+    Include = No
+    Origin
+      {
+      X = 0
+      Y = 0
+      Z = 0
+      }
+    BoxDimension
+      {
+      X = 0
+      Y = 0
+      Z = 0
+      }
+    }
+$!SliceAttributes  2
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  3
+  SliceSurface = ZPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  4
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  5
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  6
+  SliceSurface = ZPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  7
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!SliceAttributes  8
+  SliceSurface = YPlanes
+  EdgeLayer
+    {
+    Show = No
+    }
+  Effects
+    {
+    SurfaceTranslucency = 10
+    }
+$!StreamAttributes 
+  StreamTiming
+    {
+    MarkSize = 1
+    MarkSymbol
+      {
+      GeomShape = Sphere
+      }
+    }
+  RodRibbon
+    {
+    Effects
+      {
+      LightingEffect = Gouraud
+      }
+    }
+  MaxSteps = 10000
+$!FieldLayers 
+  ShowMesh = No
+  ShowContour = Yes
+  ShowEdge = No
+$!StreamtraceLayers 
+  Show = No
+$!AttachText 
+  AnchorPos
+    {
+    X = 44
+    Y = 96
+    }
+  TextShape
+    {
+    FontFamily = 'Times New Roman'
+    Height = 38
+    }
+  Box
+    {
+    Margin = 0
+    LineThickness = 0.001
+    }
+  Anchor = MidCenter
+  Text = 'p (kPa)'
+### Frame Number 12 ###
+$!CreateNewFrame 
+$!FrameLayout 
+  ShowBorder = No
+  ShowHeader = No
+  HeaderColor = Custom1
+  XYPos
+    {
+    X = 0
+    Y = 0
+    }
+  Width = 2.1994
+  Height = 5.55
+$!ThreeDAxis 
+  AspectRatioLimit = 25
+  BoxAspectRatioLimit = 25
+$!FrameName  = 'COMMON_XYZ_LEFT_GUTTER'
+$!GlobalTime 
+  SolutionTime = 0
+$!SketchAxis 
+  DepXToYRatio = 1
+$!SketchAxis 
+  XDetail
+    {
+    RangeMin = 0
+    RangeMax = 1.000099999999999989
+    GRSpacing = 0.2
+    }
+$!SketchAxis 
+  YDetail
+    {
+    RangeMin = 0
+    RangeMax = 2.523714893617020838
+    GRSpacing = 0.5
+    }
+$!AttachText 
+  AnchorPos
+    {
+    X = 84.1154182454095
+    Y = 73.87387387387388
+    }
+  TextShape
+    {
+    IsBold = No
+    Height = 34
+    }
+  Box
+    {
+    Margin = 0.2
+    LineThickness = 0.001
+    }
+  Anchor = MidCenter
+  Text = 'X'
+$!AttachText 
+  AnchorPos
+    {
+    X = 43.19440396385893
+    Y = 89.72972972972974
+    }
+  TextShape
+    {
+    IsBold = No
+    Height = 34
+    }
+  Box
+    {
+    Margin = 0.2
+    LineThickness = 0.001
+    }
+  Anchor = MidCenter
+  Text = 'Y'
+$!AttachText 
+  AnchorPos
+    {
+    X = 18.18711745846692
+    Y = 73.87387387387388
+    }
+  TextShape
+    {
+    IsBold = No
+    Height = 34
+    }
+  Box
+    {
+    Margin = 0.2
+    LineThickness = 0.001
+    }
+  Anchor = MidCenter
+  Text = 'Z'
+$!AttachText 
+  AnchorPos
+    {
+    X = 84.1154182454095
+    Y = 41.44144144144144
+    }
+  TextShape
+    {
+    IsBold = No
+    Height = 34
+    }
+  Box
+    {
+    Margin = 0.2
+    LineThickness = 0.001
+    }
+  Anchor = MidCenter
+  Text = 'X'
+$!AttachText 
+  AnchorPos
+    {
+    X = 43.19440396385893
+    Y = 25.58558558558558
+    }
+  TextShape
+    {
+    IsBold = No
+    Height = 34
+    }
+  Box
+    {
+    Margin = 0.2
+    LineThickness = 0.001
+    }
+  Anchor = MidCenter
+  Text = 'Y'
+$!AttachText 
+  AnchorPos
+    {
+    X = 18.18711745846692
+    Y = 41.44144144144144
+    }
+  TextShape
+    {
+    IsBold = No
+    Height = 34
+    }
+  Box
+    {
+    Margin = 0.2
+    LineThickness = 0.001
+    }
+  Anchor = MidCenter
+  Text = 'Z'
+$!AttachGeom 
+  PositionCoordSys = Frame
+  LineThickness = 0.34
+  ArrowheadStyle = Filled
+  ArrowheadAttachment = AtEnd
+  ArrowheadSize = 3
+  RawData
+1
+2
+49.1052180529 73.8738715649 
+65.9282982349 73.8738715649 
+$!AttachGeom 
+  PositionCoordSys = Frame
+  LineThickness = 0.34
+  ArrowheadStyle = Filled
+  ArrowheadAttachment = AtEnd
+  ArrowheadSize = 3
+  RawData
+1
+2
+43.1944042444 76.2162148952 
+43.1944042444 82.8828811646 
+$!AttachGeom 
+  GeomType = Circle
+  PositionCoordSys = Frame
+  AnchorPos
+    {
+    X = 43.19440396385893
+    Y = 73.87387387387388
+    }
+  LineThickness = 0.34
+  RawData
+5.91081306338 
+$!AttachGeom 
+  GeomType = Circle
+  PositionCoordSys = Frame
+  AnchorPos
+    {
+    X = 43.19440396385893
+    Y = 73.87387387387388
+    }
+  IsFilled = Yes
+  FillColor = Black
+  LineThickness = 0.34
+  RawData
+1.3640338555 
+$!AttachGeom 
+  PositionCoordSys = Frame
+  LineThickness = 0.34
+  ArrowheadStyle = Filled
+  ArrowheadAttachment = AtEnd
+  ArrowheadSize = 3
+  RawData
+1
+2
+49.1052180529 41.4414405823 
+65.9282982349 41.4414405823 
+$!AttachGeom 
+  PositionCoordSys = Frame
+  LineThickness = 0.34
+  ArrowheadStyle = Filled
+  ArrowheadAttachment = AtEnd
+  ArrowheadSize = 3
+  RawData
+1
+2
+43.1944042444 39.0991002321 
+43.1944042444 32.4324309826 
+$!AttachGeom 
+  GeomType = Circle
+  PositionCoordSys = Frame
+  AnchorPos
+    {
+    X = 43.19440396385893
+    Y = 41.44144144144144
+    }
+  LineThickness = 0.34
+  RawData
+5.91081306338 
+$!AttachGeom 
+  PositionCoordSys = Frame
+  LineThickness = 0.34
+  RawData
+1
+2
+39.4114822149 42.9405391216 
+46.9773232937 39.9423420429 
+$!AttachGeom 
+  PositionCoordSys = Frame
+  LineThickness = 0.34
+  RawData
+1
+2
+39.4114822149 39.9423420429 
+46.9773232937 42.9405391216 
+$!FrameControl ActivateByNumber
+  Frame = 12
+$!SetStyleBase Config

@@ -1,0 +1,414 @@
+{
+  "primary": {
+    "reference_name": "farther",
+    "endpoint_policy": "hold",
+    "sector_multiplier": 2,
+    "hub_excluded": true
+  },
+  "all_source_sha256": {
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261118_V20_CFD_BEMT_lift_drag_torque\\CFD\\local_inflow\\clipped_upstream_reference.csv": "5605b406bd658f94262605a3d8acf057eb5a17a05ca7cb34a39ee4244cf0b5f9",
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261118_V20_CFD_BEMT_lift_drag_torque\\CFD\\local_inflow\\clipped_upstream_reference.json": "492c27483e78fa5a635f72abb4a3f19ff8806a5ccc57aec4b9a1675501c28c4e",
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261029_V20_QPROP_CFD_3D_analysis\\spanwise_force_torque_V20.csv": "c5f306275892381892d55942d661a4207278697891fdff8e71f79c23b9d5c6c9",
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261118_V20_CFD_BEMT_lift_drag_torque\\source_data\\surface_elements\\C1_native_surface_force_elements.npz": "f7aed0c5459848d3738a9aff8181076a42b2c9c29c8968261ae178659bed34f2",
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261118_V20_CFD_BEMT_lift_drag_torque\\source_data\\surface_elements\\C1_surface_force_validation.json": "560b4c8fee6c55c816980e4a707f7372d3f7cd9fdc94183b7dfe89ed0022d128",
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261118_V20_CFD_BEMT_lift_drag_torque\\source_data\\surface_elements\\C2_native_surface_force_elements.npz": "90e6fd20dd5b6ae9982ccd64356b2bcf562fde1c5e20d425e134068432dbc7a0",
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261118_V20_CFD_BEMT_lift_drag_torque\\source_data\\surface_elements\\C2_surface_force_validation.json": "b9b50d38147a194175ef09d49543d84849f27d5f9e62e63532e722315ccc793d"
+  },
+  "all_inputs_unchanged": true,
+  "new_solver_runs": 0,
+  "new_native_CFD_loads": 0,
+  "inplane_definition": {
+    "ea": "+Z thrust direction",
+    "et": "-e_theta resisting rotation",
+    "Wa": "-Uext_z",
+    "Wt": "Omega*r_native_piece-Uext_theta",
+    "eD": "(Wt*et-Wa*ea)/hypot(Wa,Wt)",
+    "eL": "(Wa*et+Wt*ea)/hypot(Wa,Wt)",
+    "identities": [
+      "Q=Q_L+Q_D",
+      "T=T_L+T_D"
+    ]
+  },
+  "full3D_definition": {
+    "eD3": "normalized(Ur*er+Wt*et-Wa*ea)",
+    "eL3": "eL",
+    "eC3": "normalized(er-dot(er,eD3)*eD3)",
+    "identities": [
+      "Q=Q_L3+Q_D3+Q_cross3",
+      "T=T_L3+T_D3+T_cross3"
+    ]
+  },
+  "reference_components_interpolated": [
+    "Wa",
+    "absolute_Utheta",
+    "Ur"
+  ],
+  "target_radius": "Exact clipped wall-piece centroid cylindrical radius",
+  "endpoint_policy": "Hold nearest .1/.9 absolute cylindrical components; linear component continuation is a sensitivity only",
+  "crossing_native_triangles": "Pressure and viscous forces allocated by exact native clipped polygon area fractions; reference axes evaluated at clipped polygon centroid",
+  "global_from_bins": true,
+  "all_10_bins_checked_against_verified_native_force_targets": true,
+  "max_face_identity_errors": {
+    "face_Q2_max_abs_Nm": 1.0842021724855044e-19,
+    "face_T2_max_abs_N": 4.336808689942018e-19,
+    "face_Q3_max_abs_Nm": 8.131516293641283e-20,
+    "face_T3_max_abs_N": 4.336808689942018e-19
+  },
+  "native_force_target_checks": [
+    {
+      "case": "C1",
+      "component": "pressure",
+      "reference_name": "farther",
+      "endpoint_policy": "hold",
+      "global_Q_target_error_Nm": 6.661338147750939e-15,
+      "global_T_target_error_N": 1.4210854715202004e-13,
+      "max_bin_Q_target_error_Nm": 6.2727600891321345e-15,
+      "max_bin_T_target_error_N": 1.474376176702208e-13
+    },
+    {
+      "case": "C1",
+      "component": "viscous",
+      "reference_name": "farther",
+      "endpoint_policy": "hold",
+      "global_Q_target_error_Nm": 6.661338147750939e-16,
+      "global_T_target_error_N": 1.942890293094024e-16,
+      "max_bin_Q_target_error_Nm": 4.2327252813834093e-16,
+      "max_bin_T_target_error_N": 1.6306400674181987e-16
+    },
+    {
+      "case": "C2",
+      "component": "pressure",
+      "reference_name": "farther",
+      "endpoint_policy": "hold",
+      "global_Q_target_error_Nm": 2.220446049250313e-15,
+      "global_T_target_error_N": 9.947598300641403e-14,
+      "max_bin_Q_target_error_Nm": 3.6637359812630166e-15,
+      "max_bin_T_target_error_N": 6.217248937900877e-14
+    },
+    {
+      "case": "C2",
+      "component": "viscous",
+      "reference_name": "farther",
+      "endpoint_policy": "hold",
+      "global_Q_target_error_Nm": 4.718447854656915e-16,
+      "global_T_target_error_N": 4.163336342344337e-16,
+      "max_bin_Q_target_error_Nm": 4.822531263215524e-16,
+      "max_bin_T_target_error_N": 1.97758476261356e-16
+    },
+    {
+      "case": "C1",
+      "component": "pressure",
+      "reference_name": "far",
+      "endpoint_policy": "hold",
+      "global_Q_target_error_Nm": 6.661338147750939e-15,
+      "global_T_target_error_N": 1.4210854715202004e-13,
+      "max_bin_Q_target_error_Nm": 6.2727600891321345e-15,
+      "max_bin_T_target_error_N": 1.474376176702208e-13
+    },
+    {
+      "case": "C1",
+      "component": "viscous",
+      "reference_name": "far",
+      "endpoint_policy": "hold",
+      "global_Q_target_error_Nm": 6.661338147750939e-16,
+      "global_T_target_error_N": 1.942890293094024e-16,
+      "max_bin_Q_target_error_Nm": 4.2327252813834093e-16,
+      "max_bin_T_target_error_N": 1.6306400674181987e-16
+    },
+    {
+      "case": "C2",
+      "component": "pressure",
+      "reference_name": "far",
+      "endpoint_policy": "hold",
+      "global_Q_target_error_Nm": 2.220446049250313e-15,
+      "global_T_target_error_N": 9.947598300641403e-14,
+      "max_bin_Q_target_error_Nm": 3.6637359812630166e-15,
+      "max_bin_T_target_error_N": 6.217248937900877e-14
+    },
+    {
+      "case": "C2",
+      "component": "viscous",
+      "reference_name": "far",
+      "endpoint_policy": "hold",
+      "global_Q_target_error_Nm": 4.718447854656915e-16,
+      "global_T_target_error_N": 4.163336342344337e-16,
+      "max_bin_Q_target_error_Nm": 4.822531263215524e-16,
+      "max_bin_T_target_error_N": 1.97758476261356e-16
+    },
+    {
+      "case": "C1",
+      "component": "pressure",
+      "reference_name": "wide",
+      "endpoint_policy": "hold",
+      "global_Q_target_error_Nm": 6.661338147750939e-15,
+      "global_T_target_error_N": 1.4210854715202004e-13,
+      "max_bin_Q_target_error_Nm": 6.2727600891321345e-15,
+      "max_bin_T_target_error_N": 1.474376176702208e-13
+    },
+    {
+      "case": "C1",
+      "component": "viscous",
+      "reference_name": "wide",
+      "endpoint_policy": "hold",
+      "global_Q_target_error_Nm": 6.661338147750939e-16,
+      "global_T_target_error_N": 1.942890293094024e-16,
+      "max_bin_Q_target_error_Nm": 4.2327252813834093e-16,
+      "max_bin_T_target_error_N": 1.6306400674181987e-16
+    },
+    {
+      "case": "C2",
+      "component": "pressure",
+      "reference_name": "wide",
+      "endpoint_policy": "hold",
+      "global_Q_target_error_Nm": 2.220446049250313e-15,
+      "global_T_target_error_N": 9.947598300641403e-14,
+      "max_bin_Q_target_error_Nm": 3.6637359812630166e-15,
+      "max_bin_T_target_error_N": 6.217248937900877e-14
+    },
+    {
+      "case": "C2",
+      "component": "viscous",
+      "reference_name": "wide",
+      "endpoint_policy": "hold",
+      "global_Q_target_error_Nm": 4.718447854656915e-16,
+      "global_T_target_error_N": 4.163336342344337e-16,
+      "max_bin_Q_target_error_Nm": 4.822531263215524e-16,
+      "max_bin_T_target_error_N": 1.97758476261356e-16
+    },
+    {
+      "case": "C1",
+      "component": "pressure",
+      "reference_name": "farther_halfheight",
+      "endpoint_policy": "hold",
+      "global_Q_target_error_Nm": 6.661338147750939e-15,
+      "global_T_target_error_N": 1.4210854715202004e-13,
+      "max_bin_Q_target_error_Nm": 6.2727600891321345e-15,
+      "max_bin_T_target_error_N": 1.474376176702208e-13
+    },
+    {
+      "case": "C1",
+      "component": "viscous",
+      "reference_name": "farther_halfheight",
+      "endpoint_policy": "hold",
+      "global_Q_target_error_Nm": 6.661338147750939e-16,
+      "global_T_target_error_N": 1.942890293094024e-16,
+      "max_bin_Q_target_error_Nm": 4.2327252813834093e-16,
+      "max_bin_T_target_error_N": 1.6306400674181987e-16
+    },
+    {
+      "case": "C2",
+      "component": "pressure",
+      "reference_name": "farther_halfheight",
+      "endpoint_policy": "hold",
+      "global_Q_target_error_Nm": 2.220446049250313e-15,
+      "global_T_target_error_N": 9.947598300641403e-14,
+      "max_bin_Q_target_error_Nm": 3.6637359812630166e-15,
+      "max_bin_T_target_error_N": 6.217248937900877e-14
+    },
+    {
+      "case": "C2",
+      "component": "viscous",
+      "reference_name": "farther_halfheight",
+      "endpoint_policy": "hold",
+      "global_Q_target_error_Nm": 4.718447854656915e-16,
+      "global_T_target_error_N": 4.163336342344337e-16,
+      "max_bin_Q_target_error_Nm": 4.822531263215524e-16,
+      "max_bin_T_target_error_N": 1.97758476261356e-16
+    },
+    {
+      "case": "C1",
+      "component": "pressure",
+      "reference_name": "farther",
+      "endpoint_policy": "linear",
+      "global_Q_target_error_Nm": 6.661338147750939e-15,
+      "global_T_target_error_N": 1.4210854715202004e-13,
+      "max_bin_Q_target_error_Nm": 6.2727600891321345e-15,
+      "max_bin_T_target_error_N": 1.474376176702208e-13
+    },
+    {
+      "case": "C1",
+      "component": "viscous",
+      "reference_name": "farther",
+      "endpoint_policy": "linear",
+      "global_Q_target_error_Nm": 6.661338147750939e-16,
+      "global_T_target_error_N": 1.942890293094024e-16,
+      "max_bin_Q_target_error_Nm": 4.2327252813834093e-16,
+      "max_bin_T_target_error_N": 1.6306400674181987e-16
+    },
+    {
+      "case": "C2",
+      "component": "pressure",
+      "reference_name": "farther",
+      "endpoint_policy": "linear",
+      "global_Q_target_error_Nm": 2.220446049250313e-15,
+      "global_T_target_error_N": 9.947598300641403e-14,
+      "max_bin_Q_target_error_Nm": 3.6637359812630166e-15,
+      "max_bin_T_target_error_N": 6.217248937900877e-14
+    },
+    {
+      "case": "C2",
+      "component": "viscous",
+      "reference_name": "farther",
+      "endpoint_policy": "linear",
+      "global_Q_target_error_Nm": 4.718447854656915e-16,
+      "global_T_target_error_N": 4.163336342344337e-16,
+      "max_bin_Q_target_error_Nm": 4.822531263215524e-16,
+      "max_bin_T_target_error_N": 1.97758476261356e-16
+    },
+    {
+      "case": "C1",
+      "component": "pressure",
+      "reference_name": "far",
+      "endpoint_policy": "linear",
+      "global_Q_target_error_Nm": 6.661338147750939e-15,
+      "global_T_target_error_N": 1.4210854715202004e-13,
+      "max_bin_Q_target_error_Nm": 6.2727600891321345e-15,
+      "max_bin_T_target_error_N": 1.474376176702208e-13
+    },
+    {
+      "case": "C1",
+      "component": "viscous",
+      "reference_name": "far",
+      "endpoint_policy": "linear",
+      "global_Q_target_error_Nm": 6.661338147750939e-16,
+      "global_T_target_error_N": 1.942890293094024e-16,
+      "max_bin_Q_target_error_Nm": 4.2327252813834093e-16,
+      "max_bin_T_target_error_N": 1.6306400674181987e-16
+    },
+    {
+      "case": "C2",
+      "component": "pressure",
+      "reference_name": "far",
+      "endpoint_policy": "linear",
+      "global_Q_target_error_Nm": 2.220446049250313e-15,
+      "global_T_target_error_N": 9.947598300641403e-14,
+      "max_bin_Q_target_error_Nm": 3.6637359812630166e-15,
+      "max_bin_T_target_error_N": 6.217248937900877e-14
+    },
+    {
+      "case": "C2",
+      "component": "viscous",
+      "reference_name": "far",
+      "endpoint_policy": "linear",
+      "global_Q_target_error_Nm": 4.718447854656915e-16,
+      "global_T_target_error_N": 4.163336342344337e-16,
+      "max_bin_Q_target_error_Nm": 4.822531263215524e-16,
+      "max_bin_T_target_error_N": 1.97758476261356e-16
+    },
+    {
+      "case": "C1",
+      "component": "pressure",
+      "reference_name": "wide",
+      "endpoint_policy": "linear",
+      "global_Q_target_error_Nm": 6.661338147750939e-15,
+      "global_T_target_error_N": 1.4210854715202004e-13,
+      "max_bin_Q_target_error_Nm": 6.2727600891321345e-15,
+      "max_bin_T_target_error_N": 1.474376176702208e-13
+    },
+    {
+      "case": "C1",
+      "component": "viscous",
+      "reference_name": "wide",
+      "endpoint_policy": "linear",
+      "global_Q_target_error_Nm": 6.661338147750939e-16,
+      "global_T_target_error_N": 1.942890293094024e-16,
+      "max_bin_Q_target_error_Nm": 4.2327252813834093e-16,
+      "max_bin_T_target_error_N": 1.6306400674181987e-16
+    },
+    {
+      "case": "C2",
+      "component": "pressure",
+      "reference_name": "wide",
+      "endpoint_policy": "linear",
+      "global_Q_target_error_Nm": 2.220446049250313e-15,
+      "global_T_target_error_N": 9.947598300641403e-14,
+      "max_bin_Q_target_error_Nm": 3.6637359812630166e-15,
+      "max_bin_T_target_error_N": 6.217248937900877e-14
+    },
+    {
+      "case": "C2",
+      "component": "viscous",
+      "reference_name": "wide",
+      "endpoint_policy": "linear",
+      "global_Q_target_error_Nm": 4.718447854656915e-16,
+      "global_T_target_error_N": 4.163336342344337e-16,
+      "max_bin_Q_target_error_Nm": 4.822531263215524e-16,
+      "max_bin_T_target_error_N": 1.97758476261356e-16
+    },
+    {
+      "case": "C1",
+      "component": "pressure",
+      "reference_name": "farther_halfheight",
+      "endpoint_policy": "linear",
+      "global_Q_target_error_Nm": 6.661338147750939e-15,
+      "global_T_target_error_N": 1.4210854715202004e-13,
+      "max_bin_Q_target_error_Nm": 6.2727600891321345e-15,
+      "max_bin_T_target_error_N": 1.474376176702208e-13
+    },
+    {
+      "case": "C1",
+      "component": "viscous",
+      "reference_name": "farther_halfheight",
+      "endpoint_policy": "linear",
+      "global_Q_target_error_Nm": 6.661338147750939e-16,
+      "global_T_target_error_N": 1.942890293094024e-16,
+      "max_bin_Q_target_error_Nm": 4.2327252813834093e-16,
+      "max_bin_T_target_error_N": 1.6306400674181987e-16
+    },
+    {
+      "case": "C2",
+      "component": "pressure",
+      "reference_name": "farther_halfheight",
+      "endpoint_policy": "linear",
+      "global_Q_target_error_Nm": 2.220446049250313e-15,
+      "global_T_target_error_N": 9.947598300641403e-14,
+      "max_bin_Q_target_error_Nm": 3.6637359812630166e-15,
+      "max_bin_T_target_error_N": 6.217248937900877e-14
+    },
+    {
+      "case": "C2",
+      "component": "viscous",
+      "reference_name": "farther_halfheight",
+      "endpoint_policy": "linear",
+      "global_Q_target_error_Nm": 4.718447854656915e-16,
+      "global_T_target_error_N": 4.163336342344337e-16,
+      "max_bin_Q_target_error_Nm": 4.822531263215524e-16,
+      "max_bin_T_target_error_N": 1.97758476261356e-16
+    }
+  ],
+  "basis_orthogonality_max_error": 3.885780586188048e-16,
+  "variant_count": 8,
+  "total_increment_sensitivity_ranges": {
+    "delta_Q_L_Nm": [
+      0.06726570157817613,
+      0.1513091122889747
+    ],
+    "delta_Q_D_Nm": [
+      0.111031945984847,
+      0.1950753566956418
+    ],
+    "Q_L_delta_share_of_component_Q_delta_percent": [
+      25.64055433060139,
+      57.67648925584457
+    ],
+    "Q_D_delta_share_of_component_Q_delta_percent": [
+      42.32351074415213,
+      74.35944566939388
+    ],
+    "change_L_N_percent": [
+      8.458381070067977,
+      8.483709004747064
+    ],
+    "change_D_N_percent": [
+      8.696063393546783,
+      9.734614403968568
+    ]
+  },
+  "limits": [
+    "Prescribed external-flow reference, not a unique 3D profile-drag/loss measurement.",
+    "QL changes include both force magnitude and reference inflow-angle changes.",
+    "Pressure/viscous is a force-origin split; lift/drag is a reference-direction split.",
+    "Qcross3 is a geometric projection residual, not a separately measured dissipative loss.",
+    "Endpoint reference components outside .1-.9 are explicit conventions, not new flow measurements."
+  ]
+}

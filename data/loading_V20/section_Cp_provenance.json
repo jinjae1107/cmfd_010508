@@ -1,0 +1,12 @@
+{
+  "original": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\propeller_optimization_draft\\figures\\source_projects\\Fig_17_section_Cp_V20\\data\\Cp_comparison_V20.plt",
+  "sha256": "cd7b56929f23586b77eeaad434252c76990886105c73659f430db6d1dffde8b3",
+  "source_unchanged": true,
+  "rows": 3474,
+  "rho_kg_m3": 1.1755,
+  "omega_rad_s": 628.3185,
+  "Cp_definition": "(p_Pa-0)/(0.5*1.1755*(20**2+(628.3185*(hypot(X,Y)+1e-5))**2))",
+  "normalization": "original stored Cp retained exactly",
+  "interpolation_or_smoothing": false,
+  "section_definition": "Cartesian X/R cuts; nominal r/R labels retained from original paper"
+}

@@ -1,0 +1,49 @@
+{
+  "source_sha256": {
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261102_V20_tip_momentum_pressure\\volume_cc\\C1\\tip_slice_CC_gradients.npz": "21e5e43d83d4b27ee3b7d405613d75e8fdfd377671f28a7fcb4770f84abe7561",
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261102_V20_tip_momentum_pressure\\surface_pressure\\C1_tip_wall_geometry.npz": "339077f782816f23e2dc240f3128c8a480d5cc4a5089f83e406d106d6b1d256c",
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261102_V20_tip_momentum_pressure\\volume_cc\\C1\\target_original_CC_halo4.npz": "5bba321a42838470d2a158774cc0ada6b3694c7a4a39ca06f9368696b35bfe1a",
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261102_V20_tip_momentum_pressure\\volume_cc\\C2\\tip_slice_CC_gradients.npz": "1dd6e0f0bdd3787eb62d02e45ea793c0ee8b86e4bb4ecbe21fa33265321d86e0",
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261102_V20_tip_momentum_pressure\\surface_pressure\\C2_tip_wall_geometry.npz": "2005f57254d82ab81fc744c2024a84e61f8e40721a3046ad8c0e32adac833fea",
+    "D:\\KJJ_2026\\ansys_data_20260831\\outputs\\261102_V20_tip_momentum_pressure\\volume_cc\\C2\\target_original_CC_halo4.npz": "886959709443a9b3174a0f9a3f4af5204f88acc52c5ac035e509fcee6c3df767"
+  },
+  "sources_unchanged": true,
+  "audits": [
+    {
+      "case": "C1",
+      "source_field_location": "CellCentered; no arithmetic node averaging",
+      "source_cells_represented": 7821,
+      "selected_cut_triangles": 2443,
+      "distance": "Exact point-to-original-wall-triangle distance from original FE cell geometric centre",
+      "distance_K64_vs_K128_max_error_m": 0.0,
+      "frame_checks": {
+        "max_cartesian_advection_sum_error": 0.0,
+        "max_relative_absolute_equation_form_error": 3.434251993894577e-09,
+        "max_cylindrical_advection_sum_error": 1.4901161193847656e-08,
+        "max_radial_frame_invariance_error": 7.105427357601002e-15,
+        "max_coriolis_component_sum_error": 1.4551915228366852e-11
+      },
+      "evaluation_position": "original 3D source-cell centroid; display uses cut-triangle centroid",
+      "weights": "cut-triangle area"
+    },
+    {
+      "case": "C2",
+      "source_field_location": "CellCentered; no arithmetic node averaging",
+      "source_cells_represented": 7783,
+      "selected_cut_triangles": 2383,
+      "distance": "Exact point-to-original-wall-triangle distance from original FE cell geometric centre",
+      "distance_K64_vs_K128_max_error_m": 0.0,
+      "frame_checks": {
+        "max_cartesian_advection_sum_error": 0.0,
+        "max_relative_absolute_equation_form_error": 3.3760443329811096e-09,
+        "max_cylindrical_advection_sum_error": 1.4901161193847656e-08,
+        "max_radial_frame_invariance_error": 5.329070518200751e-15,
+        "max_coriolis_component_sum_error": 1.4551915228366852e-11
+      },
+      "evaluation_position": "original 3D source-cell centroid; display uses cut-triangle centroid",
+      "weights": "cut-triangle area"
+    }
+  ],
+  "required_gradient_sensitivity": "See each volume_cc case validation.json: 3 versus 4 original-connectivity halo rings",
+  "stress_closure": "Unresolved stress+derivative error not identified as viscous force or loss."
+}

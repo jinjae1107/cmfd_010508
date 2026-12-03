@@ -1,0 +1,232 @@
+{
+  "figure": "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\picture\\Fig_07_tip_reverse_flow_V20",
+  "figure_size_inches": [
+    6.5,
+    3.6
+  ],
+  "explanatory_text_inside_figure": false,
+  "no_new_solver_run": true,
+  "no_new_CFD_source_load": true,
+  "arrows_present": false,
+  "no_velocity_arrows": true,
+  "streamlines_present": false,
+  "vectors_present": false,
+  "radial_samples_are_original_cell_centres": true,
+  "palette_matches_pressure_figure": true,
+  "point_samples_are_original_cell_centres": true,
+  "common_camera_and_scale": true,
+  "velocity_colour_components": [
+    "u_c",
+    "u_r"
+  ],
+  "common_chordwise_velocity_colour_scale": true,
+  "common_radial_velocity_colour_scale": true,
+  "upper_uc_color_limits_m_s": [
+    -45.0,
+    0.0
+  ],
+  "lower_ur_color_limits_m_s": [
+    -15.0,
+    15.0
+  ],
+  "palette": "Exact Paper Rainbow linear RGB control colors",
+  "palette_RGB_0_to_1": [
+    [
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      1.0,
+      1.0
+    ],
+    [
+      0.0,
+      0.8627450980392157,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "radial_point_size_pixels": 3.5,
+  "upper_geometry": "Original negative-uc native-cell union boundary; each face uses its owner-cell uc",
+  "upper_ROI": {
+    "X_R": [
+      0.82,
+      0.98
+    ],
+    "s_c": [
+      0.75,
+      0.98
+    ],
+    "d_c": [
+      0.0,
+      0.012
+    ]
+  },
+  "lower_ROI": {
+    "X_R": [
+      0.82,
+      0.98
+    ],
+    "s_c": [
+      0.75,
+      0.98
+    ],
+    "physical_wall_band_mm": [
+      0.01,
+      0.04
+    ]
+  },
+  "uc_definition": "(u_absolute - Omega cross r) dot fixed native LE-to-TE unit chord axis at X/R=.9",
+  "ur_definition": "(u_absolute - Omega cross r) dot (X,Y,0)/sqrt(X^2+Y^2)",
+  "positive_radial_velocity": "Outward from global Z rotation axis",
+  "ur_is_not_Mr_or_dissipation": true,
+  "no_field_interpolation_or_smoothing": true,
+  "no_point_displacement_or_geometric_exaggeration": true,
+  "counts_are_not_area_fractions": true,
+  "camera": {
+    "target": [
+      0.2515,
+      -0.0133,
+      0.00435
+    ],
+    "offset": [
+      0.05,
+      -0.05,
+      0.037
+    ],
+    "view_up": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parallel_scale_m": 0.013
+  },
+  "blade_opacity": 0.38,
+  "main_map_uniform_linear_scale_relative_to_4_5in_version": 0.85,
+  "main_map_shape_distortion": false,
+  "whole_blade_locator": {
+    "box_RGB": [
+      255,
+      64,
+      0
+    ],
+    "native_box_line_width_pixels": 4.0,
+    "visual_locator_padding_pixels": 10,
+    "ROI_label_font_points": 8.5,
+    "whole_image_axis_width_inches": 2.21,
+    "leader_line_width_points": 0.55,
+    "leader_endpoints_in_figure_fraction": [
+      {
+        "from_figure_fraction": [
+          0.33607717074879895,
+          0.8457266234942142
+        ],
+        "to_figure_fraction": [
+          0.12473865773329923,
+          0.8029504664961452
+        ]
+      },
+      {
+        "from_figure_fraction": [
+          0.795943708445276,
+          0.8444677848009576
+        ],
+        "to_figure_fraction": [
+          0.5813190137063272,
+          0.7941693091446279
+        ]
+      }
+    ],
+    "inset_white_background_transparent": true,
+    "locator_padding_is_annotation_only": true,
+    "geometry_projection_files": [
+      "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\build\\tip_velocity_maps_V20\\C1_whole.projection.json",
+      "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\build\\tip_velocity_maps_V20\\C2_whole.projection.json"
+    ]
+  },
+  "minimum_font_points_at_6_5_inches": 8.5,
+  "cases": {
+    "C1": {
+      "radial_map_original_cell_count": 4977,
+      "radial_velocity_min_max_m_s": [
+        -8.56479213648814,
+        6.757135069227116
+      ],
+      "wall_distance_min_max_mm": [
+        0.01000576007053169,
+        0.03999927743835811
+      ],
+      "radial_positive_negative_zero_counts": [
+        871,
+        4106,
+        0
+      ],
+      "upper_negative_native_cells": 3198,
+      "upper_boundary_uc_min_max_m_s": [
+        -9.961810485622228,
+        -0.001137422711259572
+      ],
+      "source_cell_ids_sha256": "fc1444bc61a466b47769fba58280bca0863c4d35b46345bb2d9e5d3dc58234ad",
+      "source_xyz_changed_for_display": false,
+      "relative_transform_bit_exact": true
+    },
+    "C2": {
+      "radial_map_original_cell_count": 5147,
+      "radial_velocity_min_max_m_s": [
+        -13.322260797747028,
+        14.934447066311296
+      ],
+      "wall_distance_min_max_mm": [
+        0.013323153543375276,
+        0.039974045121713556
+      ],
+      "radial_positive_negative_zero_counts": [
+        3293,
+        1854,
+        0
+      ],
+      "upper_negative_native_cells": 5417,
+      "upper_boundary_uc_min_max_m_s": [
+        -41.13830875814109,
+        -0.000232726343949435
+      ],
+      "source_cell_ids_sha256": "f520cffca2491951488f5ca09c48ec144f2e680f44a997e9f60dba94c5a068aa",
+      "source_xyz_changed_for_display": false,
+      "relative_transform_bit_exact": true
+    }
+  },
+  "source_sha256": {
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\reverse_volume\\C1_native_reverse_volume.npz": "0df1c27e726ea7918f732c52bf4e09b772ed4fd8f9f5b7f04488f036c983c3c1",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C1_native_profile_XR0.800.npz": "9c2a891b7ac2d978bb9a94f9adf991be6e072f841952e3aeb2a3140dae4a18e3",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C1_native_profile_XR0.850.npz": "edd996554b6b574b741642a40838b5fbbf8dd7473a576a27f5cb3596060dad49",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C1_native_profile_XR0.900.npz": "77b499d9be350ce4e393f526ae051415d50f82c4ba69fdf87f08a632d03543e6",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C1_native_profile_XR0.920.npz": "fabbbc89b5ef1e1d63bd899fbaa476eabab2f162867a01b78a4e588f27df680b",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C1_native_profile_XR0.940.npz": "133822ad93aa3ed3ee35844a9f1f2dfe973ca012186e513bfebe15b747db5166",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C1_native_profile_XR0.950.npz": "24754599000489b78b8c9ef409a6689f9954f735a9a8807c76897474dbbe856a",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C1_native_profile_XR0.960.npz": "317a280c224d92d8a46c23988521ca898f0e7b84c04558378307b81b61772427",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C1_native_profile_XR0.980.npz": "03b41b95a590f6d4b4a932b6b996f807bc258b90c4169e4f798bb49983075d94",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\reverse_volume\\C2_native_reverse_volume.npz": "ff6279d3d0d2aa6347001f4784803805b60a8f8b9d2cfc7ce8a2aec43c2061b1",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C2_native_profile_XR0.800.npz": "fa0e43c592cf92dedf990ae75fc40c8b7a206256578811f1be5ac2292d7f6b2a",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C2_native_profile_XR0.850.npz": "f93f97085cc9e679bb2d3e9e92e58271ebe94e59730aa5e772918c9f11e21f01",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C2_native_profile_XR0.900.npz": "11e4193867d52d203f4327b6e95a7a3810241c6571ec3ec5e0d1339c1dc2b294",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C2_native_profile_XR0.920.npz": "ce9608b68f6c357d10b0c6826e29c864f841af377606c506ce4b195872d89a30",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C2_native_profile_XR0.940.npz": "af7655def831ad5fa82a4bc9d81dd4de030c5e7911774e2800488c7ee9d18fa6",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C2_native_profile_XR0.950.npz": "39eda21507dca138d7fe9d6e22adda53a8933a2516f7529ebb4b734ac0be0aa5",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C2_native_profile_XR0.960.npz": "f26b454e99d203c29c6b7ac7c9882cf3deab42a1693966135c08965b10a4b460",
+    "D:\\KJJ_2026\\ansys_data_20260831\\latex\\261118_short\\source_data\\added_diagnostics\\wall_distance_mm\\profiles\\C2_native_profile_XR0.980.npz": "a5b639df15961ddaa8eae437e18f281a912dd811437b4bbb6b36ab0ca48a51dd"
+  },
+  "all_source_inputs_unchanged": true,
+  "final_png_sha256": "d65eb9d8df0b288021c77fe9f6fbfd6e68f6874eebd7df0a0d0ff2a52d991ab2",
+  "final_pdf_sha256": "98b6f95b57cec8a5c993d98b1ecc4bae57ad91bddcfedb68f3b16a7fe2330279"
+}
