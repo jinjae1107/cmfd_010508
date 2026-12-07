@@ -10675,7 +10675,7 @@ $!AttachText
     Height = 8.5
     }
   Anchor = MidCenter
-  Text = '<i>v</i><sub>ch</sub> (m/s)'
+  Text = '<i>v</i><sub>c</sub> (m/s)'
 ### Frame Number 22 ###
 $!CreateNewFrame 
 $!FrameLayout 
